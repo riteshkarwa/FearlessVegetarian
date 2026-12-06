@@ -89,5 +89,12 @@ export const articles = [
         url: "/articles/whatisprasadam",
         description:
             "Discover what prasadam means in Hinduism and the spiritual significance of offering food to Krishna. Learn how bhoga becomes prasadam, why food offerings are an expression of devotion, and how to offer food at home with love and gratitude."
+    },
+    {
+        id: 14,
+        title: "Shrinathji Nathdwara: History, Pushtimarg, Seva and Darshan",
+        url: "/articles/shrinathji-nathdwara",
+        description:
+            "Discover Shrinathji of Nathdwara, the beloved form of Lord Krishna. Explore the history of Shrinathji Temple, the teachings of Shri Vallabhacharya, the eight daily darshans, Pushtimarg seva traditions, vegetarian food offerings, prasadam, Pichwai paintings, and major Krishna festivals."
     }
 ];
