@@ -93,7 +93,7 @@ export const articles = [
     {
         id: 14,
         title: "Shrinathji Nathdwara: History, Pushtimarg, Seva and Darshan",
-        url: "/articles/shrinathji-nathdwara",
+        url: "/articles/shrinathji",
         description:
             "Discover Shrinathji of Nathdwara, the beloved form of Lord Krishna. Explore the history of Shrinathji Temple, the teachings of Shri Vallabhacharya, the eight daily darshans, Pushtimarg seva traditions, vegetarian food offerings, prasadam, Pichwai paintings, and major Krishna festivals."
     }
