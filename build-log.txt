@@ -1,0 +1,203 @@
+
+> react_food_blog@0.1.0 build
+> react-scripts build
+
+Creating an optimized production build...
+Compiled successfully.
+
+File sizes after gzip:
+
+  323.31 kB  build/static/js/main.c5b85aba.js
+  36.03 kB   build/static/css/main.190d2672.css
+  1.78 kB    build/static/js/453.7ef45674.chunk.js
+
+The project was built assuming it is hosted at /.
+You can control this with the homepage field in your package.json.
+
+The build folder is ready to be deployed.
+You may serve it with a static server:
+
+  npm install -g serve
+  serve -s build
+
+Find out more about deployment here:
+
+  https://cra.link/deployment
+
+
+> react_food_blog@0.1.0 postbuild
+> react-snap
+
+️️️💬  console.log at /404.html: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:24.066Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:24.066Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /potato: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:24.066Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /404.html: React Snap Mode - side effects disabled
+️️️💬  console.log at /potato: React Snap Mode - side effects disabled
+️️️💬  console.log at /: React Snap Mode - side effects disabled
+️️️💬  console.log at /aloogobi: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:24.072Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /aloogobi: React Snap Mode - side effects disabled
+️️️💬  console.log at /aloogobi: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+⚠️  warning: 404 page title does not contain "404" string
+✅  crawled 1 out of 19 (/404.html)
+✅  crawled 2 out of 24 (/)
+✅  crawled 3 out of 24 (/potato)
+️️️💬  console.log at /dalmakhani: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:26.218Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /dalmakhani: React Snap Mode - side effects disabled
+️️️💬  console.log at /saagpaneer: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:26.388Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /saagpaneer: React Snap Mode - side effects disabled
+️️️💬  console.log at /dalmakhani: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /saagpaneer: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /dalmakhani: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /saagpaneer: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /recipe: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:27.173Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /recipe: React Snap Mode - side effects disabled
+✅  crawled 4 out of 25 (/aloogobi)
+✅  crawled 5 out of 28 (/saagpaneer)
+️️️💬  console.log at /about: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:28.204Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /about: React Snap Mode - side effects disabled
+✅  crawled 6 out of 70 (/recipe)
+️️️💬  console.log at /privacypolicy: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:28.736Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /privacypolicy: React Snap Mode - side effects disabled
+✅  crawled 7 out of 70 (/about)
+️️️💬  console.log at /contact: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:29.362Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /contact: React Snap Mode - side effects disabled
+✅  crawled 8 out of 70 (/dalmakhani)
+✅  crawled 9 out of 70 (/privacypolicy)
+️️️💬  console.log at /donate: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:29.957Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /donate: React Snap Mode - side effects disabled
+️️️💬  console.log at /articles: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:30.340Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /articles: React Snap Mode - side effects disabled
+✅  crawled 10 out of 70 (/contact)
+️️️💬  console.log at /scratchpad: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:30.547Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /scratchpad: React Snap Mode - side effects disabled
+️️️💬  console.log at /faq: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:30.910Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /faq: React Snap Mode - side effects disabled
+✅  crawled 11 out of 70 (/donate)
+️️️💬  console.log at /recipes: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:31.335Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /recipes: React Snap Mode - side effects disabled
+✅  crawled 12 out of 83 (/scratchpad)
+✅  crawled 13 out of 83 (/articles)
+✅  crawled 14 out of 83 (/faq)
+️️️💬  console.log at /articles/wheretobegin: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:32.078Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /articles/wheretobegin: React Snap Mode - side effects disabled
+️️️💬  console.log at /rajma: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:32.087Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /rajma: React Snap Mode - side effects disabled
+⚠️  warning: page not found /recipes
+✅  crawled 15 out of 83 (/recipes)
+️️️💬  console.log at /khichdi: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:32.585Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /khichdi: React Snap Mode - side effects disabled
+️️️💬  console.log at /khichdi: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+⚠️  warning: page not found /rajma
+✅  crawled 16 out of 83 (/rajma)
+️️️💬  console.log at /khichdi: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /hakkanoodle: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:33.207Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /hakkanoodle: React Snap Mode - side effects disabled
+️️️💬  console.log at /hakkanoodle: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+✅  crawled 17 out of 83 (/articles/wheretobegin)
+️️️💬  console.log at /hakkanoodle: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /potatocapsicum: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:34.063Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /potatocapsicum: React Snap Mode - side effects disabled
+️️️💬  console.log at /potatocapsicum: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /paneer: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:34.461Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /paneer: React Snap Mode - side effects disabled
+️️️💬  console.log at /potatocapsicum: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+✅  crawled 18 out of 83 (/potatocapsicum)
+️️️💬  console.log at /paneer: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /quinoamoongdal: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:35.128Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /quinoamoongdal: React Snap Mode - side effects disabled
+️️️💬  console.log at /quinoamoongdal: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+✅  crawled 19 out of 83 (/hakkanoodle)
+️️️💬  console.log at /cabbage: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:36.364Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /cabbage: React Snap Mode - side effects disabled
+✅  crawled 20 out of 84 (/khichdi)
+✅  crawled 21 out of 84 (/paneer)
+✅  crawled 22 out of 84 (/quinoamoongdal)
+️️️💬  console.log at /cabbage: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /cabbage: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /riceandbeans: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:37.410Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /riceandbeans: React Snap Mode - side effects disabled
+️️️💬  console.log at /couscous: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:37.416Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /couscous: React Snap Mode - side effects disabled
+️️️💬  console.log at /couscous: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /rajmah: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:37.944Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /rajmah: React Snap Mode - side effects disabled
+️️️💬  console.log at /couscous: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /couscous: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /rajmah: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+✅  crawled 23 out of 84 (/cabbage)
+️️️💬  console.log at /rajmah: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+✅  crawled 24 out of 84 (/riceandbeans)
+️️️💬  console.log at /besan: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:38.697Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /besan: React Snap Mode - side effects disabled
+✅  crawled 25 out of 84 (/couscous)
+️️️💬  console.log at /besan: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /besan: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+✅  crawled 26 out of 84 (/rajmah)
+️️️💬  console.log at /lentil: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:39.517Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /lentil: React Snap Mode - side effects disabled
+️️️💬  console.log at /avocado: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:39.530Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /avocado: React Snap Mode - side effects disabled
+️️️💬  console.log at /besan: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /lentil: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /lentil: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /sandwich: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:40.236Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /sandwich: React Snap Mode - side effects disabled
+✅  crawled 27 out of 84 (/besan)
+✅  crawled 28 out of 85 (/avocado)
+️️️💬  console.log at /peanutsd: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:40.751Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /peanutsd: React Snap Mode - side effects disabled
+️️️💬  console.log at /beetroot: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:41.158Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /beetroot: React Snap Mode - side effects disabled
+✅  crawled 29 out of 85 (/peanutsd)
+️️️💬  console.log at /beetroot: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /chipotle: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:41.746Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /chipotle: React Snap Mode - side effects disabled
+✅  crawled 30 out of 85 (/chipotle)
+✅  crawled 31 out of 85 (/sandwich)
+️️️💬  console.log at /blackeyedbeans: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:42.961Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /blackeyedbeans: React Snap Mode - side effects disabled
+️️️💬  console.log at /blackeyedbeans: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+✅  crawled 32 out of 85 (/lentil)
+️️️💬  console.log at /blackeyedbeans: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+️️️💬  console.log at /maccheese: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:43.997Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /maccheese: React Snap Mode - side effects disabled
+✅  crawled 33 out of 85 (/beetroot)
+️️️💬  console.log at /stirfry: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:44.515Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /stirfry: React Snap Mode - side effects disabled
+✅  crawled 34 out of 85 (/blackeyedbeans)
+✅  crawled 35 out of 85 (/stirfry)
+️️️💬  console.log at /potatobhurji: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:45.930Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /potatobhurji: React Snap Mode - side effects disabled
+🔥  UnhandledPromiseRejectionWarning TargetCloseError: Protocol error (Runtime.callFunctionOn): Target closed
+    at CallbackRegistry.clear (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/common/CallbackRegistry.js:82:36)
+    at CdpCDPSession.onClosed (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/CdpSession.js:115:25)
+    at Connection.onMessage (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:149:25)
+    at WebSocket.<anonymous> (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/node/NodeWebSocketTransport.js:43:32)
+    at callListener (/Users/ritesh/fearless/FearlessVegetarian/node_modules/ws/lib/event-target.js:290:14)
+    at WebSocket.onMessage (/Users/ritesh/fearless/FearlessVegetarian/node_modules/ws/lib/event-target.js:209:9)
+    at WebSocket.emit (node:events:519:28)
+    at Receiver.receiverOnMessage (/Users/ritesh/fearless/FearlessVegetarian/node_modules/ws/lib/websocket.js:1294:20)
+    at Receiver.emit (node:events:519:28)
+    at Immediate.<anonymous> (/Users/ritesh/fearless/FearlessVegetarian/node_modules/ws/lib/receiver.js:662:16) {
+  cause: ProtocolError
+      at <instance_members_initializer> (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/common/CallbackRegistry.js:103:14)
+      at new Callback (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/common/CallbackRegistry.js:107:16)
+      at CallbackRegistry.create (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/common/CallbackRegistry.js:25:26)
+      at Connection._rawSend (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/Connection.js:108:26)
+      at CdpCDPSession.send (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/CdpSession.js:74:33)
+      at #evaluate (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/ExecutionContext.js:363:50)
+      at ExecutionContext.evaluate (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/ExecutionContext.js:277:36)
+      at IsolatedWorld.evaluate (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/cdp/IsolatedWorld.js:105:30)
+      at CdpFrame.evaluate (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/api/Frame.js:362:43)
+      at CdpFrame.<anonymous> (/Users/ritesh/fearless/FearlessVegetarian/node_modules/puppeteer-core/lib/cjs/puppeteer/util/decorators.js:109:27)
+}
+✅  crawled 36 out of 85 (/maccheese)
+️️️💬  console.log at /mustardsandwich: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:46.533Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /mustardsandwich: React Snap Mode - side effects disabled
+✅  crawled 83 out of 85 (/potatobhurji)
+️️️💬  console.log at /upma: GoTrueClient@sb-widnaizthfafukqikisf-auth-token:1 (2.109.0) 2026-12-07T05:09:46.773Z Multiple GoTrueClient instances detected in the same browser context. It is not an error, but this should be avoided as it may produce undefined behavior when used concurrently under the same storage key.
+️️️💬  console.log at /upma: React Snap Mode - side effects disabled
+️️️💬  console.log at /upma: Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube.com') does not match the recipient window's origin ('http://localhost:45678').
+✅  crawled 84 out of 85 (/mustardsandwich)
+✅  crawled 85 out of 85 (/upma)
+
