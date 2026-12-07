@@ -9,6 +9,7 @@ import { faClock } from "@fortawesome/free-regular-svg-icons";
 import { faCarrot } from "@fortawesome/free-solid-svg-icons";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
+import RecipeSchema from "./RecipeSchema";
 
 class Upma extends Component {
   render() {
@@ -23,7 +24,47 @@ class Upma extends Component {
     };
     return (
       <div className="recipe-page">
-
+        <RecipeSchema
+          name="Easy South Indian Upma Recipe"
+          description="A flavorful South Indian breakfast made with rava, also known as semolina or suji, along with urad dal, cashews, onions, curry leaves, ginger, and green chilies."
+          image="https://fearlessvegetarian.netlify.app/upma.jpg"
+          url="https://fearlessvegetarian.netlify.app/upma/"
+          prepTime="PT10M"
+          cookTime="PT20M"
+          totalTime="PT30M"
+          recipeYield="1 serving"
+          recipeCategory="Breakfast"
+          recipeCuisine="South Indian"
+          keywords="South Indian Upma, Rava Upma, Suji Upma, Semolina Upma, Indian Vegetarian Breakfast"
+          ingredients={[
+            "2 tablespoons olive oil",
+            "1 teaspoon mustard seeds",
+            "1 teaspoon cumin seeds",
+            "8 to 10 curry leaves",
+            "10 to 12 cashews",
+            "1 teaspoon urad dal",
+            "1 cup finely chopped onion",
+            "1 teaspoon finely chopped green chilies",
+            "1 cup rava (semolina or cream of wheat)",
+            "1 teaspoon finely chopped ginger",
+            "2 1/2 cups water",
+            "Salt to taste",
+            "2 tablespoons chopped coriander leaves"
+          ]}
+          instructions={[
+            "Add the rava to a non-stick pan and roast over medium-low heat, stirring frequently until fragrant and dry. Do not allow it to turn brown. Transfer to a plate.",
+            "Heat olive oil in the same pan. Add mustard seeds and allow them to crackle.",
+            "Add cumin seeds and urad dal. Fry until the urad dal begins to turn slightly brown.",
+            "Add cashews and fry until lightly golden.",
+            "Add chopped onions and sauté until soft and translucent.",
+            "Add green chilies, ginger, and curry leaves. Mix and sauté briefly.",
+            "Pour in the water and add salt to taste. Bring the water to a rolling boil.",
+            "Reduce the heat to low. Gradually add the roasted rava in batches, stirring continuously to prevent lumps.",
+            "Once all the rava is incorporated, cover the pan and steam for 2 to 3 minutes over low heat.",
+            "Turn off the heat and let the upma rest for about 5 minutes.",
+            "Garnish with chopped coriander leaves and serve warm."
+          ]}
+        />
         {/* SEO Metadata */}
         <Helmet>
           <meta charSet="utf-8" />
@@ -34,37 +75,34 @@ class Upma extends Component {
 
           <meta
             name="description"
-            content="Learn how to make easy South Indian Upma with rava, urad dal, cashews, onions, curry leaves, ginger, and green chilies. A flavorful and comforting vegetarian breakfast recipe."
+            content="Learn how to make South Indian Upma with rava, urad dal, cashews, onions, curry leaves, ginger, and green chilies. This easy vegetarian breakfast is flavorful, comforting, and simple to prepare."
           />
 
           <meta
             name="keywords"
-            content="upma, South Indian upma, South Indian breakfast, rava upma, suji upma, semolina upma, cream of wheat, urad dal, cashews, curry leaves, savory breakfast, vegetarian breakfast, easy upma recipe, South Indian recipe, Indian breakfast, Fearless Vegetarian"
+            content="South Indian upma, rava upma, suji upma, semolina upma, easy upma recipe, Indian vegetarian breakfast, South Indian breakfast, savory semolina recipe"
           />
 
           <link
             rel="canonical"
-            href="https://fearlessvegetarian.netlify.app/upma"
+            href="https://fearlessvegetarian.netlify.app/upma/"
           />
 
           <meta
             property="og:title"
-            content="Easy South Indian Upma Recipe | Fearless Vegetarian"
+            content="Easy South Indian Upma Recipe | Rava Upma"
           />
 
           <meta
             property="og:description"
-            content="Learn how to make easy South Indian Upma with rava, urad dal, cashews, onions, curry leaves, ginger, and green chilies. A flavorful and comforting vegetarian breakfast recipe."
+            content="Make delicious South Indian Upma with rava, urad dal, cashews, onions, curry leaves, ginger, and green chilies."
           />
 
-          <meta
-            property="og:type"
-            content="article"
-          />
+          <meta property="og:type" content="article" />
 
           <meta
             property="og:url"
-            content="https://fearlessvegetarian.netlify.app/upma"
+            content="https://fearlessvegetarian.netlify.app/upma/"
           />
 
           <meta
@@ -72,9 +110,23 @@ class Upma extends Component {
             content="https://fearlessvegetarian.netlify.app/upma.jpg"
           />
 
+          <meta property="og:site_name" content="Fearless Vegetarian" />
+
+          <meta name="twitter:card" content="summary_large_image" />
+
           <meta
-            property="og:site_name"
-            content="Fearless Vegetarian"
+            name="twitter:title"
+            content="Easy South Indian Upma Recipe | Rava Upma"
+          />
+
+          <meta
+            name="twitter:description"
+            content="A flavorful South Indian breakfast made with rava, cashews, urad dal, onions, and aromatic spices."
+          />
+
+          <meta
+            name="twitter:image"
+            content="https://fearlessvegetarian.netlify.app/upma.jpg"
           />
         </Helmet>
 

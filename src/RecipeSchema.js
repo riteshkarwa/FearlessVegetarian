@@ -1,3 +1,4 @@
+
 import React from "react";
 import { Helmet } from "react-helmet";
 
@@ -16,6 +17,7 @@ const RecipeSchema = ({
   recipeCategory = "Main Course",
   recipeCuisine = "Indian",
   video = "",
+  videoUploadDate = "",
   nutrition = null,
   datePublished = "",
 }) => {
@@ -68,6 +70,9 @@ const RecipeSchema = ({
       thumbnailUrl: image,
       contentUrl: video,
       embedUrl: video,
+      ...(videoUploadDate && {
+        uploadDate: videoUploadDate,
+      }),
     };
   }
 

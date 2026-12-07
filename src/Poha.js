@@ -35,13 +35,13 @@ class Poha extends Component {
           totalTime="PT35M"
 
           recipeYield="2 Servings"
-
           recipeCategory="Breakfast"
           recipeCuisine="Indian"
 
           keywords="Poha Recipe, Indian Breakfast, Flattened Rice Recipe, Kanda Poha, Maharashtrian Poha, Healthy Vegetarian Breakfast, Easy Indian Breakfast, Fearless Vegetarian"
 
           video="https://www.youtube.com/watch?v=2FO9-kIQs20"
+          videoUploadDate="2023-07-28"
 
           instructions={[
             "Rinse the thick poha gently in water and drain well.",
