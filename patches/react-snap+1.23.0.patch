@@ -1,53 +1,18 @@
 diff --git a/node_modules/react-snap/src/puppeteer_utils.js b/node_modules/react-snap/src/puppeteer_utils.js
-index c4b7641..f763a0f 100644
+index c4b7641..39b8a86 100644
 --- a/node_modules/react-snap/src/puppeteer_utils.js
 +++ b/node_modules/react-snap/src/puppeteer_utils.js
-@@ -53,6 +53,8 @@ const enableLogging = opt => {
-     onError && onError();
-   });
-   page.on("pageerror", e => {
-+    console.log(`🔥 PAGE ERROR at ${route}:`, e.message);
-+    console.log("Error stack:", e.stack);
-     if (options.sourceMaps) {
-       mapStackTrace(e.stack || e.message, {
-         isChromeOrEdge: true,
-@@ -83,6 +85,14 @@ const enableLogging = opt => {
-     }
-     onError && onError();
-   });
-+  page.on("console", message => {
-+    if (message.type() === "error") {
-+      console.log(
-+        `🔥 BROWSER CONSOLE ERROR at ${route}:`,
-+        message.text()
-+      );
-+    }
-+  });
-   page.on("response", response => {
-     if (response.status() >= 400) {
-       let route = "";
-@@ -90,7 +100,7 @@ const enableLogging = opt => {
-         route = response._request
-           .headers()
-           .referer.replace(`http://localhost:${options.port}`, "");
--      } catch (e) {}
-+      } catch (e) { }
-       console.log(
-         `️️️⚠️  warning at ${route}: got ${response.status()} HTTP code for ${response.url()}`
-       );
-@@ -211,7 +221,10 @@ const crawl = async opt => {
+@@ -211,7 +211,8 @@ const crawl = async opt => {
      if (!shuttingDown && !skipExistingFile) {
        try {
          const page = await browser.newPage();
 -        await page._client.send("ServiceWorker.disable");
-+
 +        const client = await page.createCDPSession();
 +        await client.send("ServiceWorker.disable");
-+
          await page.setCacheEnabled(options.puppeteer.cache);
          if (options.viewport) await page.setViewport(options.viewport);
          if (options.skipThirdPartyRequests)
-@@ -225,7 +238,9 @@ const crawl = async opt => {
+@@ -225,7 +226,9 @@ const crawl = async opt => {
            },
            sourcemapStore
          });
@@ -58,7 +23,7 @@ index c4b7641..f763a0f 100644
          await page.setUserAgent(options.userAgent);
          const tracker = createTracker(page);
          try {
-@@ -236,7 +251,15 @@ const crawl = async opt => {
+@@ -236,7 +239,15 @@ const crawl = async opt => {
          } finally {
            tracker.dispose();
          }
