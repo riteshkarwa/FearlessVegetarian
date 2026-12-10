@@ -2145,3 +2145,25 @@ button.contact-submit:focus-visible {
 .related-recipe-card a {
     color: inherit;
 }
+
+.related-article-card h5 {
+    color: #315c35;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.related-article-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.related-article-card a {
+    color: #315c35;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.related-article-card a:hover {
+    text-decoration: underline;
+}
