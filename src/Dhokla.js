@@ -4,33 +4,17 @@ import Image from "react-bootstrap/Image";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import YouTube from "react-youtube";
-import MediaQuery from "react-responsive";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
 import { faUtensils } from "@fortawesome/free-solid-svg-icons";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
-import RecipeSchema from "./RecipeSchema";
 
 class Dhokla extends Component {
     render() {
-        const optsDesktop = {
-            height: "720",
-            width: "100%",
-            playerVars: {
-                origin: "https://fearlessvegetarian.netlify.app",
-                rel: 0
-            }
-        };
-
-        const optsMobile = {
-            height: "550",
-            width: "100%",
-            playerVars: {
-                origin: "https://fearlessvegetarian.netlify.app",
-                rel: 0
-            }
-        };
+        const pageUrl = "https://fearlessvegetarian.netlify.app/dhokla/";
+        const recipeImage =
+            "https://fearlessvegetarian.netlify.app/dhokla.jpg";
 
         const ingredients = [
             "1 cup chickpea flour (besan)",
@@ -48,6 +32,49 @@ class Dhokla extends Component {
             "Green chilies for tempering (quantity as needed)",
             "Water as needed for the batter and tempering"
         ];
+
+        const instructions = [
+            "Add cooking oil, sugar, turmeric powder, hing, ginger, and green chili to a blender.",
+            "Add chickpea flour and water. Blend everything into a smooth batter.",
+            "Allow the batter to rest for 10 minutes.",
+            "Add baking soda just before steaming and mix quickly.",
+            "Grease a steaming tray and pour the prepared batter into it.",
+            "Steam for 15 to 20 minutes until the dhokla is cooked through.",
+            "Insert a toothpick into the center. If it comes out clean, the dhokla is ready.",
+            "Allow it to cool before cutting into individual pieces.",
+            "Heat oil in a small pan.",
+            "Add mustard seeds and allow them to crackle.",
+            "Add curry leaves and green chilies.",
+            "Add water mixed with salt and sugar as described in your recipe.",
+            "Pour the tempering evenly over the dhokla pieces."
+        ];
+
+        const recipeSchema = {
+            "@context": "https://schema.org",
+            "@type": "Recipe",
+            "name": "Soft and Spongy Khaman Dhokla",
+            "description":
+                "An easy Gujarati-style Khaman Dhokla made with chickpea flour, ginger, green chilies, and a flavorful mustard seed tempering.",
+            "image": [recipeImage],
+            "url": pageUrl,
+            "author": {
+                "@type": "Organization",
+                "name": "Fearless Vegetarian"
+            },
+            "prepTime": "PT15M",
+            "cookTime": "PT30M",
+            "totalTime": "PT45M",
+            "recipeYield": "2 servings",
+            "recipeCategory": "Snack",
+            "recipeCuisine": "Gujarati",
+            "keywords":
+                "Khaman Dhokla, Dhokla Recipe, Gujarati Snack, Besan Dhokla, Indian Vegetarian Snack",
+            "recipeIngredient": ingredients,
+            "recipeInstructions": instructions.map((step) => ({
+                "@type": "HowToStep",
+                "text": step
+            }))
+        };
 
         const relatedRecipes = [
             {
@@ -105,10 +132,7 @@ class Dhokla extends Component {
                         content="Khaman Dhokla Recipe, Dhokla Recipe, Gujarati Dhokla, Besan Dhokla, Instant Khaman, Steamed Chickpea Snack, Indian Vegetarian Snacks"
                     />
 
-                    <link
-                        rel="canonical"
-                        href="https://fearlessvegetarian.netlify.app/dhokla/"
-                    />
+                    <link rel="canonical" href={pageUrl} />
 
                     <meta
                         property="og:title"
@@ -122,15 +146,9 @@ class Dhokla extends Component {
 
                     <meta property="og:type" content="article" />
 
-                    <meta
-                        property="og:url"
-                        content="https://fearlessvegetarian.netlify.app/dhokla/"
-                    />
+                    <meta property="og:url" content={pageUrl} />
 
-                    <meta
-                        property="og:image"
-                        content="https://fearlessvegetarian.netlify.app/dhokla.jpg"
-                    />
+                    <meta property="og:image" content={recipeImage} />
 
                     <meta
                         property="og:site_name"
@@ -154,37 +172,14 @@ class Dhokla extends Component {
 
                     <meta
                         name="twitter:image"
-                        content="https://fearlessvegetarian.netlify.app/dhokla.jpg"
+                        content={recipeImage}
                     />
-                </Helmet>
 
-                {/* Recipe Structured Data */}
-                <RecipeSchema
-                    name="Soft and Spongy Khaman Dhokla"
-                    description="An easy Gujarati-style Khaman Dhokla made with chickpea flour, ginger, green chilies, and a flavorful mustard seed tempering."
-                    image="https://fearlessvegetarian.netlify.app/dhokla.jpg"
-                    url="https://fearlessvegetarian.netlify.app/dhokla/"
-                    prepTime="PT15M"
-                    cookTime="PT30M"
-                    totalTime="PT45M"
-                    recipeYield="2 servings"
-                    recipeCategory="Snack"
-                    recipeCuisine="Gujarati"
-                    keywords="Khaman Dhokla, Dhokla Recipe, Gujarati Snack, Besan Dhokla, Indian Vegetarian Snack"
-                    ingredients={ingredients}
-                    instructions={[
-                        "Mix cooking oil, sugar, turmeric powder, hing, ginger, and green chili in a blender.",
-                        "Add chickpea flour and water. Blend until a smooth batter forms.",
-                        "Allow the batter to rest for 10 minutes.",
-                        "Add baking soda just before steaming and mix quickly.",
-                        "Pour the batter into a greased steaming tray.",
-                        "Steam for 15 to 20 minutes or until the dhokla is cooked through.",
-                        "Allow the dhokla to cool before cutting it into pieces.",
-                        "Heat oil in a pan and add mustard seeds and curry leaves for the tempering.",
-                        "Add green chilies and water mixed with salt and sugar.",
-                        "Pour the tempering evenly over the dhokla pieces and serve."
-                    ]}
-                />
+                    {/* Recipe Structured Data */}
+                    <script type="application/ld+json">
+                        {JSON.stringify(recipeSchema)}
+                    </script>
+                </Helmet>
 
                 {/* Recipe Introduction */}
                 <section className="recipe-intro">
@@ -211,7 +206,6 @@ class Dhokla extends Component {
 
                 {/* Recipe Information */}
                 <section className="recipe-info">
-
                     <Row className="cooktimerow">
                         <Col>
                             <span className="material-symbols-outlined">
@@ -227,7 +221,6 @@ class Dhokla extends Component {
                             Total Time: 45 minutes
                         </Col>
                     </Row>
-
                 </section>
 
                 {/* Ingredients */}
@@ -254,65 +247,25 @@ class Dhokla extends Component {
                     <h3>Prepare the Batter</h3>
 
                     <ol>
-                        <li>
-                            Add cooking oil, sugar, turmeric powder,
-                            hing, ginger, and green chili to a blender.
-                        </li>
-                        <li>
-                            Add chickpea flour and water. Blend
-                            everything into a smooth batter.
-                        </li>
-                        <li>
-                            Allow the batter to rest for 10 minutes.
-                        </li>
-                        <li>
-                            Add baking soda just before steaming
-                            and mix quickly.
-                        </li>
+                        {instructions.slice(0, 4).map((step, index) => (
+                            <li key={index}>{step}</li>
+                        ))}
                     </ol>
 
                     <h3>Steam the Dhokla</h3>
 
                     <ol>
-                        <li>
-                            Grease a steaming tray and pour the
-                            prepared batter into it.
-                        </li>
-                        <li>
-                            Steam for 15 to 20 minutes until the
-                            dhokla is cooked through.
-                        </li>
-                        <li>
-                            Insert a toothpick into the center.
-                            If it comes out clean, the dhokla is ready.
-                        </li>
-                        <li>
-                            Allow it to cool before cutting into
-                            individual pieces.
-                        </li>
+                        {instructions.slice(4, 8).map((step, index) => (
+                            <li key={index}>{step}</li>
+                        ))}
                     </ol>
 
                     <h3>Prepare the Tempering</h3>
 
                     <ol>
-                        <li>
-                            Heat oil in a small pan.
-                        </li>
-                        <li>
-                            Add mustard seeds and allow them
-                            to crackle.
-                        </li>
-                        <li>
-                            Add curry leaves and green chilies.
-                        </li>
-                        <li>
-                            Add water mixed with salt and sugar
-                            as described in your recipe.
-                        </li>
-                        <li>
-                            Pour the tempering evenly over the
-                            dhokla pieces.
-                        </li>
+                        {instructions.slice(8).map((step, index) => (
+                            <li key={index}>{step}</li>
+                        ))}
                     </ol>
                 </section>
 
@@ -327,32 +280,28 @@ class Dhokla extends Component {
                         thumbnail
                         rounded
                         loading="lazy"
-                        className="recipe-image mx-auto d-block"
+                        className="recipe-image-ricebeans mx-auto d-block"
                     />
                 </section>
 
                 {/* Preparation Video */}
-                <section className="recipe-video">
+                <section>
                     <h2>Khaman Dhokla Preparation Video</h2>
-
-                    <div>
-                        <MediaQuery maxWidth={767}>
-                            <YouTube
-                                videoId="QLktjdbHpWs"
-                                opts={optsMobile}
-                            />
-                        </MediaQuery>
-
-                        <MediaQuery minWidth={768}>
-                            <YouTube
-                                videoId="QLktjdbHpWs"
-                                opts={optsDesktop}
-                            />
-                        </MediaQuery>
+                    <div className="youtube-container">
+                        <YouTube
+                            videoId="QLktjdbHpWs"
+                            opts={{
+                                width: "100%",
+                                height: "500",
+                                playerVars: {
+                                    autoplay: 0
+                                }
+                            }}
+                        />
                     </div>
                 </section>
 
-                {/* Related Recipes - Card Layout */}
+                {/* Related Recipes */}
                 <section className="you-may-also-like">
                     <h2>Related Vegetarian Recipes</h2>
 
@@ -365,7 +314,6 @@ class Dhokla extends Component {
                                 key={index}
                             >
                                 <article className="recipe-card h-100">
-
                                     <Image
                                         src={recipe.image}
                                         alt={recipe.alt}
@@ -375,17 +323,23 @@ class Dhokla extends Component {
                                         loading="lazy"
                                     />
 
-                                    <h3>{recipe.title}</h3>
+                                    <div className="recipe-card-content">
+                                        <h3 className="recipe-card-title">
+                                            {recipe.title}
+                                        </h3>
 
-                                    <p>{recipe.description}</p>
+                                        <p className="recipe-card-description">
+                                            {recipe.description}
+                                        </p>
+                                    </div>
 
                                     <Link
                                         to={recipe.link}
-                                        className="btn btn-primary"
+                                        className="view-recipe-btn"
                                     >
-                                        View Recipe
+                                        <span>View Recipe</span>
+                                        <i className="fas fa-arrow-right"></i>
                                     </Link>
-
                                 </article>
                             </Col>
                         ))}
@@ -394,74 +348,110 @@ class Dhokla extends Component {
 
                 {/* Related Articles */}
                 <section className="related-articles my-5">
-                    <h2 className="mb-3">Related Articles</h2>
 
-                    <p className="mb-4">
-                        Explore more cooking tips, Indian food traditions,
-                        and vegetarian guides from Fearless Vegetarian.
-                    </p>
+                    <div className="related-articles-header mb-4">
+                        <span className="section-eyebrow">EXPLORE & LEARN</span>
+                        <h2>Related Articles</h2>
+                        <p>
+                            Discover helpful cooking tips, Indian food traditions,
+                            and practical guides to make vegetarian cooking
+                            easier and more enjoyable.
+                        </p>
+                    </div>
 
                     <Row className="g-4">
 
-                        <Col md={6}>
-                            <div className="related-article-card h-100 p-3 border rounded">
-                                <h5>Essential Indian Spices Every Kitchen Should Have</h5>
-                                <p>
-                                    Discover the essential spices that bring authentic
-                                    Indian flavors and aroma to everyday cooking.
-                                </p>
-                                <Link to="/articles/essentialindianspices/">
-                                    Read Article →
-                                </Link>
-                            </div>
+                        <Col xs={12} sm={6} lg={6}>
+                            <article className="related-article-card h-100">
+                                <div className="related-article-content">
+                                    <span className="article-category">Cooking Guide</span>
+                                    <h3>Essential Indian Spices Every Kitchen Should Have</h3>
+                                    <p>
+                                        Discover the essential spices used in Indian cooking,
+                                        their unique flavors, and how to use them in
+                                        everyday recipes.
+                                    </p>
+                                    <Link
+                                        to="/articles/essentialindianspices/"
+                                        className="read-article-btn"
+                                    >
+                                        Read Article <span className="article-arrow">→</span>
+                                    </Link>
+                                </div>
+                            </article>
                         </Col>
 
-                        <Col md={6}>
-                            <div className="related-article-card h-100 p-3 border rounded">
-                                <h5>Benefits of Cooking at Home</h5>
-                                <p>
-                                    Learn how preparing meals at home can make
-                                    everyday eating more enjoyable.
-                                </p>
-                                <Link to="/articles/cookingathome/">
-                                    Read Article →
-                                </Link>
-                            </div>
+                        <Col xs={12} sm={6} lg={6}>
+                            <article className="related-article-card h-100">
+                                <div className="related-article-content">
+                                    <span className="article-category">Healthy Living</span>
+                                    <h3>Benefits of Cooking at Home</h3>
+                                    <p>
+                                        Learn how homemade meals can help you save money,
+                                        enjoy fresh ingredients, and develop healthier
+                                        everyday habits.
+                                    </p>
+                                    <Link
+                                        to="/articles/cookingathome/"
+                                        className="read-article-btn"
+                                    >
+                                        Read Article <span className="article-arrow">→</span>
+                                    </Link>
+                                </div>
+                            </article>
                         </Col>
 
-                        <Col md={6}>
-                            <div className="related-article-card h-100 p-3 border rounded">
-                                <h5>Where to Begin Your Vegetarian Journey</h5>
-                                <p>
-                                    Explore simple ways to get started with
-                                    vegetarian cooking and eating.
-                                </p>
-                                <Link to="/articles/wheretobegin/">
-                                    Read Article →
-                                </Link>
-                            </div>
+                        <Col xs={12} sm={6} lg={6}>
+                            <article className="related-article-card h-100">
+                                <div className="related-article-content">
+                                    <span className="article-category">Vegetarian Lifestyle</span>
+                                    <h3>Where to Begin Your Vegetarian Journey</h3>
+                                    <p>
+                                        Explore practical tips, beginner-friendly recipes,
+                                        and simple ways to become more confident
+                                        with vegetarian cooking.
+                                    </p>
+                                    <Link
+                                        to="/articles/wheretobegin/"
+                                        className="read-article-btn"
+                                    >
+                                        Read Article <span className="article-arrow">→</span>
+                                    </Link>
+                                </div>
+                            </article>
                         </Col>
 
-                        <Col md={6}>
-                            <div className="related-article-card h-100 p-3 border rounded">
-                                <h5>Why Cooking Can Feel Frustrating</h5>
-                                <p>
-                                    Understand common cooking challenges and
-                                    discover ways to make cooking easier.
-                                </p>
-                                <Link to="/articles/thingsthatmakecookingfrustrating/">
-                                    Read Article →
-                                </Link>
-                            </div>
+                        <Col xs={12} sm={6} lg={6}>
+                            <article className="related-article-card h-100">
+                                <div className="related-article-content">
+                                    <span className="article-category">Cooking Tips</span>
+                                    <h3>Why Cooking Can Feel Frustrating</h3>
+                                    <p>
+                                        Explore common kitchen challenges and discover
+                                        simple ways to make everyday cooking easier
+                                        and more enjoyable.
+                                    </p>
+                                    <Link
+                                        to="/articles/thingsthatmakecookingfrustrating/"
+                                        className="read-article-btn"
+                                    >
+                                        Read Article <span className="article-arrow">→</span>
+                                    </Link>
+                                </div>
+                            </article>
                         </Col>
 
                     </Row>
 
-                    <div className="text-center mt-4">
-                        <Link to="/articles/" className="btn btn-outline-success">
-                            Explore All Articles
+                    <div className="text-center mt-5">
+                        <Link
+                            to="/articles/"
+                            className="explore-articles-btn"
+                        >
+                            Explore All Articles <span>→</span>
                         </Link>
                     </div>
+
                 </section>
 
             </div>

@@ -3,7 +3,6 @@ import Image from "react-bootstrap/Image";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import YouTube from 'react-youtube';
-import MediaQuery from 'react-responsive';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
 import { faCarrot } from "@fortawesome/free-solid-svg-icons";
@@ -13,23 +12,34 @@ import RecipeSchema from "./RecipeSchema";
 
 class Upma extends Component {
   render() {
-    const optsDesktop = {
-      height: "720",
-      width: "100%",
-      playerVars: {
-        origin: "https://fearlessvegetarian.netlify.app",
-        rel: 0,
-      },
-    };
 
-    const optsMobile = {
-      height: "550",
-      width: "100%",
-      playerVars: {
-        origin: "https://fearlessvegetarian.netlify.app",
-        rel: 0,
+    const relatedRecipes = [
+      {
+        title: "Pav Bhaji",
+        image: "/pavbhaji.jpg",
+        alt: "Mumbai-style Pav Bhaji",
+        description:
+          "A popular Mumbai street food made with a flavorful mashed vegetable curry served with buttery toasted pav.",
+        link: "/pavbhaji"
       },
-    };
+      {
+        title: "Couscous",
+        image: "/couscous.jpg",
+        alt: "Easy and flavorful Couscous",
+        description:
+          "A delicious and easy couscous dish prepared with fresh ingredients and simple seasonings.",
+        link: "/couscous"
+      },
+      {
+        title: "Aloo Gobi",
+        image: "/aloogobi.jpg",
+        alt: "Indian Aloo Gobi",
+        description:
+          "A classic North Indian curry made with potatoes, cauliflower, and aromatic Indian spices.",
+        link: "/aloogobi"
+      }
+    ];
+
 
     return (
       <div className="recipe-page">
@@ -439,21 +449,22 @@ class Upma extends Component {
 
         </section>
 
-
         {/* Preparation Video */}
-        <section className="recipe-video">
+        <section>
           <h2>Upma Preparation Video</h2>
-          <div>
-            <MediaQuery maxWidth={767}>
-              <YouTube videoId="_gl_nFzJYz0" opts={optsMobile} />
-            </MediaQuery>
-            <MediaQuery minWidth={767}>
-              <YouTube videoId="_gl_nFzJYz0" opts={optsDesktop} />
-            </MediaQuery>
+          <div className="youtube-container">
+            <YouTube
+              videoId="_gl_nFzJYz0"
+              opts={{
+                width: "100%",
+                height: "500",
+                playerVars: {
+                  autoplay: 0
+                }
+              }}
+            />
           </div>
-
         </section>
-
 
         {/* You May Also Like */}
         <section className="you-may-also-like">
@@ -461,90 +472,47 @@ class Upma extends Component {
           <h2>You May Also Like</h2>
 
           <Row className="g-4">
+            {relatedRecipes.map((recipe, index) => (
+              <Col
+                xs={12}
+                sm={6}
+                md={4}
+                key={index}
+              >
+                <article className="recipe-card h-100">
 
-            {/* Pav Bhaji */}
-            <Col xs={12} sm={6} md={4}>
+                  <Image
+                    src={recipe.image}
+                    alt={recipe.alt}
+                    fluid
+                    rounded
+                    thumbnail
+                    loading="lazy"
+                  />
 
-              <article className="recipe-card">
+                  <div className="recipe-card-content">
 
-                <Image
-                  src="/pavbhaji.jpg"
-                  alt="Mumbai-style Pav Bhaji"
-                  thumbnail
-                  rounded
-                  fluid
-                  loading="lazy"
-                />
+                    <h3 className="recipe-card-title">
+                      {recipe.title}
+                    </h3>
 
-                <h3>Pav Bhaji</h3>
+                    <p className="recipe-card-description">
+                      {recipe.description}
+                    </p>
 
-                <Link
-                  to="/pavbhaji"
-                  className="btn btn-primary"
-                >
-                  View Recipe
-                </Link>
+                  </div>
 
-              </article>
+                  <Link
+                    to={recipe.link}
+                    className="view-recipe-btn"
+                  >
+                    <span>View Recipe</span>
+                    <i className="fas fa-arrow-right"></i>
+                  </Link>
 
-            </Col>
-
-
-            {/* Couscous */}
-            <Col xs={12} sm={6} md={4}>
-
-              <article className="recipe-card">
-
-                <Image
-                  src="/couscous.jpg"
-                  alt="Easy and flavorful Couscous"
-                  thumbnail
-                  rounded
-                  fluid
-                  loading="lazy"
-                />
-
-                <h3>Couscous</h3>
-
-                <Link
-                  to="/couscous"
-                  className="btn btn-primary"
-                >
-                  View Recipe
-                </Link>
-
-              </article>
-
-            </Col>
-
-
-            {/* Aloo Gobi */}
-            <Col xs={12} sm={6} md={4}>
-
-              <article className="recipe-card">
-
-                <Image
-                  src="/aloogobi.jpg"
-                  alt="Indian Aloo Gobi"
-                  thumbnail
-                  rounded
-                  fluid
-                  loading="lazy"
-                />
-
-                <h3>Aloo Gobi</h3>
-
-                <Link
-                  to="/aloogobi"
-                  className="btn btn-primary"
-                >
-                  View Recipe
-                </Link>
-
-              </article>
-
-            </Col>
-
+                </article>
+              </Col>
+            ))}
           </Row>
 
         </section>
