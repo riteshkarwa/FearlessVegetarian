@@ -6,6 +6,7 @@ import YouTube from 'react-youtube';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
 import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import RecipeSchema from "./RecipeSchema";
@@ -507,7 +508,7 @@ class Upma extends Component {
                     className="view-recipe-btn"
                   >
                     <span>View Recipe</span>
-                    <i className="fas fa-arrow-right"></i>
+                    <FontAwesomeIcon icon={faArrowRight} />
                   </Link>
 
                 </article>

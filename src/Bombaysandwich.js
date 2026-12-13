@@ -8,9 +8,52 @@ import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import { faCarrot } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class Bombaysandwich extends Component {
   render() {
+    const relatedRecipes = [
+      {
+        title: "South Indian Upma",
+        image: "/upma.jpg",
+        alt: "South Indian Upma",
+        description:
+          "A comforting South Indian breakfast made with semolina, vegetables, aromatic spices, and fresh herbs.",
+        link: "/upma"
+      },
+      {
+        title: "Any Time Potato",
+        image: "/potato.png",
+        alt: "Any Time Potato",
+        description:
+          "A flavorful and versatile potato recipe seasoned with aromatic Indian spices for an easy everyday side dish.",
+        link: "/potato"
+      },
+      {
+        title: "Mexican Rice and Beans",
+        image: "/ricebeans.jpg",
+        alt: "Mexican Rice and Beans",
+        description:
+          "A hearty and flavorful vegetarian meal combining seasoned rice, protein-rich beans, vegetables, and Mexican spices.",
+        link: "/riceandbeans"
+      },
+      {
+        title: "Aloo Gobi",
+        image: "/aloogobi.jpg",
+        alt: "Aloo Gobi",
+        description:
+          "A classic Indian vegetarian dish made with potatoes, cauliflower, and aromatic spices.",
+        link: "/aloogobi"
+      },
+      {
+        title: "Cabbage Curry",
+        image: "/cabbage.jpg",
+        alt: "Cabbage Curry",
+        description:
+          "A simple and delicious Indian cabbage curry cooked with aromatic spices for a wholesome vegetarian side dish.",
+        link: "/cabbage"
+      }
+    ];
     return (
       <div>
         <RecipeSchema
@@ -100,6 +143,8 @@ class Bombaysandwich extends Component {
           loading="lazy"
           className="recipe-image mx-auto d-block"
         />
+
+        {/* Preparation Video */}
         <section>
           <h2>Bombay Sandwich Video</h2>
           <div className="ratio ratio-1x1 video-container">
@@ -110,8 +155,10 @@ class Bombaysandwich extends Component {
             ></iframe>
           </div>
         </section>
+
         {/* Related Vegetarian Recipes */}
-        <section className="related-recipes">
+        <section className="you-may-also-like">
+
           <h2>Related Vegetarian Recipes</h2>
 
           <p className="related-recipes-intro">
@@ -121,138 +168,49 @@ class Bombaysandwich extends Component {
           </p>
 
           <Row className="g-4">
+            {relatedRecipes.map((recipe, index) => (
+              <Col
+                xs={12}
+                sm={6}
+                md={4}
+                key={index}
+              >
+                <article className="recipe-card h-100">
 
-            {/* South Indian Upma */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/upma" className="related-recipe-link">
                   <Image
-                    src="/upma.jpg"
-                    alt="South Indian Upma"
+                    src={recipe.image}
+                    alt={recipe.alt}
                     fluid
                     rounded
-                    className="related-recipe-image"
+                    thumbnail
+                    loading="lazy"
                   />
 
-                  <h3>South Indian Upma</h3>
+                  <div className="recipe-card-content">
 
-                  <p>
-                    A comforting South Indian breakfast made with semolina,
-                    vegetables, aromatic spices, and fresh herbs.
-                  </p>
+                    <h3 className="recipe-card-title">
+                      {recipe.title}
+                    </h3>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
+                    <p className="recipe-card-description">
+                      {recipe.description}
+                    </p>
 
-            {/* Any Time Potato */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/potato" className="related-recipe-link">
-                  <Image
-                    src="/potato.png"
-                    alt="Any Time Potato"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+                  </div>
 
-                  <h3>Any Time Potato</h3>
+                  <Link
+                    to={recipe.link}
+                    className="view-recipe-btn"
+                  >
+                    <span>View Recipe</span>
+                    <FontAwesomeIcon icon={faArrowRight} />
+                  </Link>
 
-                  <p>
-                    A flavorful and versatile potato recipe seasoned with
-                    aromatic Indian spices for an easy everyday side dish.
-                  </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
-
-            {/* Mexican Rice and Beans */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/riceandbeans" className="related-recipe-link">
-                  <Image
-                    src="/ricebeans.jpg"
-                    alt="Mexican Rice and Beans"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Mexican Rice and Beans</h3>
-
-                  <p>
-                    A hearty and flavorful vegetarian meal combining seasoned
-                    rice, protein-rich beans, vegetables, and Mexican spices.
-                  </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
-
-            {/* Aloo Gobi */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/aloogobi" className="related-recipe-link">
-                  <Image
-                    src="/aloogobi.jpg"
-                    alt="Aloo Gobi"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Aloo Gobi</h3>
-
-                  <p>
-                    A classic Indian vegetarian dish made with potatoes,
-                    cauliflower, and aromatic spices.
-                  </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
-
-            {/* Cabbage Curry */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/cabbage" className="related-recipe-link">
-                  <Image
-                    src="/cabbage.jpg"
-                    alt="Cabbage Curry"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Cabbage Curry</h3>
-
-                  <p>
-                    A simple and delicious Indian cabbage curry cooked with
-                    aromatic spices for a wholesome vegetarian side dish.
-                  </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
-
+                </article>
+              </Col>
+            ))}
           </Row>
+
         </section>
       </div>
     );

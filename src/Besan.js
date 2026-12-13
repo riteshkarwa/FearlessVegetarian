@@ -10,6 +10,8 @@ import { Helmet } from "react-helmet";
 import RecipeSchema from "./RecipeSchema";
 import { Link } from "react-router-dom";
 import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
+
 
 class Besan extends Component {
   render() {
@@ -22,6 +24,49 @@ class Besan extends Component {
       height: '550',
       width: '325',
     };
+
+    const relatedRecipes = [
+      {
+        title: "Masoor Dal (Lentil Soup Curry)",
+        image: "/lentil.jpg",
+        alt: "Masoor Dal Lentil Soup Curry",
+        description:
+          "A comforting and flavorful Indian lentil curry made with red lentils and aromatic spices.",
+        link: "/lentil"
+      },
+      {
+        title: "Dal Makhani",
+        image: "/dalmakhani.jpg",
+        alt: "Creamy Dal Makhani made with black lentils and kidney beans",
+        description:
+          "A rich and creamy North Indian lentil dish made with black lentils, kidney beans, and spices.",
+        link: "/dalmakhani"
+      },
+      {
+        title: "Rajmah (Kidney Bean Curry)",
+        image: "/rajmah.jpg",
+        alt: "Rajmah Kidney Bean Curry with aromatic Indian spices",
+        description:
+          "A hearty North Indian kidney bean curry simmered in a flavorful tomato and spice-based sauce.",
+        link: "/rajmah"
+      },
+      {
+        title: "Black Eyed Peas Curry",
+        image: "/blackeyedbeans.jpg",
+        alt: "Indian Black Eyed Peas Curry",
+        description:
+          "A hearty vegetarian curry made with black eyed peas, tomatoes, and aromatic Indian spices.",
+        link: "/blackeyedbeans"
+      },
+      {
+        title: "Quinoa Moong Dal Khichdi",
+        image: "/quinoamoongdal.jpg",
+        alt: "Quinoa Moong Dal Khichdi with lentils and aromatic spices",
+        description:
+          "A nutritious and comforting one-pot meal made with quinoa, moong dal, and aromatic spices.",
+        link: "/quinoamoongdal"
+      }
+    ];
 
     return (
       <div>
@@ -194,6 +239,8 @@ class Besan extends Component {
           loading="lazy"
           className="recipe-image"
         />
+
+        {/* Preparation Video */}
         <div>
           <h2>Chickpea Flour Curry, Besan Curry Preparation video</h2>
           <MediaQuery maxWidth={767}>
@@ -203,8 +250,10 @@ class Besan extends Component {
             <YouTube videoId="opne5JUDkGI" opts={optsDesktop} />
           </MediaQuery>
         </div>
+
         {/* You May Also Like */}
-        <section className="related-recipes">
+        <section className="you-may-also-like">
+
           <h2>You May Also Like</h2>
 
           <p className="related-recipes-intro">
@@ -213,153 +262,49 @@ class Besan extends Component {
           </p>
 
           <Row className="g-4">
+            {relatedRecipes.map((recipe, index) => (
+              <Col
+                xs={12}
+                sm={6}
+                md={4}
+                key={index}
+              >
+                <article className="recipe-card h-100">
 
-            {/* Masoor Dal */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/lentil"
-                  className="related-recipe-link"
-                >
                   <Image
-                    src="/lentil.jpg"
-                    alt="Masoor Dal Lentil Soup Curry"
+                    src={recipe.image}
+                    alt={recipe.alt}
                     fluid
                     rounded
-                    className="related-recipe-image"
+                    thumbnail
+                    loading="lazy"
                   />
 
-                  <h3>Masoor Dal (Lentil Soup Curry)</h3>
+                  <div className="recipe-card-content">
 
-                  <p>
-                    A comforting and flavorful Indian lentil curry
-                    made with red lentils and aromatic spices.
-                  </p>
+                    <h3 className="recipe-card-title">
+                      {recipe.title}
+                    </h3>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
+                    <p className="recipe-card-description">
+                      {recipe.description}
+                    </p>
 
-            {/* Dal Makhani */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/dalmakhani"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/dalmakhani.jpg"
-                    alt="Creamy Dal Makhani made with black lentils and kidney beans"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+                  </div>
 
-                  <h3>Dal Makhani</h3>
+                  <Link
+                    to={recipe.link}
+                    className="view-recipe-btn"
+                  >
+                    <span>View Recipe</span>
+                    <FontAwesomeIcon icon={faArrowRight} />
+                  </Link>
 
-                  <p>
-                    A rich and creamy North Indian lentil dish
-                    made with black lentils, kidney beans, and spices.
-                  </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
-
-            {/* Rajmah */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/rajmah"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/rajmah.jpg"
-                    alt="Rajmah Kidney Bean Curry with aromatic Indian spices"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Rajmah (Kidney Bean Curry)</h3>
-
-                  <p>
-                    A hearty North Indian kidney bean curry
-                    simmered in a flavorful tomato and spice-based sauce.
-                  </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
-
-            {/* Black Eyed Peas Curry */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/blackeyedbeans"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/blackeyedbeans.jpg"
-                    alt="Indian Black Eyed Peas Curry"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Black Eyed Peas Curry</h3>
-
-                  <p>
-                    A hearty vegetarian curry made with black eyed
-                    peas, tomatoes, and aromatic Indian spices.
-                  </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
-
-            {/* Quinoa Moong Dal Khichdi */}
-            <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/quinoamoongdal"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/quinoamoongdal.jpg"
-                    alt="Quinoa Moong Dal Khichdi with lentils and aromatic spices"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Quinoa Moong Dal Khichdi</h3>
-
-                  <p>
-                    A nutritious and comforting one-pot meal made
-                    with quinoa, moong dal, and aromatic spices.
-                  </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
-                </Link>
-              </article>
-            </Col>
-
+                </article>
+              </Col>
+            ))}
           </Row>
+
         </section>
       </div>
     );

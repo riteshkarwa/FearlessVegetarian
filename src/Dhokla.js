@@ -6,7 +6,7 @@ import Col from "react-bootstrap/Col";
 import YouTube from "react-youtube";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
-import { faUtensils } from "@fortawesome/free-solid-svg-icons";
+import { faUtensils, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 
@@ -338,7 +338,7 @@ class Dhokla extends Component {
                                         className="view-recipe-btn"
                                     >
                                         <span>View Recipe</span>
-                                        <i className="fas fa-arrow-right"></i>
+                                        <FontAwesomeIcon icon={faArrowRight} />
                                     </Link>
                                 </article>
                             </Col>
