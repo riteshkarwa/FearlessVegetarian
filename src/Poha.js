@@ -17,7 +17,7 @@ class Poha extends Component {
           name="Traditional Indian Poha (Flattened Rice Breakfast)"
           description="Traditional Indian Poha made with flattened rice, potatoes, peanuts, curry leaves, onions, and aromatic spices. This quick, healthy, and flavorful vegetarian breakfast is ready in just 35 minutes."
           image="https://fearlessvegetarian.netlify.app/poha.jpg"
-          url="https://fearlessvegetarian.netlify.app/poha"
+          url="https://fearlessvegetarian.netlify.app/poha/"
 
           prepTime="PT15M"
           cookTime="PT20M"

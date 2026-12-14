@@ -83,7 +83,7 @@ class Dhokla extends Component {
                     "A popular Indian breakfast made with flattened rice, onions, and aromatic spices.",
                 image: "/poha.jpg",
                 alt: "Indian poha breakfast",
-                link: "/poha"
+                link: "/poha/"
             },
             {
                 title: "Curd Rice",

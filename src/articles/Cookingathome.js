@@ -82,7 +82,7 @@ class CookingAtHome extends Component {
 
                     <meta
                         property="og:url"
-                        content="https://fearlessvegetarian.netlify.app/articles/cookingathome"
+                        content="https://fearlessvegetarian.netlify.app/articles/cookingathome/"
                     />
 
 

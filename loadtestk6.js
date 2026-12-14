@@ -39,7 +39,7 @@ export default function () {
   check(res6, { 'status was 200': (r) => r.status == 200 });
   sleep(1);
 
-  const res7 = http.get('https://fearlessvegetarian.netlify.app/blackeyedbeans');
+  const res7 = http.get('https://fearlessvegetarian.netlify.app/blackeyedbeans/');
   check(res7, { 'status was 200': (r) => r.status == 200 });
   sleep(1);
 
