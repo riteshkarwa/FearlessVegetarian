@@ -1,25 +1,31 @@
+
 import React, { Component } from "react";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faEnvelope } from '@fortawesome/free-solid-svg-icons'
-import { faPhone } from '@fortawesome/free-solid-svg-icons'
-import Image from 'react-bootstrap/Image'
-import { Helmet } from "react-helmet"
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faEnvelope, faPhone, faGlobe } from "@fortawesome/free-solid-svg-icons";
+import Image from "react-bootstrap/Image";
+import { Helmet } from "react-helmet";
 
 class Erayba extends Component {
     render() {
         return (
-            <div>
+            <div className="erayba-page">
                 <Helmet>
                     <meta charSet="utf-8" />
                     <title>Erayba India | Professional Vegan Hair Care & Salon Products</title>
-                    <link rel="canonical" href="https://fearlessvegetarian.netlify.app/articles/erayba/" />
+
+                    <link
+                        rel="canonical"
+                        href="https://fearlessvegetarian.netlify.app/articles/erayba/"
+                    />
+
                     <meta
                         name="description"
-                        content="Discover Erayba India's professional vegan hair care products. Trusted by salons and hair professionals worldwide, Erayba combines innovation, sustainability, and premium ingredients for healthier, more beautiful hair."
+                        content="Discover Erayba India's professional vegan hair care products. Explore salon-quality hair care, hair color, and treatments at Erayba.in. Trusted by hair professionals worldwide."
                     />
+
                     <meta
                         name="keywords"
-                        content="Erayba India, vegan hair care, professional salon products, cruelty free hair care, vegan hair color, hair treatment, salon shampoo, hair mask, professional hair cosmetics, sustainable beauty, organic hair products"
+                        content="Erayba India, Erayba.in, vegan hair care, professional salon products, cruelty free hair care, vegan hair color, hair treatment, salon shampoo, hair mask, professional hair cosmetics, sustainable beauty"
                     />
 
                     <meta
@@ -29,7 +35,7 @@ class Erayba extends Component {
 
                     <meta
                         property="og:description"
-                        content="Premium vegan and cruelty-free hair care solutions for salons, stylists, and beauty professionals across India."
+                        content="Discover professional vegan and cruelty-free hair care solutions for salons, stylists, and beauty professionals across India."
                     />
 
                     <meta
@@ -39,9 +45,12 @@ class Erayba extends Component {
 
                     <meta
                         property="og:url"
-                        content="https://fearlessvegetarian.netlify.app/erayba"
+                        content="https://fearlessvegetarian.netlify.app/articles/erayba/"
                     />
+
+                    <meta property="og:type" content="article" />
                 </Helmet>
+
                 <h1>
                     Erayba India – Professional Vegan Hair Care for Salons and Beauty Professionals
                 </h1>
@@ -53,6 +62,7 @@ class Erayba extends Component {
                     fluid
                     alt="Erayba India Professional Vegan Hair Care Products"
                 />
+
                 <h2>About Erayba India</h2>
 
                 <p>
@@ -106,15 +116,32 @@ class Erayba extends Component {
 
                 <p>
                     For product information, salon partnerships, training opportunities, and
-                    distribution inquiries, please contact us:
+                    distribution inquiries, please contact Erayba India:
                 </p>
 
                 <p>
-                    <FontAwesomeIcon icon={faEnvelope} /> anarabiocosmetic@gmail.com
+                    <FontAwesomeIcon icon={faGlobe} style={{ marginRight: "8px" }} />
+                    <a
+                        href="https://erayba.in"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        www.erayba.in
+                    </a>
                 </p>
 
                 <p>
-                    <FontAwesomeIcon icon={faPhone} /> +91 96190 00315
+                    <FontAwesomeIcon icon={faEnvelope} style={{ marginRight: "8px" }} />
+                    <a href="mailto:anarabiocosmetic@gmail.com">
+                        anarabiocosmetic@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <FontAwesomeIcon icon={faPhone} style={{ marginRight: "8px" }} />
+                    <a href="tel:+919619000315">
+                        +91 96190 00315
+                    </a>
                 </p>
             </div>
         );

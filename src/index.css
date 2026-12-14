@@ -2697,3 +2697,17 @@ button.contact-submit:focus-visible {
         font-size: 15px;
     }
 }
+
+
+/* Erayba page links */
+.erayba-page a {
+    color: #d65d22;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.erayba-page a:hover {
+    color: #a94316;
+    text-decoration: underline;
+}

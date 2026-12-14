@@ -635,7 +635,7 @@ class Home extends Component {
 
                         <Button
                           as={Link}
-                          to="/rajma"
+                          to="/rajmah"
                           variant="outline-success"
                         >
                           View Recipe

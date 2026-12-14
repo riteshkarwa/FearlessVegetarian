@@ -6,10 +6,9 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
-import { faLeaf } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema"
 import YouTube from 'react-youtube';
-import { faCarrot, faBowlFood } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faBowlFood, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class Khichdi extends Component {
   render() {
@@ -190,45 +189,156 @@ class Khichdi extends Component {
             />
           </div>
         </div>
-        <h2>Related Vegetarian Recipes</h2>
-        <ul style={{
-          listStyle: "none",
-          padding: 0,
-          marginTop: "20px"
-        }}>
-          <li style={{ marginBottom: "12px" }}>
-            <FontAwesomeIcon
-              icon={faLeaf}
-              style={{ color: "#28a745", marginRight: "10px" }}
-            />
-            <Link to="/quinoamoongdal" className="recipe-link">Quinoa Moong Dal Khichdi</Link>
-          </li>
-          <li style={{ marginBottom: "12px" }}>
-            <FontAwesomeIcon
-              icon={faLeaf}
-              style={{ color: "#28a745", marginRight: "10px" }}
-            />
-            <Link to="/dalmakhani" className="recipe-link">Dal Makhani</Link>
-          </li>
-          <li style={{ marginBottom: "12px" }}>
-            <FontAwesomeIcon
-              icon={faLeaf}
-              style={{ color: "#28a745", marginRight: "10px" }}
-            />
-            <Link to="/rajmah" className="recipe-link">Rajma Masala</Link></li>
-          <li style={{ marginBottom: "12px" }}>
-            <FontAwesomeIcon
-              icon={faLeaf}
-              style={{ color: "#28a745", marginRight: "10px" }}
-            />
-            <Link to="/blackeyedbeans" className="recipe-link">Black Eyed Peas Curry</Link></li>
-          <li style={{ marginBottom: "12px" }}>
-            <FontAwesomeIcon
-              icon={faLeaf}
-              style={{ color: "#28a745", marginRight: "10px" }}
-            />
-            <Link to="/aloogobi" className="recipe-link">Aloo Gobi</Link></li>
-        </ul>
+
+        {/* Related Vegetarian Recipes */}
+        <section className="you-may-also-like">
+          <h2>Related Vegetarian Recipes</h2>
+
+          <p className="related-recipes-intro">
+            Explore more delicious Indian vegetarian recipes,
+            including comforting curries and wholesome one-pot meals.
+          </p>
+
+          <Row className="g-4">
+
+            {/* Quinoa Moong Dal Khichdi */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/quinoamoongdal.jpg"
+                  alt="Quinoa Moong Dal Khichdi"
+                  fluid
+                  rounded
+                  thumbnail
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Quinoa Moong Dal Khichdi
+                  </h3>
+                  <p className="recipe-card-description">
+                    A wholesome one-pot meal made with quinoa,
+                    protein-rich moong dal, and aromatic spices.
+                  </p>
+                </div>
+                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
+
+            {/* Dal Makhani */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/dalmakhani.jpg"
+                  alt="Dal Makhani"
+                  fluid
+                  rounded
+                  thumbnail
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Dal Makhani
+                  </h3>
+                  <p className="recipe-card-description">
+                    A rich and creamy North Indian lentil curry
+                    prepared with black lentils, kidney beans,
+                    and aromatic spices.
+                  </p>
+                </div>
+                <Link to="/dalmakhani" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
+
+            {/* Rajma Masala */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/rajmah.jpg"
+                  alt="Rajma Masala"
+                  fluid
+                  rounded
+                  thumbnail
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Rajma Masala
+                  </h3>
+                  <p className="recipe-card-description">
+                    A comforting Indian kidney bean curry
+                    cooked in a flavorful onion and tomato gravy.
+                  </p>
+                </div>
+                <Link to="/rajmah" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
+
+            {/* Black Eyed Peas Curry */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/blackeyedbeans.jpg"
+                  alt="Black Eyed Peas Curry"
+                  fluid
+                  rounded
+                  thumbnail
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Black Eyed Peas Curry
+                  </h3>
+                  <p className="recipe-card-description">
+                    A hearty vegetarian curry made with black-eyed
+                    peas, tomatoes, and traditional Indian spices.
+                  </p>
+                </div>
+                <Link to="/blackeyedbeans" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
+
+            {/* Aloo Gobi */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/aloogobi.jpg"
+                  alt="Aloo Gobi"
+                  fluid
+                  rounded
+                  thumbnail
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Aloo Gobi
+                  </h3>
+                  <p className="recipe-card-description">
+                    A classic Indian dry curry made with potatoes,
+                    cauliflower, and aromatic spices.
+                  </p>
+                </div>
+                <Link to="/aloogobi" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
+
+          </Row>
+        </section>
       </div>
     );
   }
