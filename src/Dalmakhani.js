@@ -1,61 +1,73 @@
+
 import React, { Component } from "react";
-import Image from 'react-bootstrap/Image';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faClock } from '@fortawesome/free-regular-svg-icons';
-import Row from 'react-bootstrap/Row';
-import Col from 'react-bootstrap/Col';
+import Image from "react-bootstrap/Image";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faClock } from "@fortawesome/free-regular-svg-icons";
+import Row from "react-bootstrap/Row";
+import Col from "react-bootstrap/Col";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
 
-
 class DalMakhani extends Component {
     render() {
         return (
-            <div>
+            <div className="recipe-page">
+
                 <RecipeSchema
                     name="Dal Makhani Recipe (Punjabi Black Lentil Curry)"
                     description="Authentic Dal Makhani made with whole black lentils (urad dal), kidney beans, butter, and aromatic Indian spices. This rich and creamy Punjabi curry is slow-cooked for deep flavor and pairs perfectly with naan or rice."
                     image="https://fearlessvegetarian.netlify.app/dalmakhani.jpg"
-                    url="https://fearlessvegetarian.netlify.app/dalmakhani"
+                    url="https://fearlessvegetarian.netlify.app/dalmakhani/"
                     prepTime="PT8H"
-                    cookTime="PT2H"
-                    totalTime="PT10H"
-                    recipeYield="2 Servings"
+                    cookTime="PT2H45M"
+                    totalTime="PT10H45M"
+                    recipeYield="2 servings"
                     ingredients={[
                         "1 cup whole black gram (urad dal)",
                         "1/4 cup red kidney beans (rajma)",
                         "2 tablespoons Dal Makhani masala",
                         "1 tablespoon coriander powder",
                         "1 tablespoon garam masala",
-                        "1 tablespoon Kitchen King spice",
-                        "1 teaspoon cumin seeds",
+                        "1 tablespoon Kitchen King masala",
+                        "1 tablespoon cumin seeds",
+                        "1/8 teaspoon red chili powder",
                         "1 onion",
                         "2 tomatoes",
                         "2 pieces ginger",
+                        "Garlic, as needed",
                         "2 bay leaves",
                         "2 green cardamoms",
                         "1 black cardamom",
                         "5 cloves",
+                        "Olive oil, as needed",
                         "Salt to taste",
-                        "Butter",
-                        "Kasuri methi (dried fenugreek leaves)"
+                        "Butter, as needed",
+                        "1/2 teaspoon kasuri methi (dried fenugreek leaves)"
                     ]}
                     instructions={[
-                        "Soak urad dal and rajma for 8 hours or overnight.",
-                        "Pressure cook the soaked lentils and beans until soft.",
-                        "Prepare onion, tomato, ginger, garlic, and clove puree.",
-                        "Heat oil and sauté cumin seeds, bay leaves, cardamoms, and onions.",
-                        "Add tomato puree and cook until oil separates.",
-                        "Add Dal Makhani masala, coriander powder, garam masala, and Kitchen King spice.",
-                        "Add cooked lentils and beans to the masala.",
+                        "Rinse the urad dal and kidney beans thoroughly. Soak them in fresh water for 6 to 8 hours or overnight.",
+                        "Drain the soaked lentils and beans. Add fresh water and pressure cook for approximately 35 to 40 minutes, until soft.",
+                        "Allow the pressure to release naturally. Check that the urad dal and kidney beans are completely tender.",
+                        "Heat olive oil in a non-stick pan.",
+                        "Blend the ginger, garlic, tomatoes, onion, and cloves into a smooth puree.",
+                        "Add the puree to the heated pan.",
+                        "Add the bay leaf, crushed black cardamom, green cardamoms, and cumin seeds.",
+                        "Add finely chopped onion and saute until golden or light brown.",
+                        "Cook the tomato mixture until the raw smell disappears.",
+                        "Add Dal Makhani masala, chili powder, garam masala, coriander powder, and Kitchen King masala.",
+                        "Mix the spices thoroughly and cook for approximately 10 minutes.",
+                        "Lightly mash some of the cooked lentils and kidney beans.",
+                        "Add the cooked lentils and beans to the masala.",
+                        "Add approximately one cup of water and mix well.",
                         "Simmer on low heat for 60 minutes, stirring occasionally.",
-                        "Add butter, kasuri methi, and more water if needed.",
-                        "Cook for another 60 minutes for rich flavor.",
-                        "Serve hot with naan, roti, or rice."
+                        "Crush the kasuri methi between your palms and add it to the dal. Adjust salt to taste.",
+                        "Add butter and additional water as needed. Cook for another 60 minutes on low heat.",
+                        "Serve hot with garlic naan, roti, or rice."
                     ]}
                 />
+
                 <Helmet>
                     <meta charSet="utf-8" />
 
@@ -65,7 +77,7 @@ class DalMakhani extends Component {
 
                     <link
                         rel="canonical"
-                        href="https://fearlessvegetarian.netlify.app/dalmakhani"
+                        href="https://fearlessvegetarian.netlify.app/dalmakhani/"
                     />
 
                     <meta
@@ -91,7 +103,7 @@ class DalMakhani extends Component {
 
                     <meta
                         property="og:url"
-                        content="https://fearlessvegetarian.netlify.app/dalmakhani"
+                        content="https://fearlessvegetarian.netlify.app/dalmakhani/"
                     />
 
                     <meta
@@ -120,92 +132,191 @@ class DalMakhani extends Component {
                         content="https://fearlessvegetarian.netlify.app/dalmakhani.jpg"
                     />
                 </Helmet>
+
                 <h1>
-                    Dal Makhani Recipe (Punjabi Black Lentil Curry) – Rich, Creamy & Slow-Cooked
+                    Dal Makhani Recipe (Punjabi Black Lentil Curry) – Rich, Creamy &amp; Slow-Cooked
                 </h1>
-                <Row className="cooktimerow">
-                    <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 2 Servings</Col>
-                </Row>
-                <Row className="cooktimerow">
-                    <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 60 minutes</Col>
-                </Row>
-                <div className="ingredients"><h3>Ingredients</h3>
+
+                <p className="recipe-intro">
+                    Enjoy this rich and creamy Punjabi Dal Makhani made with whole black
+                    lentils (urad dal), kidney beans, butter, and aromatic Indian spices.
+                    Slow-cooked for deep flavor, this comforting North Indian curry pairs
+                    perfectly with garlic naan, roti, or steamed basmati rice.
+                </p>
+
+                <div className="recipe-time-info">
+
+                    <div className="recipe-time-item">
+                        <span className="material-symbols-outlined">restaurant</span>
+                        <strong className="recipe-time-value">2</strong>
+                        <span className="recipe-time-label">Servings</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">8 hrs</strong>
+                        <span className="recipe-time-label">Prep Time</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">2 hrs 45 min</strong>
+                        <span className="recipe-time-label">Cook Time</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">10 hrs 45 min</strong>
+                        <span className="recipe-time-label">Total Time</span>
+                    </div>
+
+                </div>
+
+                <p className="recipe-note">
+                    <strong>Cooking Tip:</strong> Soak the urad dal and kidney beans
+                    overnight for best results. Slow cooking allows the lentils to absorb
+                    the spices and develop the rich, creamy flavor of traditional
+                    Punjabi Dal Makhani.
+                </p>
+
+
+                {/* Ingredients */}
+                <div className="ingredients">
+                    <h3>Ingredients</h3>
+
                     <ul className="ingredient-list">
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            2 tablespoon Dal Makhani masala found in Indian store</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            1 tablespoon coriander powder </li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            1/8 teaspoon red chili powder</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            1 teaspoon cumin seeds</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            1 tablespoon Garam Masala spice found in Indian store</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            Salt as per taste</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            1 onion</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            1 tablespoon Kitchen King Spice found in Indian Store</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            5 piece of cloves</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            2 small piece of ginger peeled</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            2 Bay Leaves </li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            2 green cardamoms</li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            1 black cardamom </li>
-                        <li>
-                            <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
-                            2 Whole Tomatoes </li>
+                        {[
+                            "1 cup whole black gram (urad dal)",
+                            "1/4 cup red kidney beans (rajma)",
+                            "2 tablespoons Dal Makhani masala",
+                            "1 tablespoon coriander powder",
+                            "1 tablespoon garam masala",
+                            "1 tablespoon Kitchen King masala",
+                            "1/8 teaspoon red chili powder",
+                            "1 tablespoon cumin seeds",
+                            "1 onion",
+                            "2 whole tomatoes",
+                            "2 small pieces of peeled ginger",
+                            "Garlic, as needed",
+                            "2 bay leaves",
+                            "2 green cardamoms",
+                            "1 black cardamom",
+                            "5 cloves",
+                            "Olive oil, as needed",
+                            "Salt to taste",
+                            "Butter, as needed",
+                            "1/2 teaspoon kasuri methi (dried fenugreek leaves)"
+                        ].map((ingredient, index) => (
+                            <li key={index}>
+                                <FontAwesomeIcon
+                                    icon={faCarrot}
+                                    className="ingredient-icon"
+                                />
+                                {" "}{ingredient}
+                            </li>
+                        ))}
                     </ul>
                 </div>
-                <div className="ingredients"><h3>Instructions</h3>
+
+                {/* Instructions */}
+                <div className="ingredients">
+                    <h3>Instructions</h3>
+
                     <ol>
-                        <li>Add 1 cup Urad dal (black lentils) & 1⁄4 cup rajma (red kidney beans) to
-                            a large pot and rinse thoroughly a few times. Drain the water and pour 3 to 4 cups fresh water.
-                            Soak them for at least 6 to 8 hours. I usually soak them overnight.</li>
-                        <li>After they are soaked well, drain the water and pour 4 cups fresh water. Pressure cook on a medium heat for about 35 to 40 mins. </li>
-                        <li>When the pressure releases naturally, open the lid and check if the dal is well cooked.
-                            Both Red kidney beans and urad dal have to be softened. Press down a rajma and few urad dal in between your thumb and fore finger. They should get mashed very well easily.
+                        <li>
+                            Add 1 cup urad dal (black lentils) and 1/4 cup rajma
+                            (red kidney beans) to a large pot. Rinse thoroughly
+                            several times. Drain and add 3 to 4 cups of fresh
+                            water. Soak for 6 to 8 hours or overnight.
                         </li>
-                        <li>Add 1 tablespoon of olive oil in a non stick pan and heat it up.</li>
-                        <li>Add pieces of ginger, whole garlic, 2 tomatoes, 1 onion,  5 pieces of clove in a mixer or food processor and turn it
-                            into a fine puree.
+
+                        <li>
+                            Drain the soaked lentils and beans. Add approximately
+                            4 cups of fresh water and pressure cook for 35 to 40
+                            minutes, or until soft.
                         </li>
-                        <li>Add the puree to the non stick pan with oil heated up.</li>
-                        <li>Add 1 bay leaf, 1 black cardamom crushed in mortar and pestle, 2 green cardamoms crushed in mortar and pestle  and 1 tablespoon of cumin seeds to the pan. </li>
-                        <li>Saute them for half a minute. Then add 1 medium onion finely chopped. Saute until golden or light brown.</li>
-                        <li>Add tomato puree to the pan.</li>
-                        <li>Add 1 tablespoon chilli powder ,1 tablespoon garam masala, 1 tablespoon coriander powder, 1 tablespoon Kitchen King Masala
-                            (found in Indian store) to the pan
+
+                        <li>
+                            Allow the pressure to release naturally. Check that
+                            both the kidney beans and urad dal are completely
+                            tender and can be mashed easily between your fingers.
                         </li>
-                        <li>Mix all the contents in the pan.</li>
-                        <li>Cover the pan with a lid and cook it for 10 minutes.</li>
-                        <li>Mash the cooked lentils slightly and transfer to the pan.</li>
-                        <li>Stir well and add 1 cup of water.</li>
-                        <li>Cook the lentils for 60 minute on low flame. Keep stiring the contents of the pan in between.</li>
-                        <li>Taste the dal makhani. Add more salt as needed. Take 1⁄2 teaspoon kasuri methi (dried fenugreek leaves) and crush it in between your palms. Then add it. This brings out the flavor.</li>
-                        <li>Add 1 cup of water, some butter and cook the lentils for another 60 minutes.</li>
-                        <li>That is it your curry is ready. You can enjoy it with Garlic Naan or Roti(Indian bread less calories compared to Naan)</li>
+
+                        <li>
+                            Heat 1 tablespoon of olive oil in a non-stick pan.
+                        </li>
+
+                        <li>
+                            Add ginger, garlic, tomatoes, onion, and cloves to
+                            a blender or food processor. Blend into a smooth puree.
+                        </li>
+
+                        <li>
+                            Add the puree to the heated pan.
+                        </li>
+
+                        <li>
+                            Add 1 bay leaf, crushed black cardamom, 2 crushed
+                            green cardamoms, and cumin seeds.
+                        </li>
+
+                        <li>
+                            Add finely chopped onion and saute until golden
+                            or light brown.
+                        </li>
+
+                        <li>
+                            Cook the tomato mixture until the raw smell disappears.
+                        </li>
+
+                        <li>
+                            Add chili powder, garam masala, coriander powder,
+                            and Kitchen King masala.
+                        </li>
+
+                        <li>
+                            Mix all the ingredients thoroughly. Cover and cook
+                            for approximately 10 minutes.
+                        </li>
+
+                        <li>
+                            Lightly mash some of the cooked lentils and beans.
+                        </li>
+
+                        <li>
+                            Add the cooked lentils and kidney beans to the masala.
+                        </li>
+
+                        <li>
+                            Add approximately 1 cup of water and mix well.
+                        </li>
+
+                        <li>
+                            Simmer the lentils on low heat for 60 minutes,
+                            stirring occasionally.
+                        </li>
+
+                        <li>
+                            Taste the dal and add more salt if needed. Crush
+                            1/2 teaspoon kasuri methi between your palms and
+                            add it to the curry.
+                        </li>
+
+                        <li>
+                            Add another cup of water and some butter. Cook
+                            for another 60 minutes on low heat.
+                        </li>
+
+                        <li>
+                            Your Dal Makhani is ready! Enjoy it hot with
+                            garlic naan, roti, or rice.
+                        </li>
                     </ol>
                 </div>
+
+                {/* Final Product */}
                 <h2>Final Product</h2>
+
                 <Image
                     src="/dalmakhani.jpg"
                     alt="Traditional Indian Dal Makhani made with black lentils, kidney beans, butter, and aromatic spices"
@@ -219,6 +330,7 @@ class DalMakhani extends Component {
                 {/* Preparation Video */}
                 <section>
                     <h2>Dal Makhani Preparation Video</h2>
+
                     <div className="ratio ratio-1x1 video-container">
                         <iframe
                             src="https://www.youtube.com/embed/g4WcrkJKDKo"
@@ -228,15 +340,14 @@ class DalMakhani extends Component {
                     </div>
                 </section>
 
-
                 {/* Related Vegetarian Recipes */}
                 <section className="you-may-also-like">
                     <h2>Related Vegetarian Recipes</h2>
 
                     <p className="related-recipes-intro">
-                        If you enjoyed this creamy Dal Makhani recipe, you may also like
-                        these flavorful and comforting vegetarian recipes. Perfect for
-                        everyday meals and family dinners.
+                        If you enjoyed this creamy Dal Makhani recipe, you may
+                        also like these flavorful and comforting vegetarian
+                        recipes. Perfect for everyday meals and family dinners.
                     </p>
 
                     <Row className="g-4">
@@ -251,13 +362,18 @@ class DalMakhani extends Component {
                                     rounded
                                     loading="lazy"
                                 />
+
                                 <div className="recipe-card-content">
-                                    <h3 className="recipe-card-title">Shahi Paneer</h3>
+                                    <h3 className="recipe-card-title">
+                                        Shahi Paneer
+                                    </h3>
                                     <p className="recipe-card-description">
-                                        Soft paneer cooked in a rich, creamy, and mildly spiced
-                                        Indian gravy for a delicious vegetarian curry.
+                                        Soft paneer cooked in a rich, creamy,
+                                        and mildly spiced Indian gravy for a
+                                        delicious vegetarian curry.
                                     </p>
                                 </div>
+
                                 <Link to="/paneer" className="view-recipe-btn">
                                     <span>View Recipe</span>
                                     <FontAwesomeIcon icon={faArrowRight} />
@@ -275,13 +391,18 @@ class DalMakhani extends Component {
                                     rounded
                                     loading="lazy"
                                 />
+
                                 <div className="recipe-card-content">
-                                    <h3 className="recipe-card-title">Okra Delight</h3>
+                                    <h3 className="recipe-card-title">
+                                        Okra Delight
+                                    </h3>
                                     <p className="recipe-card-description">
-                                        Tender okra cooked with aromatic spices for a flavorful
-                                        and easy vegetarian side dish.
+                                        Tender okra cooked with aromatic spices
+                                        for a flavorful and easy vegetarian
+                                        side dish.
                                     </p>
                                 </div>
+
                                 <Link to="/okra" className="view-recipe-btn">
                                     <span>View Recipe</span>
                                     <FontAwesomeIcon icon={faArrowRight} />
@@ -299,15 +420,18 @@ class DalMakhani extends Component {
                                     rounded
                                     loading="lazy"
                                 />
+
                                 <div className="recipe-card-content">
                                     <h3 className="recipe-card-title">
                                         Masoor Dal (Red Lentil Curry)
                                     </h3>
                                     <p className="recipe-card-description">
-                                        A comforting red lentil curry cooked with tomatoes,
-                                        aromatic spices, and fresh herbs.
+                                        A comforting red lentil curry cooked
+                                        with tomatoes, aromatic spices, and
+                                        fresh herbs.
                                     </p>
                                 </div>
+
                                 <Link to="/lentil" className="view-recipe-btn">
                                     <span>View Recipe</span>
                                     <FontAwesomeIcon icon={faArrowRight} />
@@ -325,16 +449,22 @@ class DalMakhani extends Component {
                                     rounded
                                     loading="lazy"
                                 />
+
                                 <div className="recipe-card-content">
                                     <h3 className="recipe-card-title">
                                         Black Eyed Peas Curry
                                     </h3>
                                     <p className="recipe-card-description">
-                                        Hearty black eyed peas simmered in a flavorful Indian
-                                        gravy with aromatic spices and herbs.
+                                        Hearty black eyed peas simmered in a
+                                        flavorful Indian gravy with aromatic
+                                        spices and herbs.
                                     </p>
                                 </div>
-                                <Link to="/blackeyedbeans" className="view-recipe-btn">
+
+                                <Link
+                                    to="/blackeyedbeans"
+                                    className="view-recipe-btn"
+                                >
                                     <span>View Recipe</span>
                                     <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
@@ -351,15 +481,18 @@ class DalMakhani extends Component {
                                     rounded
                                     loading="lazy"
                                 />
+
                                 <div className="recipe-card-content">
                                     <h3 className="recipe-card-title">
                                         South Indian Upma
                                     </h3>
                                     <p className="recipe-card-description">
-                                        A comforting South Indian breakfast made with semolina,
-                                        vegetables, aromatic spices, and fresh herbs.
+                                        A comforting South Indian breakfast
+                                        made with semolina, vegetables,
+                                        aromatic spices, and fresh herbs.
                                     </p>
                                 </div>
+
                                 <Link to="/upma" className="view-recipe-btn">
                                     <span>View Recipe</span>
                                     <FontAwesomeIcon icon={faArrowRight} />
@@ -377,16 +510,22 @@ class DalMakhani extends Component {
                                     rounded
                                     loading="lazy"
                                 />
+
                                 <div className="recipe-card-content">
                                     <h3 className="recipe-card-title">
                                         Quinoa Moong Dal Khichdi
                                     </h3>
                                     <p className="recipe-card-description">
-                                        A wholesome one-pot meal made with quinoa, moong dal,
-                                        vegetables, and aromatic Indian spices.
+                                        A wholesome one-pot meal made with
+                                        quinoa, moong dal, vegetables, and
+                                        aromatic Indian spices.
                                     </p>
                                 </div>
-                                <Link to="/quinoamoongdal" className="view-recipe-btn">
+
+                                <Link
+                                    to="/quinoamoongdal"
+                                    className="view-recipe-btn"
+                                >
                                     <span>View Recipe</span>
                                     <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
@@ -401,4 +540,4 @@ class DalMakhani extends Component {
     }
 }
 
-export default DalMakhani
+export default DalMakhani;
