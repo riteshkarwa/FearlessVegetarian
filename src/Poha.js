@@ -4,24 +4,13 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faClock } from '@fortawesome/free-regular-svg-icons';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import YouTube from 'react-youtube';
-import MediaQuery from 'react-responsive';
 import { Helmet } from "react-helmet";
 import RecipeSchema from "./RecipeSchema";
 import { Link } from "react-router-dom";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class Poha extends Component {
   render() {
-    const optsDesktop = {
-      height: '800',
-      width: '1000',
-    };
-
-    const optsMobile = {
-      height: '550',
-      width: '325',
-    };
     return (
       <div>
         <RecipeSchema
@@ -199,19 +188,27 @@ class Poha extends Component {
           thumbnail
           rounded
           loading="lazy"
-          className="recipe-image"
+          className="recipe-image mx-auto d-block"
         />
-        <div>
+
+        <section className="preparation-video">
           <h2>Poha Preparation Video</h2>
-          <MediaQuery maxWidth={767}>
-            <YouTube videoId="2FO9-kIQs20" opts={optsMobile} />
-          </MediaQuery>
-          <MediaQuery minWidth={767}>
-            <YouTube videoId="2FO9-kIQs20" opts={optsDesktop} />
-          </MediaQuery>
-        </div>
+
+          <div className="ratio ratio-1x1 video-container">
+            <iframe
+              src="https://www.youtube.com/embed/2FO9-kIQs20"
+              title="How to Make Poha"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            ></iframe>
+          </div>
+        </section>
+
+
         {/* Related Vegetarian Breakfast Recipes */}
-        <section className="related-recipes">
+        <section className="you-may-also-like">
           <h2>Related Vegetarian Breakfast Recipes</h2>
 
           <p className="related-recipes-intro">
@@ -223,162 +220,159 @@ class Poha extends Component {
 
             {/* Avocado Toast */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/avocado" className="related-recipe-link">
-                  <Image
-                    src="/avocado.jpg"
-                    alt="Avocado Toast"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Avocado Toast</h3>
-
-                  <p>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/avocado.jpg"
+                  alt="Avocado Toast"
+                  fluid
+                  rounded
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Avocado Toast</h3>
+                  <p className="recipe-card-description">
                     Creamy avocado spread over crispy toast for a simple,
                     nutritious, and satisfying vegetarian breakfast.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/avocado" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Bombay Masala Vegetable Sandwich */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/masalasandwich" className="related-recipe-link">
-                  <Image
-                    src="/masalasandwich.png"
-                    alt="Bombay Masala Vegetable Sandwich"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Bombay Masala Vegetable Sandwich</h3>
-
-                  <p>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/masalasandwich.png"
+                  alt="Bombay Masala Vegetable Sandwich"
+                  fluid
+                  rounded
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Bombay Masala Vegetable Sandwich
+                  </h3>
+                  <p className="recipe-card-description">
                     A flavorful Indian-style vegetable sandwich filled with
                     spiced potatoes and fresh vegetables.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/masalasandwich" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Quinoa Moong Dal Khichdi */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/quinoamoongdal" className="related-recipe-link">
-                  <Image
-                    src="/quinoamoongdal.jpg"
-                    alt="Quinoa Moong Dal Khichdi"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Quinoa Moong Dal Khichdi</h3>
-
-                  <p>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/quinoamoongdal.jpg"
+                  alt="Quinoa Moong Dal Khichdi"
+                  fluid
+                  rounded
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Quinoa Moong Dal Khichdi</h3>
+                  <p className="recipe-card-description">
                     A wholesome one-pot meal made with nutritious quinoa,
                     protein-rich moong dal, and aromatic spices.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Middle Eastern Couscous Salad */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/couscousbalsamic" className="related-recipe-link">
-                  <Image
-                    src="/couscousbalsamic.jpg"
-                    alt="Middle Eastern Couscous Salad"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Middle Eastern Couscous Salad</h3>
-
-                  <p>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/couscousbalsamic.jpg"
+                  alt="Middle Eastern Couscous Salad"
+                  fluid
+                  rounded
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Middle Eastern Couscous Salad
+                  </h3>
+                  <p className="recipe-card-description">
                     A fresh and colorful couscous salad packed with vegetables,
                     herbs, and Mediterranean-inspired flavors.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/couscousbalsamic" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Chukauni */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/potatosalad" className="related-recipe-link">
-                  <Image
-                    src="/potatosalad.png"
-                    alt="Chukauni Nepali Yogurt Potato Salad"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Chukauni – Nepali Yogurt Potato Salad</h3>
-
-                  <p>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/potatosalad.png"
+                  alt="Chukauni Nepali Yogurt Potato Salad"
+                  fluid
+                  rounded
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Chukauni – Nepali Yogurt Potato Salad
+                  </h3>
+                  <p className="recipe-card-description">
                     A refreshing Nepali potato salad made with creamy yogurt,
                     potatoes, herbs, and aromatic spices.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/potatosalad" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Homemade Instant Pot Yogurt */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link to="/yogurt" className="related-recipe-link">
-                  <Image
-                    src="/yogurt.jpg"
-                    alt="Homemade Instant Pot Yogurt"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
-
-                  <h3>Homemade Instant Pot Yogurt</h3>
-
-                  <p>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/yogurt.jpg"
+                  alt="Homemade Instant Pot Yogurt"
+                  fluid
+                  rounded
+                  loading="lazy"
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Homemade Instant Pot Yogurt
+                  </h3>
+                  <p className="recipe-card-description">
                     Creamy, smooth, and homemade yogurt prepared easily using
                     an Instant Pot.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/yogurt" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
           </Row>
         </section>
+
       </div>
     );
   }

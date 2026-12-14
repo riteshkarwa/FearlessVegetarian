@@ -5,10 +5,10 @@ import { faClock } from '@fortawesome/free-regular-svg-icons';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { Helmet } from "react-helmet";
-import YouTube from 'react-youtube';
 import { Link } from "react-router-dom";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
+
 
 class DalMakhani extends Component {
     render() {
@@ -213,25 +213,24 @@ class DalMakhani extends Component {
                     thumbnail
                     rounded
                     loading="lazy"
-                    className="recipe-image"
+                    className="recipe-image mx-auto d-block"
                 />
-                <div>
-                    <h2>DalMakhani Preparation Video</h2>
-                    <div className="youtube-container">
-                        <YouTube
-                            videoId="g4WcrkJKDKo"
-                            opts={{
-                                width: "100%",
-                                height: "500",
-                                playerVars: {
-                                    autoplay: 0
-                                }
-                            }}
-                        />
+
+                {/* Preparation Video */}
+                <section>
+                    <h2>Dal Makhani Preparation Video</h2>
+                    <div className="ratio ratio-1x1 video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/g4WcrkJKDKo"
+                            title="Dal Makhani Preparation Video"
+                            allowFullScreen
+                        ></iframe>
                     </div>
-                </div>
+                </section>
+
+
                 {/* Related Vegetarian Recipes */}
-                <section className="related-recipes">
+                <section className="you-may-also-like">
                     <h2>Related Vegetarian Recipes</h2>
 
                     <p className="related-recipes-intro">
@@ -244,180 +243,159 @@ class DalMakhani extends Component {
 
                         {/* Shahi Paneer */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link
-                                    to="/paneer"
-                                    className="related-recipe-link"
-                                >
-                                    <Image
-                                        src="/paneer.jpg"
-                                        alt="Shahi Paneer"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
-
-                                    <h3>Shahi Paneer</h3>
-
-                                    <p>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/paneer.jpg"
+                                    alt="Shahi Paneer"
+                                    fluid
+                                    rounded
+                                    loading="lazy"
+                                />
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">Shahi Paneer</h3>
+                                    <p className="recipe-card-description">
                                         Soft paneer cooked in a rich, creamy, and mildly spiced
                                         Indian gravy for a delicious vegetarian curry.
                                     </p>
-
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                </div>
+                                <Link to="/paneer" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Okra Delight */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link
-                                    to="/okra"
-                                    className="related-recipe-link"
-                                >
-                                    <Image
-                                        src="/okra.jpg"
-                                        alt="Okra Delight"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
-
-                                    <h3>Okra Delight</h3>
-
-                                    <p>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/okra.jpg"
+                                    alt="Okra Delight"
+                                    fluid
+                                    rounded
+                                    loading="lazy"
+                                />
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">Okra Delight</h3>
+                                    <p className="recipe-card-description">
                                         Tender okra cooked with aromatic spices for a flavorful
                                         and easy vegetarian side dish.
                                     </p>
-
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                </div>
+                                <Link to="/okra" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Masoor Dal */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link
-                                    to="/lentil"
-                                    className="related-recipe-link"
-                                >
-                                    <Image
-                                        src="/lentil.jpg"
-                                        alt="Masoor Dal Red Lentil Curry"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
-
-                                    <h3>Masoor Dal (Red Lentil Curry)</h3>
-
-                                    <p>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/lentil.jpg"
+                                    alt="Masoor Dal Red Lentil Curry"
+                                    fluid
+                                    rounded
+                                    loading="lazy"
+                                />
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Masoor Dal (Red Lentil Curry)
+                                    </h3>
+                                    <p className="recipe-card-description">
                                         A comforting red lentil curry cooked with tomatoes,
                                         aromatic spices, and fresh herbs.
                                     </p>
-
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                </div>
+                                <Link to="/lentil" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Black Eyed Peas Curry */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link
-                                    to="/blackeyedbeans"
-                                    className="related-recipe-link"
-                                >
-                                    <Image
-                                        src="/blackeyedbeans.jpg"
-                                        alt="Black Eyed Peas Curry"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
-
-                                    <h3>Black Eyed Peas Curry</h3>
-
-                                    <p>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/blackeyedbeans.jpg"
+                                    alt="Black Eyed Peas Curry"
+                                    fluid
+                                    rounded
+                                    loading="lazy"
+                                />
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Black Eyed Peas Curry
+                                    </h3>
+                                    <p className="recipe-card-description">
                                         Hearty black eyed peas simmered in a flavorful Indian
                                         gravy with aromatic spices and herbs.
                                     </p>
-
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                </div>
+                                <Link to="/blackeyedbeans" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* South Indian Upma */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link
-                                    to="/upma"
-                                    className="related-recipe-link"
-                                >
-                                    <Image
-                                        src="/upma.jpg"
-                                        alt="South Indian Upma"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
-
-                                    <h3>South Indian Upma</h3>
-
-                                    <p>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/upma.jpg"
+                                    alt="South Indian Upma"
+                                    fluid
+                                    rounded
+                                    loading="lazy"
+                                />
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        South Indian Upma
+                                    </h3>
+                                    <p className="recipe-card-description">
                                         A comforting South Indian breakfast made with semolina,
                                         vegetables, aromatic spices, and fresh herbs.
                                     </p>
-
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                </div>
+                                <Link to="/upma" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Quinoa Moong Dal Khichdi */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link
-                                    to="/quinoamoongdal"
-                                    className="related-recipe-link"
-                                >
-                                    <Image
-                                        src="/quinoamoongdal.jpg"
-                                        alt="Quinoa Moong Dal Khichdi"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
-
-                                    <h3>Quinoa Moong Dal Khichdi</h3>
-
-                                    <p>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/quinoamoongdal.jpg"
+                                    alt="Quinoa Moong Dal Khichdi"
+                                    fluid
+                                    rounded
+                                    loading="lazy"
+                                />
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Quinoa Moong Dal Khichdi
+                                    </h3>
+                                    <p className="recipe-card-description">
                                         A wholesome one-pot meal made with quinoa, moong dal,
                                         vegetables, and aromatic Indian spices.
                                     </p>
-
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                </div>
+                                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                     </Row>
                 </section>
+
             </div>
         );
     }
