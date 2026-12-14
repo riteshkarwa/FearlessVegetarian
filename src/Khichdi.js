@@ -7,7 +7,6 @@ import Col from 'react-bootstrap/Col';
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import RecipeSchema from "./RecipeSchema"
-import YouTube from 'react-youtube';
 import { faCarrot, faBowlFood, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class Khichdi extends Component {
@@ -174,21 +173,18 @@ class Khichdi extends Component {
           loading="lazy"
           className="recipe-image"
         />
-        <div>
+
+        {/* Preparation Video */}
+        <section>
           <h2>Homemade Moong Dal Khichdi Preparation Video</h2>
-          <div className="youtube-container">
-            <YouTube
-              videoId="8aVHBNQ8NBs"
-              opts={{
-                width: "100%",
-                height: "500",
-                playerVars: {
-                  autoplay: 0
-                }
-              }}
-            />
+          <div className="ratio ratio-1x1 video-container">
+            <iframe
+              src="https://www.youtube.com/embed/8aVHBNQ8NBs"
+              title="Homemade Moong Dal Khichdi Preparation Video"
+              allowFullScreen
+            ></iframe>
           </div>
-        </div>
+        </section>
 
         {/* Related Vegetarian Recipes */}
         <section className="you-may-also-like">
