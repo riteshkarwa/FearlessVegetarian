@@ -69,7 +69,7 @@ class Besan extends Component {
     ];
 
     return (
-      <div>
+      <div className="recipe-page">
         <RecipeSchema
           name="Besan Curry (Chickpea Flour Curry)"
           description="Traditional Indian Besan Curry made with chickpea flour, onions, green chilies, and aromatic spices."
@@ -165,12 +165,24 @@ class Besan extends Component {
           wonderful example of how a few humble ingredients can come together
           to create a satisfying and flavorful meal.
         </p>
-        <Row className="cooktimerow">
-          <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 1 Serving</Col>
-        </Row>
-        <Row className="cooktimerow">
-          <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 60 minutes</Col>
-        </Row>
+        {/* Recipe Information */}
+        <div className="recipe-time-info">
+
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant_menu
+            </span>
+            <strong className="recipe-time-value">1</strong>
+            <span className="recipe-time-label">Serving</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">60 min</strong>
+            <span className="recipe-time-label">Total Cooking Time</span>
+          </div>
+
+        </div>
         <div className="ingredients"><h3>Ingredients</h3>
           <ul className="ingredient-list">
             <li>

@@ -3,25 +3,14 @@ import Image from "react-bootstrap/Image";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
 import { faCarrot } from "@fortawesome/free-solid-svg-icons";
-import YouTube from "react-youtube";
-import MediaQuery from "react-responsive";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class Potatocapsicum extends Component {
     render() {
-        const optsDesktop = {
-            height: "800",
-            width: "1000",
-        };
-
-        const optsMobile = {
-            height: "550",
-            width: "325",
-        };
-
         return (
             <div className="recipe-page">
 
@@ -87,20 +76,23 @@ class Potatocapsicum extends Component {
                 </p>
 
                 {/* Recipe Information */}
-                <Row className="cooktimerow">
-                    <Col>
+                <div className="recipe-time-info">
+
+                    <div className="recipe-time-item">
                         <span className="material-symbols-outlined">
                             restaurant_menu
-                        </span>{" "}
-                        Yields: 1 Serving
-                    </Col>
-                </Row>
+                        </span>
+                        <strong className="recipe-time-value">1</strong>
+                        <span className="recipe-time-label">Serving</span>
+                    </div>
 
-                <Row>
-                    <Col>
-                        <FontAwesomeIcon icon={faClock} /> Cooking Time: 60 minutes
-                    </Col>
-                </Row>
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">60 min</strong>
+                        <span className="recipe-time-label">Total Time</span>
+                    </div>
+
+                </div>
 
                 {/* Ingredients */}
                 <section className="ingredients">
@@ -294,27 +286,19 @@ class Potatocapsicum extends Component {
                 </section>
 
                 {/* Preparation Video */}
-                <section className="recipe-video">
+                <section className="preparation-video">
+                    <h2>Creamy Potato Curry in Roasted Red Pepper Preparation Video</h2>
 
-                    <h2>
-                        Creamy Potato Curry in Roasted Red Pepper Gravy
-                        Preparation Video
-                    </h2>
-
-                    <MediaQuery maxWidth={767}>
-                        <YouTube
-                            videoId="JgsJJjxUHqg"
-                            opts={optsMobile}
-                        />
-                    </MediaQuery>
-
-                    <MediaQuery minWidth={768}>
-                        <YouTube
-                            videoId="JgsJJjxUHqg"
-                            opts={optsDesktop}
-                        />
-                    </MediaQuery>
-
+                    <div className="ratio ratio-1x1 video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/JgsJJjxUHqg"
+                            title="How to Make Creamy Potato Curry in Roasted Red Pepper - Traditional Indian Recipe"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                        ></iframe>
+                    </div>
                 </section>
 
                 {/* Related Recipes */}
@@ -330,100 +314,100 @@ class Potatocapsicum extends Component {
 
                         {/* Aloo Gobi */}
                         <Col xs={12} sm={6} md={3}>
-                            <article className="related-recipe-card">
-                                <Link to="/aloogobi" className="related-recipe-link">
-                                    <Image
-                                        src="/aloogobi.jpg"
-                                        alt="Aloo Gobi"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/aloogobi.jpg"
+                                    alt="Aloo Gobi"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Aloo Gobi</h3>
-
-                                    <p>
-                                        A flavorful Indian curry made with potatoes, cauliflower,
-                                        and aromatic spices.
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">Aloo Gobi</h3>
+                                    <p className="recipe-card-description">
+                                        A flavorful Indian curry made with potatoes,
+                                        cauliflower, and aromatic spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/aloogobi" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Dal Makhani */}
                         <Col xs={12} sm={6} md={3}>
-                            <article className="related-recipe-card">
-                                <Link to="/dalmakhani" className="related-recipe-link">
-                                    <Image
-                                        src="/dalmakhani.jpg"
-                                        alt="Dal Makhani"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/dalmakhani.jpg"
+                                    alt="Dal Makhani"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Dal Makhani</h3>
-
-                                    <p>
-                                        A creamy and comforting lentil dish made with black
-                                        lentils and aromatic spices.
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">Dal Makhani</h3>
+                                    <p className="recipe-card-description">
+                                        A creamy and comforting lentil dish made with
+                                        black lentils and aromatic spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/dalmakhani" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Saag Paneer */}
                         <Col xs={12} sm={6} md={3}>
-                            <article className="related-recipe-card">
-                                <Link to="/saagpaneer" className="related-recipe-link">
-                                    <Image
-                                        src="/saagpaneer.jpg"
-                                        alt="Saag Paneer"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/saagpaneer.jpg"
+                                    alt="Saag Paneer"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Saag Paneer</h3>
-
-                                    <p>
-                                        Creamy spinach cooked with tender paneer and flavorful
-                                        Indian spices.
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">Saag Paneer</h3>
+                                    <p className="recipe-card-description">
+                                        Creamy spinach cooked with tender paneer and
+                                        flavorful Indian spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/saagpaneer" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Besan Curry */}
                         <Col xs={12} sm={6} md={3}>
-                            <article className="related-recipe-card">
-                                <Link to="/besan" className="related-recipe-link">
-                                    <Image
-                                        src="/besan.jpg"
-                                        alt="Besan Curry"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/besan.jpg"
+                                    alt="Besan Curry"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Besan Curry</h3>
-
-                                    <p>
-                                        A simple and flavorful vegetarian curry made with
-                                        gram flour and Indian spices.
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">Besan Curry</h3>
+                                    <p className="recipe-card-description">
+                                        A simple and flavorful vegetarian curry made
+                                        with gram flour and Indian spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/besan" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
