@@ -168,25 +168,23 @@ class Upma extends Component {
 
 
         {/* Recipe Information */}
-        <section className="recipe-info">
+        <div className="recipe-time-info">
 
-          <Row className="cooktimerow">
-            <Col>
-              <span className="material-symbols-outlined">
-                restaurant_menu
-              </span>{" "}
-              Yields: 2 Servings
-            </Col>
-          </Row>
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant_menu
+            </span>
+            <strong className="recipe-time-value">2</strong>
+            <span className="recipe-time-label">Servings</span>
+          </div>
 
-          <Row className="cooktimerow">
-            <Col>
-              <FontAwesomeIcon icon={faClock} />{" "}
-              Total Time: 30 minutes
-            </Col>
-          </Row>
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">30 min</strong>
+            <span className="recipe-time-label">Total Time</span>
+          </div>
 
-        </section>
+        </div>
 
 
         {/* Ingredients */}
