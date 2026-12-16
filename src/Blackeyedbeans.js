@@ -1,29 +1,18 @@
 import React, { Component } from "react";
 import Image from 'react-bootstrap/Image';
-import MediaQuery from 'react-responsive';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faClock } from '@fortawesome/free-regular-svg-icons';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import YouTube from 'react-youtube';
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
 
 class Blackeyedbeans extends Component {
     render() {
-        const optsDesktop = {
-            height: '500',
-            width: '700',
-        };
-
-        const optsMobile = {
-            height: '550',
-            width: '325',
-        };
         return (
-            <div>
+            <div className="recipe-page">
                 <RecipeSchema
                     name="Black Eyed Peas Curry (Lobia Masala)"
                     description="Black Eyed Peas Curry seasoned with Indian spices. A hearty and protein-rich vegetarian curry made with black eyed beans, tomatoes, onions, and aromatic spices."
@@ -89,12 +78,23 @@ class Blackeyedbeans extends Component {
                     <li>Garlic Naan</li>
                     <li>Fresh Cucumber Salad</li>
                 </ul>
-                <Row className="cooktimerow">
-                    <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 1 Serving</Col>
-                </Row>
-                <Row className="cooktimerow">
-                    <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 60 minutes</Col>
-                </Row>
+                {/* Recipe Information */}
+                <div className="recipe-time-info">
+
+                    <div className="recipe-time-item">
+                        <span className="material-symbols-outlined">
+                            restaurant_menu
+                        </span>
+                        <strong className="recipe-time-value">1</strong>
+                        <span className="recipe-time-label">Serving</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">60 min</strong>
+                        <span className="recipe-time-label">Total Cooking Time</span>
+                    </div>
+                </div>
                 <div className="ingredients"><h3>Ingredients</h3>
                     <ul className="ingredient-list">
                         <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1 teaspoon coriander powder</li>
@@ -143,15 +143,21 @@ class Blackeyedbeans extends Component {
                     loading="lazy"
                     className="recipe-image"
                 />
-                <div>
+                {/* Preparation Video */}
+                <section className="preparation-video">
                     <h2>Black Eyed Peas Curry Preparation Video</h2>
-                    <MediaQuery maxWidth={767}>
-                        <YouTube videoId="yiKLvJ7gBMw" opts={optsMobile} />
-                    </MediaQuery>
-                    <MediaQuery minWidth={767}>
-                        <YouTube videoId="yiKLvJ7gBMw" opts={optsDesktop} />
-                    </MediaQuery>
-                </div>
+
+                    <div className="ratio ratio-1x1 video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/yiKLvJ7gBMw"
+                            title="How to Make Black Eyed Peas Curry - Traditional Indian Recipe"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                        ></iframe>
+                    </div>
+                </section>
                 {/* Related Recipes */}
                 <section className="related-recipes">
                     <h2>Related Vegetarian Recipes</h2>
@@ -165,130 +171,135 @@ class Blackeyedbeans extends Component {
 
                         {/* Rajmah */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/rajmah" className="related-recipe-link">
-                                    <Image
-                                        src="/rajmah.jpg"
-                                        alt="Rajmah Kidney Bean Curry"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/rajmah.jpg"
+                                    alt="Rajmah Kidney Bean Curry"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Rajmah (Kidney Bean Curry)</h3>
-
-                                    <p>
-                                        A hearty North Indian curry made with tender kidney beans
-                                        simmered in a flavorful tomato and spice gravy.
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Rajmah (Kidney Bean Curry)
+                                    </h3>
+                                    <p className="recipe-card-description">
+                                        A hearty North Indian curry made with tender kidney
+                                        beans simmered in a flavorful tomato and spice gravy.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/rajmah" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Dal Makhani */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/dalmakhani" className="related-recipe-link">
-                                    <Image
-                                        src="/dalmakhani.jpg"
-                                        alt="Dal Makhani Punjabi Lentils"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/dalmakhani.jpg"
+                                    alt="Dal Makhani Punjabi Lentils"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Dal Makhani – Slow-Cooked Punjabi Lentils</h3>
-
-                                    <p>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Dal Makhani – Slow-Cooked Punjabi Lentils
+                                    </h3>
+                                    <p className="recipe-card-description">
                                         A rich and creamy Punjabi lentil dish made with black
                                         lentils and slow-cooked with aromatic spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/dalmakhani" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Quinoa Moong Dal Khichdi */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/quinoamoongdal" className="related-recipe-link">
-                                    <Image
-                                        src="/quinoamoongdal.jpg"
-                                        alt="Quinoa Moong Dal Khichdi"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/quinoamoongdal.jpg"
+                                    alt="Quinoa Moong Dal Khichdi"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Quinoa Moong Dal Khichdi</h3>
-
-                                    <p>
-                                        A wholesome one-pot meal combining protein-rich moong dal
-                                        with nutritious quinoa and aromatic spices.
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Quinoa Moong Dal Khichdi
+                                    </h3>
+                                    <p className="recipe-card-description">
+                                        A wholesome one-pot meal combining protein-rich
+                                        moong dal with nutritious quinoa and aromatic spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Mexican Rice with Black Beans */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/riceandbeans" className="related-recipe-link">
-                                    <Image
-                                        src="/ricebeans.jpg"
-                                        alt="Mexican Rice with Black Beans"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/ricebeans.jpg"
+                                    alt="Mexican Rice with Black Beans"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Mexican Rice with Black Beans</h3>
-
-                                    <p>
-                                        A flavorful and satisfying combination of Mexican-style
-                                        rice and hearty black beans.
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Mexican Rice with Black Beans
+                                    </h3>
+                                    <p className="recipe-card-description">
+                                        A flavorful and satisfying combination of
+                                        Mexican-style rice and hearty black beans.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/riceandbeans" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Besan Curry */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/besan" className="related-recipe-link">
-                                    <Image
-                                        src="/besan.jpg"
-                                        alt="Besan Curry Chickpea Flour Curry"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/besan.jpg"
+                                    alt="Besan Curry Chickpea Flour Curry"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Besan Curry (Chickpea Flour Curry)</h3>
-
-                                    <p>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Besan Curry (Chickpea Flour Curry)
+                                    </h3>
+                                    <p className="recipe-card-description">
                                         A simple and flavorful Indian curry made with besan,
                                         aromatic spices, and a delicious savory gravy.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/besan" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>

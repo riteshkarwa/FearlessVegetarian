@@ -6,7 +6,8 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
 import { Helmet } from "react-helmet";
 import YouTube from "react-youtube";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import { Link } from "react-router-dom";
 
 class Couscous extends Component {
   render() {
@@ -167,54 +168,89 @@ class Couscous extends Component {
         <section className="you-may-also-like">
           <h2>You May Also Like</h2>
 
-          <Row>
+          <Row className="g-4">
+
+            {/* Vegetable Hakka Noodles */}
             <Col xs={12} sm={6} md={4}>
-              <div className="recipe-card">
+              <article className="recipe-card h-100">
                 <Image
                   src="/hakkanoodle.jpg"
                   alt="Vegetable Hakka Noodles"
-                  thumbnail
-                  rounded
                   fluid
+                  rounded
                 />
-                <h3>Vegetable Hakka Noodles</h3>
-                <a href="/hakkanoodle" className="btn btn-primary">
-                  View Recipe
-                </a>
-              </div>
+
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Vegetable Hakka Noodles
+                  </h3>
+                  <p className="recipe-card-description">
+                    Delicious Indo-Chinese noodles tossed with fresh
+                    vegetables and flavorful sauces.
+                  </p>
+                </div>
+
+                <Link to="/hakkanoodle" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
             </Col>
 
+            {/* Pav Bhaji */}
             <Col xs={12} sm={6} md={4}>
-              <div className="recipe-card">
+              <article className="recipe-card h-100">
                 <Image
                   src="/pavbhaji.jpg"
                   alt="Mumbai-style Pav Bhaji"
-                  thumbnail
-                  rounded
                   fluid
+                  rounded
                 />
-                <h3>Pav Bhaji</h3>
-                <a href="/pavbhaji" className="btn btn-primary">
-                  View Recipe
-                </a>
-              </div>
+
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Mumbai-Style Pav Bhaji
+                  </h3>
+                  <p className="recipe-card-description">
+                    A popular Mumbai street food featuring spicy
+                    mashed vegetables served with buttery toasted pav.
+                  </p>
+                </div>
+
+                <Link to="/pavbhaji" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
             </Col>
 
+            {/* Aloo Gobi */}
             <Col xs={12} sm={6} md={4}>
-              <div className="recipe-card">
+              <article className="recipe-card h-100">
                 <Image
                   src="/aloogobi.jpg"
                   alt="Aloo Gobi"
-                  thumbnail
-                  rounded
                   fluid
+                  rounded
                 />
-                <h3>Aloo Gobi</h3>
-                <a href="/aloogobi" className="btn btn-primary">
-                  View Recipe
-                </a>
-              </div>
+
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Aloo Gobi
+                  </h3>
+                  <p className="recipe-card-description">
+                    A classic Indian vegetarian curry made with
+                    potatoes, cauliflower, and aromatic spices.
+                  </p>
+                </div>
+
+                <Link to="/aloogobi" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
             </Col>
+
           </Row>
         </section>
       </div>
