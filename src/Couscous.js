@@ -69,24 +69,23 @@ class Couscous extends Component {
           and other flavorful ingredients.
         </p>
 
-
         {/* Recipe Information */}
-        <section className="recipe-info">
-          <Row className="cooktimerow">
-            <Col>
-              <span className="material-symbols-outlined">
-                restaurant_menu
-              </span>{" "}
-              Yields: 1 Serving
-            </Col>
-          </Row>
+        <div className="recipe-time-info">
 
-          <Row className="cooktimerow">
-            <Col>
-              <FontAwesomeIcon icon={faClock} /> Cooking Time: 60 minutes
-            </Col>
-          </Row>
-        </section>
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant_menu
+            </span>
+            <strong className="recipe-time-value">1</strong>
+            <span className="recipe-time-label">Servings</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">60 min</strong>
+            <span className="recipe-time-label">Total Cooking Time</span>
+          </div>
+        </div>
 
         {/* Ingredients */}
         <section className="ingredients">

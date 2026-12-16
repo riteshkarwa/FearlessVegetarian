@@ -2,9 +2,7 @@ import React, { Component } from "react";
 import Image from "react-bootstrap/Image";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
-import YouTube from "react-youtube";
-import MediaQuery from "react-responsive";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import { Helmet } from "react-helmet";
@@ -12,15 +10,6 @@ import { Link } from "react-router-dom";
 
 class Cabbage extends Component {
     render() {
-        const optsDesktop = {
-            height: "600",
-            width: "700",
-        };
-
-        const optsMobile = {
-            height: "550",
-            width: "325",
-        };
 
         return (
             <div className="recipe-page">
@@ -91,24 +80,23 @@ class Cabbage extends Component {
                         easy to prepare at home.
                     </p>
 
-                    <Row className="cooktimerow">
-                        <Col>
-                            <span
-                                className="material-symbols-outlined"
-                                aria-hidden="true"
-                            >
-                                restaurant_menu
-                            </span>{" "}
-                            Yields: 2 Servings
-                        </Col>
-                    </Row>
+                    {/* Recipe Information */}
+                    <div className="recipe-time-info">
 
-                    <Row className="cooktimerow">
-                        <Col>
-                            <FontAwesomeIcon icon={faClock} />{" "}
-                            Cooking Time: 60 minutes
-                        </Col>
-                    </Row>
+                        <div className="recipe-time-item">
+                            <span className="material-symbols-outlined">
+                                restaurant_menu
+                            </span>
+                            <strong className="recipe-time-value">2</strong>
+                            <span className="recipe-time-label">Servings</span>
+                        </div>
+
+                        <div className="recipe-time-item">
+                            <FontAwesomeIcon icon={faClock} />
+                            <strong className="recipe-time-value">45 min</strong>
+                            <span className="recipe-time-label">Total Cooking Time</span>
+                        </div>
+                    </div>
 
                     <section className="ingredients">
                         <h2>
@@ -333,25 +321,22 @@ class Cabbage extends Component {
                         </div>
                     </section>
 
-                    <section className="recipe-video">
-                        <h2>
-                            Cabbage Curry (Patta Gobi) Preparation Video
-                        </h2>
+                    {/* Preparation Video */}
+                    <section className="preparation-video">
+                        <h2>Black Eyed Peas Curry Preparation Video</h2>
 
-                        <MediaQuery maxWidth={767}>
-                            <YouTube
-                                videoId="4Kw-8PPg8Zs"
-                                opts={optsMobile}
-                            />
-                        </MediaQuery>
-
-                        <MediaQuery minWidth={768}>
-                            <YouTube
-                                videoId="4Kw-8PPg8Zs"
-                                opts={optsDesktop}
-                            />
-                        </MediaQuery>
+                        <div className="ratio ratio-1x1 video-container">
+                            <iframe
+                                src="https://www.youtube.com/embed/4Kw-8PPg8Zs"
+                                title="How to Make Black Eyed Peas Curry - Traditional Indian Recipe"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerPolicy="strict-origin-when-cross-origin"
+                                allowFullScreen
+                            ></iframe>
+                        </div>
                     </section>
+
                     {/* Related Vegetarian Recipes */}
                     <section className="related-recipes">
                         <h2>Related Vegetarian Recipes</h2>
@@ -366,147 +351,135 @@ class Cabbage extends Component {
 
                             {/* Aloo Gobi */}
                             <Col xs={12} sm={6} md={4}>
-                                <article className="related-recipe-card">
-                                    <Link
-                                        to="/aloogobi"
-                                        className="related-recipe-link"
-                                    >
-                                        <Image
-                                            src="/aloogobi.jpg"
-                                            alt="Aloo Gobi Potato Cauliflower Curry"
-                                            fluid
-                                            rounded
-                                            className="related-recipe-image"
-                                        />
+                                <article className="recipe-card h-100">
+                                    <Image
+                                        src="/aloogobi.jpg"
+                                        alt="Aloo Gobi Potato Cauliflower Curry"
+                                        fluid
+                                        rounded
+                                    />
 
-                                        <h3>Aloo Gobi (Potato Cauliflower Curry)</h3>
-
-                                        <p>
+                                    <div className="recipe-card-content">
+                                        <h3 className="recipe-card-title">
+                                            Aloo Gobi (Potato Cauliflower Curry)
+                                        </h3>
+                                        <p className="recipe-card-description">
                                             A classic Indian vegetarian curry made with tender
                                             potatoes, cauliflower, and aromatic spices.
                                         </p>
+                                    </div>
 
-                                        <span className="related-recipe-button">
-                                            View Recipe
-                                        </span>
+                                    <Link to="/aloogobi" className="view-recipe-btn">
+                                        <span>View Recipe</span>
+                                        <FontAwesomeIcon icon={faArrowRight} />
                                     </Link>
                                 </article>
                             </Col>
 
                             {/* Saag Paneer */}
                             <Col xs={12} sm={6} md={4}>
-                                <article className="related-recipe-card">
-                                    <Link
-                                        to="/saagpaneer"
-                                        className="related-recipe-link"
-                                    >
-                                        <Image
-                                            src="/saagpaneer.jpg"
-                                            alt="Saag Paneer Spinach and Paneer Curry"
-                                            fluid
-                                            rounded
-                                            className="related-recipe-image"
-                                        />
+                                <article className="recipe-card h-100">
+                                    <Image
+                                        src="/saagpaneer.jpg"
+                                        alt="Saag Paneer Spinach and Paneer Curry"
+                                        fluid
+                                        rounded
+                                    />
 
-                                        <h3>Saag Paneer – Spinach and Paneer Curry</h3>
-
-                                        <p>
+                                    <div className="recipe-card-content">
+                                        <h3 className="recipe-card-title">
+                                            Saag Paneer – Spinach and Paneer Curry
+                                        </h3>
+                                        <p className="recipe-card-description">
                                             Creamy spinach cooked with soft paneer and aromatic
                                             Indian spices for a wholesome vegetarian curry.
                                         </p>
+                                    </div>
 
-                                        <span className="related-recipe-button">
-                                            View Recipe
-                                        </span>
+                                    <Link to="/saagpaneer" className="view-recipe-btn">
+                                        <span>View Recipe</span>
+                                        <FontAwesomeIcon icon={faArrowRight} />
                                     </Link>
                                 </article>
                             </Col>
 
                             {/* Creamy Potato Curry */}
                             <Col xs={12} sm={6} md={4}>
-                                <article className="related-recipe-card">
-                                    <Link
-                                        to="/potatocapsicum"
-                                        className="related-recipe-link"
-                                    >
-                                        <Image
-                                            src="/potatocapsicum.jpg"
-                                            alt="Creamy Potato Curry in Roasted Red Pepper Gravy"
-                                            fluid
-                                            rounded
-                                            className="related-recipe-image"
-                                        />
+                                <article className="recipe-card h-100">
+                                    <Image
+                                        src="/potatocapsicum.jpg"
+                                        alt="Creamy Potato Curry in Roasted Red Pepper Gravy"
+                                        fluid
+                                        rounded
+                                    />
 
-                                        <h3>
+                                    <div className="recipe-card-content">
+                                        <h3 className="recipe-card-title">
                                             Creamy Potato Curry in Roasted Red Pepper Gravy
                                         </h3>
-
-                                        <p>
+                                        <p className="recipe-card-description">
                                             Tender potatoes simmered in a rich and creamy roasted
                                             red pepper gravy with flavorful spices.
                                         </p>
+                                    </div>
 
-                                        <span className="related-recipe-button">
-                                            View Recipe
-                                        </span>
+                                    <Link to="/potatocapsicum" className="view-recipe-btn">
+                                        <span>View Recipe</span>
+                                        <FontAwesomeIcon icon={faArrowRight} />
                                     </Link>
                                 </article>
                             </Col>
 
                             {/* Dal Makhani */}
                             <Col xs={12} sm={6} md={4}>
-                                <article className="related-recipe-card">
-                                    <Link
-                                        to="/dalmakhani"
-                                        className="related-recipe-link"
-                                    >
-                                        <Image
-                                            src="/dalmakhani.jpg"
-                                            alt="Dal Makhani Creamy Punjabi Lentils"
-                                            fluid
-                                            rounded
-                                            className="related-recipe-image"
-                                        />
+                                <article className="recipe-card h-100">
+                                    <Image
+                                        src="/dalmakhani.jpg"
+                                        alt="Dal Makhani Creamy Punjabi Lentils"
+                                        fluid
+                                        rounded
+                                    />
 
-                                        <h3>Dal Makhani – Creamy Punjabi Lentils</h3>
-
-                                        <p>
-                                            Rich and creamy Punjabi-style lentils slow-cooked with
-                                            aromatic spices for a comforting vegetarian meal.
+                                    <div className="recipe-card-content">
+                                        <h3 className="recipe-card-title">
+                                            Dal Makhani – Creamy Punjabi Lentils
+                                        </h3>
+                                        <p className="recipe-card-description">
+                                            Rich and creamy Punjabi-style lentils slow-cooked
+                                            with aromatic spices for a comforting vegetarian meal.
                                         </p>
+                                    </div>
 
-                                        <span className="related-recipe-button">
-                                            View Recipe
-                                        </span>
+                                    <Link to="/dalmakhani" className="view-recipe-btn">
+                                        <span>View Recipe</span>
+                                        <FontAwesomeIcon icon={faArrowRight} />
                                     </Link>
                                 </article>
                             </Col>
 
                             {/* Besan Curry */}
                             <Col xs={12} sm={6} md={4}>
-                                <article className="related-recipe-card">
-                                    <Link
-                                        to="/besan"
-                                        className="related-recipe-link"
-                                    >
-                                        <Image
-                                            src="/besan.jpg"
-                                            alt="Chickpea Flour Curry Besan Curry"
-                                            fluid
-                                            rounded
-                                            className="related-recipe-image"
-                                        />
+                                <article className="recipe-card h-100">
+                                    <Image
+                                        src="/besan.jpg"
+                                        alt="Chickpea Flour Curry Besan Curry"
+                                        fluid
+                                        rounded
+                                    />
 
-                                        <h3>Chickpea Flour Curry (Besan Curry)</h3>
-
-                                        <p>
+                                    <div className="recipe-card-content">
+                                        <h3 className="recipe-card-title">
+                                            Chickpea Flour Curry (Besan Curry)
+                                        </h3>
+                                        <p className="recipe-card-description">
                                             A flavorful Indian curry made with chickpea flour,
                                             yogurt, and aromatic spices for a comforting meal.
                                         </p>
+                                    </div>
 
-                                        <span className="related-recipe-button">
-                                            View Recipe
-                                        </span>
+                                    <Link to="/besan" className="view-recipe-btn">
+                                        <span>View Recipe</span>
+                                        <FontAwesomeIcon icon={faArrowRight} />
                                     </Link>
                                 </article>
                             </Col>
