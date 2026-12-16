@@ -2,18 +2,17 @@ import React, { Component } from "react";
 import Image from 'react-bootstrap/Image';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faClock } from '@fortawesome/free-regular-svg-icons';
-import YouTube from 'react-youtube';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
 
 class Lentil extends Component {
   render() {
     return (
-      <div>
+      <div className="recipe-page">
         <RecipeSchema
           name="Masoor Dal Delight: Lentil Soup Curry"
           description="A comforting Indian lentil soup made with Masoor Dal, Toor Dal, and Chana Dal, seasoned with aromatic spices and served with rice or roti."
@@ -99,13 +98,47 @@ class Lentil extends Component {
             content="https://fearlessvegetarian.netlify.app/lentil.jpg"
           />
         </Helmet>
-        <h1>Masoor Dal Recipe (Indian Red Lentil Curry) – Healthy, Protein-Rich Comfort Food</h1>
-        <Row className="cooktimerow">
-          <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 2 Servings</Col>
-        </Row>
-        <Row className="cooktimerow">
-          <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 60 minutes</Col>
-        </Row>
+        <h1>
+          Masoor Dal Recipe (Indian Red Lentil Curry) – Easy, Healthy and Protein-Rich Indian Comfort Food
+        </h1>
+
+        {/* Recipe Description */}
+        <p className="lead recipe-description">
+          Masoor Dal is a popular Indian lentil dish made with red lentils,
+          tomatoes, onions, garlic, ginger, and aromatic Indian spices.
+          This comforting and nourishing curry is loved for its rich flavor,
+          creamy texture, and simple preparation. It is a wonderful choice
+          for everyday vegetarian meals and pairs beautifully with steamed
+          basmati rice, jeera rice, or warm roti.
+        </p>
+
+        <p className="lead recipe-description">
+          Red lentils cook quickly and naturally become soft and creamy,
+          making Masoor Dal an easy option for a wholesome homemade meal.
+          They provide plant-based protein, dietary fiber, iron, and other
+          essential nutrients. Whether you are looking for a healthy Indian
+          dinner, a protein-rich vegetarian recipe, or a comforting bowl of
+          dal, this traditional Masoor Dal recipe is simple, satisfying,
+          and full of authentic Indian flavors.
+        </p>
+
+        {/* Recipe Information */}
+        <div className="recipe-time-info">
+
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant_menu
+            </span>
+            <strong className="recipe-time-value">2</strong>
+            <span className="recipe-time-label">Servings</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">60 min</strong>
+            <span className="recipe-time-label">Total Cooking Time</span>
+          </div>
+        </div>
         <div className="ingredients"><h3>Ingredients</h3>
           <ul className="ingredient-list">
             <li>
@@ -191,22 +224,23 @@ class Lentil extends Component {
             className="recipe-image"
           />
         </section>
-        <section>
-          <h2>Lentil Soup / Tadka Daal Preparation Video</h2>
+        {/* Preparation Video */}
+        <section className="preparation-video">
+          <h2>Lentil Soup Preparation Video</h2>
 
-          <div className="youtube-container">
-            <YouTube
-              videoId="f-x2SV3xbko"
-              opts={{
-                width: "100%",
-                height: "500",
-                playerVars: {
-                  autoplay: 0
-                }
-              }}
-            />
+          <div className="ratio ratio-1x1 video-container">
+            <iframe
+              src="https://www.youtube.com/embed/f-x2SV3xbko"
+              title="How to Make Lentil Soup - Traditional Indian Recipe"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            ></iframe>
           </div>
         </section>
+
+        {/* Related Vegetarian Recipes */}
         <section className="related-recipes">
           <h2>Related Vegetarian Recipes</h2>
 
@@ -218,157 +252,137 @@ class Lentil extends Component {
           <Row className="g-4">
 
             {/* Dal Makhani */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/dalmakhani"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/dalmakhani.jpg"
-                    alt="Dal Makhani Slow-Cooked Punjabi Lentils"
-                    fluid
-                    rounded
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/dalmakhani.jpg"
+                  alt="Dal Makhani Slow-Cooked Punjabi Lentils"
+                  fluid
+                  rounded
+                />
 
-                  <h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Dal Makhani – Slow-Cooked Punjabi Lentils
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A rich and creamy Punjabi lentil dish made with
                     black lentils and kidney beans, slow-cooked with
                     aromatic spices.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/dalmakhani" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Rajmah */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/rajmah"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/rajmah.jpg"
-                    alt="Rajmah Kidney Bean Curry"
-                    fluid
-                    rounded
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/rajmah.jpg"
+                  alt="Rajmah Kidney Bean Curry"
+                  fluid
+                  rounded
+                />
 
-                  <h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Rajmah (Kidney Bean Curry)
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A hearty North Indian kidney bean curry simmered
                     in a flavorful tomato and spice-based gravy.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/rajmah" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Black Eyed Peas Curry */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/blackeyedbeans"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/blackeyedbeans.jpg"
-                    alt="Black Eyed Peas Curry Lobia Masala"
-                    fluid
-                    rounded
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/blackeyedbeans.jpg"
+                  alt="Black Eyed Peas Curry Lobia Masala"
+                  fluid
+                  rounded
+                />
 
-                  <h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Black Eyed Peas Curry (Lobia Masala)
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A flavorful Indian curry made with tender black
                     eyed peas, tomatoes, onions, and aromatic spices.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/blackeyedbeans" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Quinoa Moong Dal Khichdi */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/quinoamoongdal"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/quinoamoongdal.jpg"
-                    alt="Quinoa Moong Dal Khichdi"
-                    fluid
-                    rounded
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/quinoamoongdal.jpg"
+                  alt="Quinoa Moong Dal Khichdi"
+                  fluid
+                  rounded
+                />
 
-                  <h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Quinoa Moong Dal Khichdi
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A wholesome vegetarian meal combining nutritious
                     quinoa and moong dal with aromatic Indian spices.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Besan Curry */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/besan"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/besan.jpg"
-                    alt="Besan Curry Chickpea Flour Curry"
-                    fluid
-                    rounded
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/besan.jpg"
+                  alt="Besan Curry Chickpea Flour Curry"
+                  fluid
+                  rounded
+                />
 
-                  <h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Besan Curry (Chickpea Flour Curry)
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A comforting Indian curry made with chickpea flour,
                     yogurt, and aromatic spices for a flavorful meal.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/besan" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>

@@ -165,6 +165,7 @@ class Besan extends Component {
           wonderful example of how a few humble ingredients can come together
           to create a satisfying and flavorful meal.
         </p>
+        
         {/* Recipe Information */}
         <div className="recipe-time-info">
 
@@ -181,8 +182,8 @@ class Besan extends Component {
             <strong className="recipe-time-value">60 min</strong>
             <span className="recipe-time-label">Total Cooking Time</span>
           </div>
-
         </div>
+
         <div className="ingredients"><h3>Ingredients</h3>
           <ul className="ingredient-list">
             <li>

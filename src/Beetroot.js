@@ -4,28 +4,18 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faClock } from '@fortawesome/free-regular-svg-icons';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import YouTube from 'react-youtube';
-import MediaQuery from 'react-responsive';
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import {
-  faCarrot
+  faCarrot,
+  faArrowRight
 } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
 
 class Beetroot extends Component {
   render() {
-    const optsDesktop = {
-      height: '720',
-      width: '100%',
-    };
-
-    const optsMobile = {
-      height: '550',
-      width: '325',
-    };
     return (
-      <div>
+      <div className="recipe-page">
         <RecipeSchema
           name="Beetroot Curry with Coconut Milk"
           description="A flavorful Indian beetroot curry made with coconut milk, urad dal, mustard seeds, and aromatic spices. A healthy vegan recipe that pairs perfectly with rice or naan."
@@ -90,12 +80,26 @@ class Beetroot extends Component {
           immunity, and overall wellness. This vibrant curry pairs perfectly with rice,
           roti, or naan.
         </p>
-        <Row className="cooktimerow">
-          <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 1 Serving</Col>
-        </Row>
-        <Row className="cooktimerow">
-          <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 60 minutes</Col>
-        </Row>
+
+        {/* Recipe Information */}
+        <div className="recipe-time-info">
+
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant_menu
+            </span>
+            <strong className="recipe-time-value">1</strong>
+            <span className="recipe-time-label">Serving</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">60 min</strong>
+            <span className="recipe-time-label">Total Cooking Time</span>
+          </div>
+        </div>
+
+
         <div className="ingredients"><h3>Ingredients</h3>
           <ul className="ingredient-list">
             <li>
@@ -167,15 +171,23 @@ class Beetroot extends Component {
           loading="lazy"
           className="recipe-image"
         />
-        <div>
+
+        {/* Preparation Video */}
+        <section className="preparation-video">
           <h2>Beetroot Curry with Coconut Milk Preparation Video</h2>
-          <MediaQuery maxWidth={767}>
-            <YouTube videoId="veUNjVorUyk" opts={optsMobile} />
-          </MediaQuery>
-          <MediaQuery minWidth={767}>
-            <YouTube videoId="veUNjVorUyk" opts={optsDesktop} />
-          </MediaQuery>
-        </div>
+
+          <div className="ratio ratio-1x1 video-container">
+            <iframe
+              src="https://www.youtube.com/embed/gSC5npbYjjo"
+              title="How to Make Creamy Beetroot Curry with Coconut Milk - Traditional Indian Recipe"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            ></iframe>
+          </div>
+        </section>
+
         {/* Related Vegetarian Recipes */}
         <section className="related-recipes">
           <h2>Related Vegetarian Recipes</h2>
@@ -190,174 +202,154 @@ class Beetroot extends Component {
 
             {/* Masoor Dal */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/lentil"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/lentil.jpg"
-                    alt="Masoor Dal Lentil Curry"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/lentil.jpg"
+                  alt="Masoor Dal Lentil Curry"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Masoor Dal (Lentil Curry)</h3>
-
-                  <p>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Masoor Dal (Lentil Curry)
+                  </h3>
+                  <p className="recipe-card-description">
                     A comforting red lentil curry cooked with tomatoes,
                     aromatic spices, and fresh herbs for a wholesome meal.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/lentil" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Dal Makhani */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/dalmakhani"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/dalmakhani.jpg"
-                    alt="Dal Makhani Creamy Punjabi Lentils"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/dalmakhani.jpg"
+                  alt="Dal Makhani Creamy Punjabi Lentils"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Dal Makhani</h3>
-
-                  <p>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Dal Makhani</h3>
+                  <p className="recipe-card-description">
                     Rich and creamy Punjabi-style lentils slow-cooked with
                     aromatic spices for a comforting vegetarian dish.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/dalmakhani" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Saag Paneer */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/saagpaneer"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/saagpaneer.jpg"
-                    alt="Saag Paneer Spinach and Paneer Curry"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/saagpaneer.jpg"
+                  alt="Saag Paneer Spinach and Paneer Curry"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Saag Paneer</h3>
-
-                  <p>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Saag Paneer</h3>
+                  <p className="recipe-card-description">
                     Creamy spinach cooked with soft paneer and aromatic
                     Indian spices for a flavorful vegetarian curry.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/saagpaneer" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Besan Curry */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/besan"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/besan.jpg"
-                    alt="Besan Curry Chickpea Flour Curry"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/besan.jpg"
+                  alt="Besan Curry Chickpea Flour Curry"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Besan Curry</h3>
-
-                  <p>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Besan Curry</h3>
+                  <p className="recipe-card-description">
                     A flavorful Indian curry made with chickpea flour,
                     yogurt, and aromatic spices for a comforting meal.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/besan" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Aloo Gobi */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/aloogobi"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/aloogobi.jpg"
-                    alt="Aloo Gobi Potato Cauliflower Curry"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/aloogobi.jpg"
+                  alt="Aloo Gobi Potato Cauliflower Curry"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Aloo Gobi</h3>
-
-                  <p>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Aloo Gobi</h3>
+                  <p className="recipe-card-description">
                     A classic Indian vegetarian curry made with potatoes,
                     cauliflower, and aromatic spices.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/aloogobi" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Quinoa Moong Dal Khichdi */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/quinoamoongdal"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/quinoamoongdal.jpg"
-                    alt="Quinoa Moong Dal Khichdi"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/quinoamoongdal.jpg"
+                  alt="Quinoa Moong Dal Khichdi"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Quinoa Moong Dal Khichdi</h3>
-
-                  <p>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Quinoa Moong Dal Khichdi
+                  </h3>
+                  <p className="recipe-card-description">
                     A wholesome one-pot meal made with quinoa, moong dal,
                     vegetables, and aromatic Indian spices.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
