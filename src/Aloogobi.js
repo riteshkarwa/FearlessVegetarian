@@ -159,40 +159,40 @@ class Aloogobi extends Component {
                     <h2>Ingredients</h2>
                     <ul className="ingredient-list">
                         <li>
-                            <FontAwesomeIcon icon={faBowlFood} />
+                            <FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon"/>
                             1 teaspoon onion powder
                         </li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             1 tablespoon coriander powder </li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
-                            1/8 teaspoon tumeric powder</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
+                            1/8 teaspoon turmeric powder</li>
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             1/8 teaspoon red chili powder</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             1 teaspoon cumin seeds found in Indian Grocery store</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             1 tablespoon Garam Masala spice found in Indian Grocery store</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             1 whole potato big size or 2 potatoes small size </li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             Salt as per taste</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             1 onion</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             1/8 teaspoon Amchoor Powder - Dried Mango Powder found in Indian Grocery Store</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             5 piece of cloves</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             2 whole cardamom pods </li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             2 small piece of ginger peeled</li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             2 dried curry leaves </li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             3 garlic cloves, peeled </li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             2 Whole Tomatoes </li>
-                        <li><FontAwesomeIcon icon={faBowlFood} />
+                        <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                             1 lb (450 g) Cauliflower florets (1 medium chopped into 1-inch florets )</li>
                     </ul>
                 </div>
@@ -212,7 +212,7 @@ class Aloogobi extends Component {
                         <li>Simply squeeze the cardamom pods and remove the seeds. Place them in the mortar (bowl) and begin to grind the seeds with the pestle.
                             Continue grinding until the seeds are ground down to a fine powder and then add the powder to the non stick pot.</li>
                         <li>Add all the  spices to the onion tomato: ginger powder, onion powder, coriander powder, chili powder(you can start with adding very
-                            little in the beginning and add more towards the end of the dish), tumeric powder.</li>
+                            little in the beginning and add more towards the end of the dish), turmeric powder.</li>
                         <li>Cover the pan with a lid and let it cook.</li>
                         <li>Let the spices cook for around 10 min.</li>
                         <li>Add the baked potatoes and  cauliflower florets to the pot.</li>

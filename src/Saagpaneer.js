@@ -7,23 +7,13 @@ import Col from 'react-bootstrap/Col';
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import RecipeSchema from "./RecipeSchema";
-import { Card } from "react-bootstrap";
-import MediaQuery from "react-responsive";
-import YouTube from "react-youtube";
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class Saagpaneer extends Component {
     render() {
-        const optsDesktop = {
-            height: "800",
-            width: "1000",
-        };
-        const optsMobile = {
-            height: "550",
-            width: "325",
-        };
 
         return (
-            <div>
+            <div className="recipe-page">
                 <RecipeSchema
                     name="Saag Paneer Recipe"
                     description="Creamy North Indian spinach curry made with paneer, fresh spinach, cilantro, mint, and aromatic spices."
@@ -133,13 +123,24 @@ class Saagpaneer extends Component {
                     jeera rice, or plain basmati rice. For a complete Indian meal, pair it with
                     Dal Makhani, cucumber raita, and a fresh salad.
                 </p>
-                <Row className="cooktimerow">
-                    <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 2 Servings</Col>
-                </Row>
-                <Row className="cooktimerow">
-                    <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 60 minutes</Col>
-                </Row>
-                <div className="ingredients"><h3>Ingredients</h3>
+                {/* Recipe Information */}
+                <div className="recipe-time-info">
+
+                    <div className="recipe-time-item">
+                        <span className="material-symbols-outlined">
+                            restaurant_menu
+                        </span>
+                        <strong className="recipe-time-value">2</strong>
+                        <span className="recipe-time-label">Servings</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">60 min</strong>
+                        <span className="recipe-time-label">Total Cooking Time</span>
+                    </div>
+                </div>
+                <div className="ingredients"><h2>Ingredients</h2>
                     <ol>
                         <li>2 tablespoon olive oil</li>
                         <li>1 tablespoon coriander powder </li>
@@ -171,7 +172,7 @@ class Saagpaneer extends Component {
                     className="recipe-image"
                 />
                 <div className="ingredients">
-                    <h3>Instruction </h3>
+                    <h2>Instructions</h2>
                     <ol>
                         <li>Take 2 tablespoon olive oil in a non stick pot and heat it up.</li>
                         <li>Add pieces of ginger, whole garlic, cilantro leaves, Baby Spinach,  Mint leaves, 2 tomatoes, 1 onion,  5 pieces of clove in a mixer or food processor and turn it
@@ -200,133 +201,173 @@ class Saagpaneer extends Component {
                     loading="lazy"
                     className="recipe-image"
                 />
-
                 {/* Preparation Video */}
-                <section className="recipe-video">
+                <section className="preparation-video">
+                    <h2>Aloo Gobi Preparation Video</h2>
 
-                    <h2>
-                        Saag Paneer Preparation Video
-                    </h2>
-
-                    <MediaQuery maxWidth={767}>
-                        <YouTube
-                            videoId="fm5ChBHNK4M"
-                            opts={optsMobile}
-                        />
-                    </MediaQuery>
-
-                    <MediaQuery minWidth={768}>
-                        <YouTube
-                            videoId="fm5ChBHNK4M"
-                            opts={optsDesktop}
-                        />
-                    </MediaQuery>
-
+                    <div className="ratio ratio-1x1 video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/fm5ChBHNK4M"
+                            title="How to Make Aloo Gobi - Traditional Indian Recipe"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                        ></iframe>
+                    </div>
                 </section>
 
+                {/* Related Vegetarian Recipes */}
                 <div className="related-recipes" style={{ marginTop: "40px" }}>
                     <h2>Related Vegetarian Recipes</h2>
 
-                    <p>
+                    <p className="related-recipes-intro">
                         If you enjoyed this Saag Paneer recipe, you may also like these
                         delicious vegetarian recipes:
                     </p>
 
                     <Row className="g-4">
-                        <Col md={6} lg={4}>
-                            <Card className="h-100 related-recipe-card">
-                                <Link to="/dalmakhani" className="text-decoration-none">
-                                    <Card.Img
-                                        variant="top"
-                                        src="/dalmakhani.jpg"
-                                        alt="Dal Makhani"
-                                    />
-                                    <Card.Body>
-                                        <Card.Title>Dal Makhani</Card.Title>
-                                        <Card.Text>
-                                            A rich and creamy North Indian lentil curry
-                                            made with black lentils and aromatic spices.
-                                        </Card.Text>
-                                    </Card.Body>
+
+                        {/* Dal Makhani */}
+                        <Col xs={12} sm={6} md={4}>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/dalmakhani.jpg"
+                                    alt="Dal Makhani"
+                                    fluid
+                                    rounded
+                                />
+
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Dal Makhani
+                                    </h3>
+
+                                    <p className="recipe-card-description">
+                                        A rich and creamy North Indian lentil curry made
+                                        with black lentils and aromatic spices.
+                                    </p>
+                                </div>
+
+                                <Link to="/dalmakhani" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
-                            </Card>
+                            </article>
                         </Col>
 
-                        <Col md={6} lg={4}>
-                            <Card className="h-100 related-recipe-card">
-                                <Link to="/aloogobi" className="text-decoration-none">
-                                    <Card.Img
-                                        variant="top"
-                                        src="/aloogobi.jpg"
-                                        alt="Aloo Gobi"
-                                    />
-                                    <Card.Body>
-                                        <Card.Title>Aloo Gobi</Card.Title>
-                                        <Card.Text>
-                                            A classic Indian curry made with potatoes,
-                                            cauliflower, and flavorful spices.
-                                        </Card.Text>
-                                    </Card.Body>
+                        {/* Aloo Gobi */}
+                        <Col xs={12} sm={6} md={4}>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/aloogobi.jpg"
+                                    alt="Aloo Gobi"
+                                    fluid
+                                    rounded
+                                />
+
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Aloo Gobi
+                                    </h3>
+
+                                    <p className="recipe-card-description">
+                                        A classic Indian curry made with potatoes,
+                                        cauliflower, and flavorful spices.
+                                    </p>
+                                </div>
+
+                                <Link to="/aloogobi" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
-                            </Card>
+                            </article>
                         </Col>
 
-                        <Col md={6} lg={4}>
-                            <Card className="h-100 related-recipe-card">
-                                <Link to="/rajmah" className="text-decoration-none">
-                                    <Card.Img
-                                        variant="top"
-                                        src="/rajmah.jpg"
-                                        alt="Rajmah Kidney Bean Curry"
-                                    />
-                                    <Card.Body>
-                                        <Card.Title>Rajmah (Kidney Bean Curry)</Card.Title>
-                                        <Card.Text>
-                                            A comforting Punjabi curry prepared with
-                                            kidney beans in a flavorful tomato gravy.
-                                        </Card.Text>
-                                    </Card.Body>
+                        {/* Rajmah */}
+                        <Col xs={12} sm={6} md={4}>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/rajmah.jpg"
+                                    alt="Rajmah Kidney Bean Curry"
+                                    fluid
+                                    rounded
+                                />
+
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Rajmah (Kidney Bean Curry)
+                                    </h3>
+
+                                    <p className="recipe-card-description">
+                                        A comforting Punjabi curry prepared with
+                                        kidney beans in a flavorful tomato gravy.
+                                    </p>
+                                </div>
+
+                                <Link to="/rajmah" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
-                            </Card>
+                            </article>
                         </Col>
 
-                        <Col md={6} lg={4}>
-                            <Card className="h-100 related-recipe-card">
-                                <Link to="/besan" className="text-decoration-none">
-                                    <Card.Img
-                                        variant="top"
-                                        src="/besan.jpg"
-                                        alt="Besan Curry"
-                                    />
-                                    <Card.Body>
-                                        <Card.Title>Besan Curry</Card.Title>
-                                        <Card.Text>
-                                            A traditional Indian curry made with gram flour,
-                                            yogurt, and aromatic spices.
-                                        </Card.Text>
-                                    </Card.Body>
+                        {/* Besan Curry */}
+                        <Col xs={12} sm={6} md={4}>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/besan.jpg"
+                                    alt="Besan Curry"
+                                    fluid
+                                    rounded
+                                />
+
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Besan Curry
+                                    </h3>
+
+                                    <p className="recipe-card-description">
+                                        A traditional Indian curry made with gram flour,
+                                        yogurt, and aromatic spices.
+                                    </p>
+                                </div>
+
+                                <Link to="/besan" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
-                            </Card>
+                            </article>
                         </Col>
 
-                        <Col md={6} lg={4}>
-                            <Card className="h-100 related-recipe-card">
-                                <Link to="/lentil" className="text-decoration-none">
-                                    <Card.Img
-                                        variant="top"
-                                        src="/lentil.jpg"
-                                        alt="Masoor Dal Lentil Curry"
-                                    />
-                                    <Card.Body>
-                                        <Card.Title>Masoor Dal (Lentil Curry)</Card.Title>
-                                        <Card.Text>
-                                            A comforting red lentil curry cooked with
-                                            tomatoes and traditional Indian spices.
-                                        </Card.Text>
-                                    </Card.Body>
+                        {/* Masoor Dal */}
+                        <Col xs={12} sm={6} md={4}>
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/lentil.jpg"
+                                    alt="Masoor Dal Lentil Curry"
+                                    fluid
+                                    rounded
+                                />
+
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Masoor Dal (Lentil Curry)
+                                    </h3>
+
+                                    <p className="recipe-card-description">
+                                        A comforting red lentil curry cooked with
+                                        tomatoes and traditional Indian spices.
+                                    </p>
+                                </div>
+
+                                <Link to="/lentil" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
-                            </Card>
+                            </article>
                         </Col>
+
                     </Row>
                 </div>
             </div>
