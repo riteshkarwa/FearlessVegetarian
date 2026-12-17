@@ -5,9 +5,8 @@ import { faClock } from '@fortawesome/free-regular-svg-icons';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { Helmet } from "react-helmet";
-import MediaQuery from 'react-responsive';
 import { Link } from "react-router-dom";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
 
 class Potato extends Component {
@@ -150,149 +149,141 @@ class Potato extends Component {
 
             {/* Creamy Potato Curry */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/potatocapsicum"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/potatocapsicum.jpg"
-                    alt="Creamy Potato Curry in Cashew Pepper Gravy"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/potatocapsicum.jpg"
+                  alt="Creamy Potato Curry in Cashew Pepper Gravy"
+                  fluid
+                  rounded
+                />
 
-                  <h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Creamy Potato Curry in Cashew Pepper Gravy
                   </h3>
 
-                  <p>
+                  <p className="recipe-card-description">
                     Tender potatoes cooked in a rich and creamy cashew
                     pepper gravy with aromatic Indian spices.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/potatocapsicum" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Shahi Paneer */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/paneer"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/paneer.jpg"
-                    alt="Shahi Paneer Creamy Indian Cottage Cheese Curry"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/paneer.jpg"
+                  alt="Shahi Paneer Creamy Indian Cottage Cheese Curry"
+                  fluid
+                  rounded
+                />
 
-                  <h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Shahi Paneer – Creamy Indian Cottage Cheese Curry
                   </h3>
 
-                  <p>
-                    Soft paneer cooked in a rich, creamy, and mildly spiced
-                    Indian gravy for a delicious vegetarian meal.
+                  <p className="recipe-card-description">
+                    Soft paneer cooked in a rich, creamy, and mildly
+                    spiced Indian gravy for a delicious vegetarian meal.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/paneer" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Quinoa Moong Dal Khichdi */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/quinoamoongdal"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/quinoamoongdal.jpg"
-                    alt="Quinoa Moong Dal Khichdi"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/quinoamoongdal.jpg"
+                  alt="Quinoa Moong Dal Khichdi"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Quinoa Moong Dal Khichdi</h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Quinoa Moong Dal Khichdi
+                  </h3>
 
-                  <p>
+                  <p className="recipe-card-description">
                     A wholesome one-pot meal made with nutritious quinoa,
                     protein-rich moong dal, and aromatic Indian spices.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Cabbage Curry */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/cabbage"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/cabbage.jpg"
-                    alt="Cabbage Curry Patta Gobi"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/cabbage.jpg"
+                  alt="Cabbage Curry Patta Gobi"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Cabbage Curry (Patta Gobi)</h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Cabbage Curry (Patta Gobi)
+                  </h3>
 
-                  <p>
-                    A simple and flavorful Indian cabbage curry cooked with
-                    aromatic spices for an easy vegetarian side dish.
+                  <p className="recipe-card-description">
+                    A simple and flavorful Indian cabbage curry cooked
+                    with aromatic spices for an easy vegetarian side dish.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/cabbage" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Mexican Rice with Black Beans */}
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/riceandbeans"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/ricebeans.jpg"
-                    alt="Mexican Rice with Black Beans"
-                    fluid
-                    rounded
-                    className="related-recipe-image"
-                  />
+              <article className="recipe-card h-100">
+                <Image
+                  src="/ricebeans.jpg"
+                  alt="Mexican Rice with Black Beans"
+                  fluid
+                  rounded
+                />
 
-                  <h3>Mexican Rice with Black Beans</h3>
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Mexican Rice with Black Beans
+                  </h3>
 
-                  <p>
-                    Flavorful Mexican-style rice combined with hearty black
-                    beans and vegetables for a satisfying vegetarian meal.
+                  <p className="recipe-card-description">
+                    Flavorful Mexican-style rice combined with hearty
+                    black beans and vegetables for a satisfying
+                    vegetarian meal.
                   </p>
+                </div>
 
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                <Link to="/riceandbeans" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
