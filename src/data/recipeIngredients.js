@@ -46,7 +46,7 @@ const recipes = [
         name: "Chipotle-Inspired Vegetarian Bowl",
         image: "/chipotle_1.jpg",
         path: "/chipotle",
-        ingredients: ["rice", "beans", "roasted vegetables", "guacamole", "fresh toppings"]
+        ingredients: ["white rice", "beans", "roasted vegetables", "guacamole", "fresh toppings"]
     },
     {
         id: 8,
@@ -158,14 +158,14 @@ const recipes = [
         name: "Moong Dal Khichdi – Light Comfort Meal",
         image: "/khichdi.jpg",
         path: "/khichdi",
-        ingredients: ["yellow moong dal", "rice", "olive oil", "tomato", "onion", "cumin seeds", "potatoes", "green peas", "turmeric", "red chili powder", "green chili", "salt", "water"]
+        ingredients: ["yellow moong dal", "white rice", "olive oil", "tomato", "onion", "cumin seeds", "potatoes", "green peas", "turmeric", "red chili powder", "green chili", "salt", "water"]
     },
     {
         id: 24,
         name: "Poha – Light Indian Breakfast",
         image: "/poha.jpg",
         path: "/poha",
-        ingredients: ["thick poha", "flattened rice", "sugar", "salt", "turmeric", "peanuts", "mustard seeds", "cumin", "potatoes", "green chilies", "onion", "curry leaves", "cilantro"]
+        ingredients: ["thick poha", "flattened white rice", "sugar", "salt", "turmeric", "peanuts", "mustard seeds", "cumin", "potatoes", "green chilies", "onion", "curry leaves", "cilantro"]
     },
     {
         id: 25,
@@ -179,7 +179,7 @@ const recipes = [
         name: "Curd Rice – South Indian Yogurt Rice",
         image: "/curdrice.jpg",
         path: "/curdrice",
-        ingredients: ["rice", "green chilies", "oil", "mustard seeds", "cumin seeds", "chana dal", "urad dal", "hing", "ginger", "cashews", "yogurt", "cilantro", "carrots", "cucumber", "curry leaves"]
+        ingredients: ["white rice", "green chilies", "oil", "mustard seeds", "cumin seeds", "chana dal", "urad dal", "hing", "ginger", "cashews", "yogurt", "cilantro", "carrots", "cucumber", "curry leaves"]
     },
     {
         id: 27,
@@ -256,7 +256,7 @@ const recipes = [
         name: "One-Pot Soy Chorizo Rice",
         image: "/chorizorice.jpg",
         path: "/chorizorice",
-        ingredients: ["olive oil", "garlic", "yellow onion", "tomato paste", "rice", "chili powder", "cumin", "vegetable broth", "jalapeno", "bell pepper", "soy chorizo", "black beans", "corn", "cilantro", "lime juice"]
+        ingredients: ["olive oil", "garlic", "yellow onion", "tomato paste", "white rice", "chili powder", "cumin", "vegetable broth", "jalapeno", "bell pepper", "soy chorizo", "black beans", "corn", "cilantro", "lime juice"]
     },
     {
         id: 38,
@@ -340,7 +340,7 @@ const recipes = [
         name: "Ashwagandha Apple Juice – Wellness Drink",
         image: "/ashwagandhaapplejuice.png",
         path: "/ashwagandhaapplejuice",
-        ingredients: ["apples", "ashwagandha powder", "chaat masala", "lemon juice", "water", "cinnamon", "ice cubes", "honey", "maple syrup", "mint"]
+        ingredients: ["apple", "ashwagandha powder", "chaat masala", "lemon juice", "water", "cinnamon", "ice cubes", "honey", "maple syrup", "mint"]
     },
     {
         id: 50,
@@ -354,7 +354,7 @@ const recipes = [
         name: "Moong Dal Khichdi – Healthy Indian Comfort Food",
         image: "/moongdalkhichdi.png",
         path: "/moongdalkhichdi",
-        ingredients: ["rice", "moong dal", "turmeric", "cumin", "ghee", "salt"]
+        ingredients: ["white rice", "moong dal", "turmeric", "cumin", "ghee", "salt"]
     },
     {
         id: 52,
@@ -389,7 +389,7 @@ const recipes = [
         name: "Mumbai Tawa Pulao",
         image: "/tawapulao.jpg",
         path: "/tawapulao",
-        ingredients: ["rice", "mixed vegetables", "tomatoes", "bell peppers", "butter", "pav bhaji masala", "lemon juice", "cilantro", "yogurt", "raita"]
+        ingredients: ["white rice", "mixed vegetables", "tomatoes", "bell peppers", "butter", "pav bhaji masala", "lemon juice", "cilantro", "yogurt", "raita"]
     },
     {
         id: 57,
