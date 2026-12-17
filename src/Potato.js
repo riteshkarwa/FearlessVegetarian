@@ -13,7 +13,7 @@ import RecipeSchema from "./RecipeSchema";
 class Potato extends Component {
   render() {
     return (
-      <div>
+      <div className="recipe-page">
 
         {/* ✅ SEO Schema */}
         <RecipeSchema
@@ -69,18 +69,24 @@ class Potato extends Component {
           made with aromatic spices and onions. Perfect as a quick side or light meal.
         </p>
 
-        <Row className="cooktimerow">
-          <Col>
-            <span className="material-symbols-outlined">restaurant_menu</span>
-            {" "}Yields: 2 Servings
-          </Col>
-        </Row>
 
-        <Row className="cooktimerow">
-          <Col>
-            <FontAwesomeIcon icon={faClock} /> Cooking Time: 40 minutes
-          </Col>
-        </Row>
+        {/* Recipe Information */}
+        <div className="recipe-time-info">
+
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant_menu
+            </span>
+            <strong className="recipe-time-value">2</strong>
+            <span className="recipe-time-label">Servings</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">40 min</strong>
+            <span className="recipe-time-label">Total Cooking Time</span>
+          </div>
+        </div>
 
         <div className="ingredients">Ingredients</div>
         <ul className="ingredient-list">
@@ -122,27 +128,15 @@ class Potato extends Component {
         </div>
 
         <h2>Final Product</h2>
-
-        <MediaQuery maxWidth={767}>
-          <Image
-            src="/anytimepotato.jpg"
-            alt="Spiced Indian potatoes"
-            thumbnail
-            rounded
-            fluid
-          />
-        </MediaQuery>
-
-        <MediaQuery minWidth={767}>
-          <Image
-            src="/anytimepotato.jpg"
-            alt="Spiced Indian potatoes"
-            thumbnail
-            rounded
-            width="50%"
-            height="50%"
-          />
-        </MediaQuery>
+        <Image
+          src="/anytimepotato.jpg"
+          alt="Spiced Indian potatoes"
+          fluid
+          rounded
+          thumbnail
+          loading="lazy"
+          className="recipe-image"
+        />
         {/* You May Also Like */}
         <section className="related-recipes">
           <h2>You May Also Like</h2>
