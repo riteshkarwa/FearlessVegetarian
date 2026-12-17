@@ -4,16 +4,15 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faClock } from '@fortawesome/free-regular-svg-icons';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import YouTube from 'react-youtube';
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
-import { faLeaf, faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
 
 class Rajmah extends Component {
     render() {
         return (
-            <div>
+            <div className="recipe-page">
                 <RecipeSchema
                     name="Rajma Masala (Indian Kidney Bean Curry)"
                     description="Authentic Punjabi Rajma Masala made with red kidney beans, onions, tomatoes, garlic, ginger, and aromatic Indian spices. A healthy vegetarian curry served with rice or naan."
@@ -131,42 +130,66 @@ class Rajmah extends Component {
 
                 <ul className="custom-list">
                     <li>
-                        <FontAwesomeIcon icon={faLeaf} className="bullet-icon" />
+                        <FontAwesomeIcon icon={faArrowRight} className="bullet-icon" />
                         Steamed Basmati Rice
                     </li>
 
                     <li>
-                        <FontAwesomeIcon icon={faLeaf} className="bullet-icon" />
+                        <FontAwesomeIcon icon={faArrowRight} className="bullet-icon" />
                         Jeera Rice
                     </li>
 
                     <li>
-                        <FontAwesomeIcon icon={faLeaf} className="bullet-icon" />
+                        <FontAwesomeIcon icon={faArrowRight} className="bullet-icon" />
                         Fresh Roti
                     </li>
 
                     <li>
-                        <FontAwesomeIcon icon={faLeaf} className="bullet-icon" />
+                        <FontAwesomeIcon icon={faArrowRight} className="bullet-icon" />
                         Butter Naan
                     </li>
 
                     <li>
-                        <FontAwesomeIcon icon={faLeaf} className="bullet-icon" />
+                        <FontAwesomeIcon icon={faArrowRight} className="bullet-icon" />
                         Onion Salad
                     </li>
 
                     <li>
-                        <FontAwesomeIcon icon={faLeaf} className="bullet-icon" />
+                        <FontAwesomeIcon icon={faArrowRight} className="bullet-icon" />
                         Mango Pickle
                     </li>
                 </ul>
-                <Row className="cooktimerow">
-                    <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 2 Servings</Col>
-                </Row>
-                <Row>
-                    <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 60 minutes</Col>
-                </Row>
-                <div className="ingredients"><h3>Ingredients</h3>
+                {/* Recipe Information */}
+                <div className="recipe-time-info">
+
+                    <div className="recipe-time-item">
+                        <span className="material-symbols-outlined">
+                            restaurant_menu
+                        </span>
+                        <strong className="recipe-time-value">2</strong>
+                        <span className="recipe-time-label">Servings</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">8 hours</strong>
+                        <span className="recipe-time-label">Soaking Time</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">1 hour</strong>
+                        <span className="recipe-time-label">Cooking Time</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">9 hours</strong>
+                        <span className="recipe-time-label">Total Time</span>
+                    </div>
+
+                </div>
+                <div className="ingredients"><h2>Ingredients</h2>
                     <ul className="ingredient-list">
                         <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
                             1 cup dried Rajma (Red Kidney Beans)</li>
@@ -186,7 +209,7 @@ class Rajmah extends Component {
 
                     </ul>
                 </div>
-                <div className="ingredients"><h3>Instructions</h3>
+                <div className="ingredients"><h2>Instructions</h2>
                     <ol>
                         <li>Rinse 1 cup of Rajma thoroughly under cold water. Soak the Rajma in enough water overnight or for at least 8 hours.
                             This helps in reducing the cooking time.</li>
@@ -211,25 +234,27 @@ class Rajmah extends Component {
                     loading="lazy"
                     className="recipe-image"
                 />
-                <div>
-                    <h2>Rajmah Preparation Video</h2>
-                    <div className="youtube-container">
-                        <YouTube
-                            videoId="QROugaifSsE"
-                            opts={{
-                                width: "100%",
-                                height: "500",
-                                playerVars: {
-                                    autoplay: 0
-                                }
-                            }}
-                        />
+
+                {/* Preparation Video */}
+                <section className="preparation-video">
+                    <h2>Aloo Gobi Preparation Video</h2>
+
+                    <div className="ratio ratio-1x1 video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/YugHGr4Cnzk"
+                            title="How to Make Aloo Gobi - Traditional Indian Recipe"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                        ></iframe>
                     </div>
-                </div>
+                </section>
+                {/* Related Recipes */}
                 <div className="related-recipes" style={{ marginTop: "40px" }}>
                     <h2>More Indian Curry Recipes You'll Love</h2>
 
-                    <p>
+                    <p className="related-recipes-intro">
                         If you enjoyed this hearty Rajma (Kidney Bean Curry), you may also like:
                     </p>
 
@@ -237,125 +262,136 @@ class Rajmah extends Component {
 
                         {/* Dal Makhani */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/dalmakhani" className="related-recipe-link">
-                                    <Image
-                                        src="/dalmakhani.jpg"
-                                        alt="Dal Makhani"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/dalmakhani.jpg"
+                                    alt="Dal Makhani"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Dal Makhani</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">Dal Makhani</h3>
 
-                                    <p>
-                                        Creamy slow-cooked black lentils simmered with aromatic spices for a rich Punjabi favorite.
+                                    <p className="recipe-card-description">
+                                        Creamy slow-cooked black lentils simmered with aromatic
+                                        spices for a rich Punjabi favorite.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/dalmakhani" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Quinoa Moong Dal Khichdi */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/quinoamoongdal" className="related-recipe-link">
-                                    <Image
-                                        src="/quinoamoongdal.jpg"
-                                        alt="Quinoa Moong Dal Khichdi"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/quinoamoongdal.jpg"
+                                    alt="Quinoa Moong Dal Khichdi"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Quinoa Moong Dal Khichdi</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Quinoa Moong Dal Khichdi
+                                    </h3>
 
-                                    <p>
-                                        A wholesome one-pot meal combining quinoa, moong dal, and warming Indian spices.
+                                    <p className="recipe-card-description">
+                                        A wholesome one-pot meal combining quinoa, moong dal,
+                                        and warming Indian spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Black Eyed Peas Curry */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/blackeyedbeans" className="related-recipe-link">
-                                    <Image
-                                        src="/blackeyedbeans.jpg"
-                                        alt="Black Eyed Peas Curry"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/blackeyedbeans.jpg"
+                                    alt="Black Eyed Peas Curry"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Black Eyed Peas Curry</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Black Eyed Peas Curry
+                                    </h3>
 
-                                    <p>
-                                        A hearty and flavorful curry made with black-eyed peas and aromatic Indian spices.
+                                    <p className="recipe-card-description">
+                                        A hearty and flavorful curry made with black-eyed
+                                        peas and aromatic Indian spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/blackeyedbeans" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Besan Curry */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/besan" className="related-recipe-link">
-                                    <Image
-                                        src="/besan.jpg"
-                                        alt="Besan Curry"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/besan.jpg"
+                                    alt="Besan Curry"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Besan Curry</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">Besan Curry</h3>
 
-                                    <p>
-                                        A comforting yogurt-based curry thickened with chickpea flour and traditional spices.
+                                    <p className="recipe-card-description">
+                                        A comforting yogurt-based curry thickened with
+                                        chickpea flour and traditional spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/besan" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Mexican Rice with Black Beans */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/riceandbeans" className="related-recipe-link">
-                                    <Image
-                                        src="/riceandbeans.jpg"
-                                        alt="Mexican Rice with Black Beans"
-                                        fluid
-                                        rounded
-                                        className="related-recipe-image"
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/ricebeans.jpg"
+                                    alt="Mexican Rice with Black Beans"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Mexican Rice with Black Beans</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Mexican Rice with Black Beans
+                                    </h3>
 
-                                    <p>
-                                        A satisfying rice dish packed with black beans, vegetables, and bold flavors.
+                                    <p className="recipe-card-description">
+                                        A satisfying rice dish packed with black beans,
+                                        vegetables, and bold flavors.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/riceandbeans" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>

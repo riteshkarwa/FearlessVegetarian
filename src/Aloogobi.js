@@ -2,28 +2,17 @@ import React, { Component } from "react";
 import Image from 'react-bootstrap/Image';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faClock } from '@fortawesome/free-regular-svg-icons';
-import YouTube from 'react-youtube';
-import MediaQuery from 'react-responsive';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
 import RecipeSchema from "./RecipeSchema";
-import { faBowlFood } from '@fortawesome/free-solid-svg-icons';
+import { faBowlFood, faArrowRight } from '@fortawesome/free-solid-svg-icons';
 
 class Aloogobi extends Component {
     render() {
-        const optsDesktop = {
-            height: '800',
-            width: '1000',
-        };
-
-        const optsMobile = {
-            height: '550',
-            width: '325',
-        };
         return (
-            <div>
+            <div className="recipe-page">
                 <RecipeSchema
                     name="Aloo Gobi (Indian Potato and Cauliflower Curry)"
                     description="Classic North Indian potato and cauliflower curry."
@@ -34,7 +23,7 @@ class Aloogobi extends Component {
                     cookTime="PT40M"
                     totalTime="PT60M"
 
-                    recipeYield="2 Servings"
+                    recipeYield="4 Servings"
 
                     recipeCategory="Main Course"
                     recipeCuisine="Indian"
@@ -149,14 +138,25 @@ class Aloogobi extends Component {
                 <p>
                     Serve with fresh roti, garlic naan, jeera rice, or plain basmati rice. Pair it with yogurt or cucumber raita for a complete meal.
                 </p>
-                <Row className="cooktimerow">
-                    <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 2 Servings</Col>
-                </Row>
-                <Row className="cooktimerow">
-                    <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 60 minutes</Col>
-                </Row>
+                {/* Recipe Information */}
+                <div className="recipe-time-info">
+
+                    <div className="recipe-time-item">
+                        <span className="material-symbols-outlined">
+                            restaurant_menu
+                        </span>
+                        <strong className="recipe-time-value">2</strong>
+                        <span className="recipe-time-label">Servings</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">60 min</strong>
+                        <span className="recipe-time-label">Total Cooking Time</span>
+                    </div>
+                </div>
                 <div className="ingredients">
-                    <h3>Ingredients</h3>
+                    <h2>Ingredients</h2>
                     <ul className="ingredient-list">
                         <li>
                             <FontAwesomeIcon icon={faBowlFood} />
@@ -197,7 +197,7 @@ class Aloogobi extends Component {
                     </ul>
                 </div>
                 <div className="ingredients">
-                    <h3>Instructions</h3>
+                    <h2>Instructions</h2>
                     <ol>
                         <li>Preheat the oven to 425˚F and line a rimmed baking sheet with parchment paper for easier cleanup.</li>
                         <li>Slice the cauliflower into traditional florets.</li>
@@ -222,22 +222,35 @@ class Aloogobi extends Component {
                         <li>That is it your curry is ready. You can enjoy it with Garlic Naan or Roti(Indian bread less calories compared to Naan).</li>
                     </ol>
                 </div>
+
+                {/* Final Product */}
                 <h2>Final Product</h2>
-                <MediaQuery maxWidth={767}>
-                    <Image src="/aloogobi.jpg" alt="A visually appealing dish of Potato Cauliflower (Aloo Gobi), featuring sautéed cauliflower and potatoes with tomatoes, cashews, onions, and a blend of Indian spices." thumbnail rounded fluid></Image>
-                </MediaQuery>
-                <MediaQuery minWidth={767}>
-                    <Image src="/aloogobi.jpg" alt="A visually appealing dish of Potato Cauliflower (Aloo Gobi), featuring sautéed cauliflower and potatoes with tomatoes, cashews, onions, and a blend of Indian spices." thumbnail rounded fluid width="50%" height="50%"></Image>
-                </MediaQuery>
-                <div>
+                <Image
+                    src="/aloogobi.jpg"
+                    alt="A visually appealing dish of Potato Cauliflower (Aloo Gobi), featuring sautéed cauliflower and potatoes with tomatoes, cashews, onions, and a blend of Indian spices."
+                    fluid
+                    thumbnail
+                    rounded
+                    loading="lazy"
+                    className="recipe-image"
+                />
+
+                {/* Preparation Video */}
+                <section className="preparation-video">
                     <h2>Aloo Gobi Preparation Video</h2>
-                    <MediaQuery maxWidth={767}>
-                        <YouTube videoId="zCoLryH0mDk" opts={optsMobile} />
-                    </MediaQuery>
-                    <MediaQuery minWidth={767}>
-                        <YouTube videoId="zCoLryH0mDk" opts={optsDesktop} />
-                    </MediaQuery>
-                </div>
+
+                    <div className="ratio ratio-1x1 video-container">
+                        <iframe
+                            src="https://www.youtube.com/embed/zCoLryH0mDk"
+                            title="How to Make Aloo Gobi - Traditional Indian Recipe"
+                            loading="lazy"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerPolicy="strict-origin-when-cross-origin"
+                            allowFullScreen
+                        ></iframe>
+                    </div>
+                </section>
+
                 {/* Related Recipes */}
                 <section className="related-recipes">
                     <h2>Related Vegetarian Recipes</h2>
@@ -251,127 +264,140 @@ class Aloogobi extends Component {
 
                         {/* Couscous */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/couscous" className="related-recipe-link">
-                                    <Image
-                                        src="/couscous.jpg"
-                                        alt="Couscous Delight"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/couscous.jpg"
+                                    alt="Couscous Delight"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
                                         Couscous Delight: Easy and Flavorful Mediterranean Magic!
                                     </h3>
 
-                                    <p>
+                                    <p className="recipe-card-description">
                                         A flavorful and versatile couscous dish inspired by
                                         Mediterranean cuisine.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/couscous" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Any Time Potato */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/potato" className="related-recipe-link">
-                                    <Image
-                                        src="/anytimepotato.jpg"
-                                        alt="Any Time Potato"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/anytimepotato.jpg"
+                                    alt="Any Time Potato"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Any Time Potato</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Any Time Potato
+                                    </h3>
 
-                                    <p>
-                                        A simple, comforting, and flavorful potato recipe that's
-                                        perfect for any meal.
+                                    <p className="recipe-card-description">
+                                        A simple, comforting, and flavorful potato recipe
+                                        that's perfect for any meal.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/potato" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Mexican Rice and Beans */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/riceandbeans" className="related-recipe-link">
-                                    <Image
-                                        src="/ricebeans.jpg"
-                                        alt="Mexican Rice and Beans"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/ricebeans.jpg"
+                                    alt="Mexican Rice and Beans"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Mexican Rice and Beans</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Mexican Rice and Beans
+                                    </h3>
 
-                                    <p>
-                                        A hearty and flavorful combination of rice, beans, and
-                                        Mexican-inspired spices.
+                                    <p className="recipe-card-description">
+                                        A hearty and flavorful combination of rice, beans,
+                                        and Mexican-inspired spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/riceandbeans" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Saag Paneer */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/saagpaneer" className="related-recipe-link">
-                                    <Image
-                                        src="/saagpaneer.jpg"
-                                        alt="Saag Paneer"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/saagpaneer.jpg"
+                                    alt="Saag Paneer"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Saag Paneer</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Saag Paneer
+                                    </h3>
 
-                                    <p>
-                                        Creamy spinach cooked with tender paneer and aromatic
-                                        Indian spices.
+                                    <p className="recipe-card-description">
+                                        Creamy spinach cooked with tender paneer and
+                                        aromatic Indian spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/saagpaneer" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
 
                         {/* Cabbage Curry */}
                         <Col xs={12} sm={6} md={4}>
-                            <article className="related-recipe-card">
-                                <Link to="/cabbage" className="related-recipe-link">
-                                    <Image
-                                        src="/cabbage.jpg"
-                                        alt="Cabbage Curry"
-                                        fluid
-                                        rounded
-                                    />
+                            <article className="recipe-card h-100">
+                                <Image
+                                    src="/cabbage.jpg"
+                                    alt="Cabbage Curry"
+                                    fluid
+                                    rounded
+                                />
 
-                                    <h3>Cabbage Curry</h3>
+                                <div className="recipe-card-content">
+                                    <h3 className="recipe-card-title">
+                                        Cabbage Curry
+                                    </h3>
 
-                                    <p>
-                                        A simple and delicious vegetarian cabbage curry made with
-                                        aromatic spices.
+                                    <p className="recipe-card-description">
+                                        A simple and delicious vegetarian cabbage curry
+                                        made with aromatic spices.
                                     </p>
+                                </div>
 
-                                    <span className="related-recipe-button">
-                                        View Recipe
-                                    </span>
+                                <Link to="/cabbage" className="view-recipe-btn">
+                                    <span>View Recipe</span>
+                                    <FontAwesomeIcon icon={faArrowRight} />
                                 </Link>
                             </article>
                         </Col>
