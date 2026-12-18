@@ -71,12 +71,12 @@ class Blackeyedbeans extends Component {
                     Serve Black Eyed Peas Curry with:
                 </p>
 
-                <ul>
-                    <li>Steamed Basmati Rice</li>
-                    <li>Jeera Rice</li>
-                    <li>Whole Wheat Roti</li>
-                    <li>Garlic Naan</li>
-                    <li>Fresh Cucumber Salad</li>
+                <ul className="serving-suggestions">
+                    <li> <FontAwesomeIcon icon={faArrowRight} />Steamed Basmati Rice</li>
+                    <li> <FontAwesomeIcon icon={faArrowRight} />Jeera Rice</li>
+                    <li> <FontAwesomeIcon icon={faArrowRight} />Whole Wheat Roti</li>
+                    <li> <FontAwesomeIcon icon={faArrowRight} />Garlic Naan</li>
+                    <li> <FontAwesomeIcon icon={faArrowRight} />Fresh Cucumber Salad</li>
                 </ul>
                 {/* Recipe Information */}
                 <div className="recipe-time-info">

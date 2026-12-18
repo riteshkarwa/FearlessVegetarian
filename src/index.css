@@ -2948,3 +2948,18 @@ button.contact-submit:focus-visible {
 .warm-orange-icon {
     color: #d65d22;
 }
+
+.serving-suggestions {
+    list-style: none;
+    padding-left: 0;
+}
+
+.serving-suggestions li {
+    margin-bottom: 8px;
+}
+
+.serving-suggestions li svg {
+    color: #d65d22;
+    margin-right: 8px;
+    font-size: 14px;
+}
