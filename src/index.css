@@ -340,50 +340,10 @@ section p {
   margin-bottom: 15px;
 }
 
-.ingredient-list {
-  list-style: none;
-  padding-left: 0;
-}
-
-.ingredient-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  font-size: 20px;
-  line-height: 1.6;
-  margin-bottom: 6px;
-}
-
-.ingredient-list li svg {
-  margin-top: 6px;
-  flex-shrink: 0;
-}
-
 
 .recipe-description {
   font-size: 20px;
   line-height: 1.6;
-}
-
-/* Ingredients */
-
-.ingredient-list {
-  list-style: none;
-  padding-left: 0;
-}
-
-.ingredient-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  font-size: 20px;
-  line-height: 1.6;
-  margin-bottom: 8px;
-}
-
-.ingredient-list li svg {
-  margin-top: 7px;
-  flex-shrink: 0;
 }
 
 /* Instructions */
@@ -2962,4 +2922,26 @@ button.contact-submit:focus-visible {
     color: #d65d22;
     margin-right: 8px;
     font-size: 14px;
+}
+
+/* Ingredients */
+
+.ingredient-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.ingredient-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.ingredient-list li svg {
+    color: #d65d22;
+    font-size: 16px;
+    margin-top: 5px;
+    flex-shrink: 0;
 }
