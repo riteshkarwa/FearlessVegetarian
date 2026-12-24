@@ -6,7 +6,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
-import { faUtensils, faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class AshwagandhaAppleJuice extends Component {
   render() {
@@ -88,7 +88,7 @@ class AshwagandhaAppleJuice extends Component {
             Serve immediately to preserve freshness and nutrients.
           </li>
           <li>
-            <FontAwesomeIcon icon={faArrowRight}  />
+            <FontAwesomeIcon icon={faArrowRight} />
             Add extra cinnamon for a warmer flavor profile.
           </li>
           <li>
@@ -117,7 +117,8 @@ class AshwagandhaAppleJuice extends Component {
 
         </div>
 
-        <div className="ingredients"><h3>Ingredients</h3>
+        <div className="ingredients">
+          <h2>Ingredients</h2>
 
           <ul className="ingredient-list">
             <li>
@@ -149,7 +150,9 @@ class AshwagandhaAppleJuice extends Component {
               Fresh mint leaves for garnish</li>
           </ul>
         </div>
-        <div className="ingredients"><h3>Instruction</h3>
+        
+        <div className="ingredients">
+          <h2>Instruction</h2>
 
           <ol>
             <li>
@@ -187,21 +190,21 @@ class AshwagandhaAppleJuice extends Component {
 
         <h2>Why You'll Love This Drink</h2>
 
-        <ul className="custom-list">
+        <ul className="serving-suggestions">
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight} />
             Apples are rich in antioxidants and dietary fiber.</li>
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight} />
             Ashwagandha is traditionally used in Ayurveda to help manage stress
             and support overall wellness.
           </li>
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight} />
             Chaat masala adds a tangy flavor and contains digestive spices.
           </li>
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight} />
             Refreshing, naturally vegetarian, and easy to prepare.
           </li>
         </ul>
@@ -214,7 +217,7 @@ class AshwagandhaAppleJuice extends Component {
           thumbnail
           rounded
           loading="lazy"
-          className="recipe-image"
+          className="recipe-image mx-auto d-block"
         />
         <h2>Serving Suggestions</h2>
 
