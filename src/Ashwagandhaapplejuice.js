@@ -5,24 +5,13 @@ import Col from "react-bootstrap/Col";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
 import { Helmet } from "react-helmet";
-import YouTube from 'react-youtube';
-import MediaQuery from 'react-responsive';
 import { Link } from "react-router-dom";
-import { faUtensils, faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faUtensils, faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class AshwagandhaAppleJuice extends Component {
   render() {
-    const optsDesktop = {
-      height: '800',
-      width: '1000',
-    };
-
-    const optsMobile = {
-      height: '550',
-      width: '325',
-    };
     return (
-      <div>
+      <div className="recipe-page">
         <Helmet>
           <meta charSet="utf-8" />
           <title>Ashwagandha Apple Juice Recipe with Chaat Masala & Cinnamon | Fearless Vegetarian</title>
@@ -85,43 +74,48 @@ class AshwagandhaAppleJuice extends Component {
         </p>
         <h2>Tips for Best Results</h2>
 
-        <ul className="custom-list">
+        <ul className="serving-suggestions">
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight} />
             Use sweet apples such as Honeycrisp, Fuji, or Gala.
           </li>
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight} />
             Start with 1/2 teaspoon Ashwagandha if you are new to the herb.
           </li>
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight} />
             Serve immediately to preserve freshness and nutrients.
           </li>
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight}  />
             Add extra cinnamon for a warmer flavor profile.
           </li>
           <li>
-            <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
+            <FontAwesomeIcon icon={faArrowRight} />
             Blend with a few spinach leaves for additional nutrients.
           </li>
         </ul>
 
-        <Row className="cooktimerow">
-          <Col>
-            <span className="material-symbols-outlined">
-              restaurant_menu
-            </span>{" "}
-            Yields: 2 Servings
-          </Col>
-        </Row>
 
-        <Row className="cooktimerow">
-          <Col>
-            <FontAwesomeIcon icon={faClock} /> Preparation Time: 10 Minutes
-          </Col>
-        </Row>
+        {/* Recipe Information */}
+        <div className="recipe-time-info">
+
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant
+            </span>
+            <strong className="recipe-time-value">2</strong>
+            <span className="recipe-time-label">Servings</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">10 min</strong>
+            <span className="recipe-time-label">Preparation Time</span>
+          </div>
+
+        </div>
 
         <div className="ingredients"><h3>Ingredients</h3>
 
@@ -228,59 +222,152 @@ class AshwagandhaAppleJuice extends Component {
           Serve chilled as a refreshing breakfast drink or enjoy it alongside
           healthy snacks and light vegetarian meals.
         </p>
+
+        {/* YouTube Preparation Video */}
         <div>
           <h2>Ashwagandha Apple Chaat Masala Juice Preparation Video</h2>
-          <MediaQuery maxWidth={767}>
-            <YouTube videoId="bGhBb3NvOaw" opts={optsMobile} />
-          </MediaQuery>
-          <MediaQuery minWidth={767}>
-            <YouTube videoId="bGhBb3NvOaw" opts={optsDesktop} />
-          </MediaQuery>
+
+          <div className="ratio ratio-1x1 video-container">
+            <iframe
+              src="https://www.youtube.com/embed/bGhBb3NvOaw"
+              title="How to Make Ashwagandha Apple Chaat Masala Juice - Healthy Indian Recipe"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            ></iframe>
+          </div>
         </div>
+        {/* Related Healthy Recipes */}
         <div className="related-recipes" style={{ marginTop: "40px" }}>
           <h2>Related Healthy Recipes</h2>
 
-          <p>
+          <p className="related-recipes-intro">
             If you enjoyed this Ashwagandha Apple Chaat Masala Juice, you may also enjoy
             these wholesome vegetarian recipes:
           </p>
 
-          <ul className="custom-list">
-            <li>
-              <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
-              <Link to="/avocado" className="recipe-link">
-                Avocado Toast
-              </Link>
-            </li>
+          <Row className="g-4">
 
-            <li>
-              <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
-              <Link to="/quinoamoongdal" className="recipe-link">
-                Quinoa Moong Dal Khichdi
-              </Link>
-            </li>
+            {/* Avocado Toast */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/avocado.jpg"
+                  alt="Avocado Toast"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Avocado Toast</h3>
+                  <p className="recipe-card-description">
+                    A simple and nutritious breakfast made with creamy avocado
+                    and crispy toast.
+                  </p>
+                </div>
+                <Link to="/avocado" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
 
-            <li>
-              <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
-              <Link to="/potatosalad" className="recipe-link">
-                Chukauni – Nepali Yogurt Potato Salad
-              </Link>
-            </li>
+            {/* Quinoa Moong Dal Khichdi */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/quinoamoongdal.jpg"
+                  alt="Quinoa Moong Dal Khichdi"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Quinoa Moong Dal Khichdi</h3>
+                  <p className="recipe-card-description">
+                    A wholesome and comforting combination of quinoa,
+                    lentils, and aromatic Indian spices.
+                  </p>
+                </div>
+                <Link to="/quinoamoongdal" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
 
-            <li>
-              <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
-              <Link to="/couscousblackbeanbowl" className="recipe-link">
-                Couscous Black Bean Bowl
-              </Link>
-            </li>
+            {/* Chukauni */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/potatosalad.png"
+                  alt="Chukauni Nepali Yogurt Potato Salad"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Chukauni – Nepali Yogurt Potato Salad
+                  </h3>
+                  <p className="recipe-card-description">
+                    A refreshing Nepali potato salad prepared with yogurt
+                    and flavorful spices.
+                  </p>
+                </div>
+                <Link to="/potatosalad" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
 
-            <li>
-              <FontAwesomeIcon icon={faUtensils} className="bullet-icon" />
-              <Link to="/yogurt" className="recipe-link">
-                Homemade Instant Pot Yogurt
-              </Link>
-            </li>
-          </ul>
+            {/* Couscous Black Bean Bowl */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/couscousblackbeanbowl.png"
+                  alt="Couscous Black Bean Bowl"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">Couscous Black Bean Bowl</h3>
+                  <p className="recipe-card-description">
+                    A colorful and satisfying bowl combining couscous,
+                    black beans, and fresh ingredients.
+                  </p>
+                </div>
+                <Link to="/couscousblackbeanbowl" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
+
+            {/* Homemade Instant Pot Yogurt */}
+            <Col xs={12} sm={6} md={4}>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/yogurt.jpg"
+                  alt="Homemade Instant Pot Yogurt"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
+                    Homemade Instant Pot Yogurt
+                  </h3>
+                  <p className="recipe-card-description">
+                    Creamy, homemade yogurt prepared easily in an Instant Pot.
+                  </p>
+                </div>
+                <Link to="/yogurt" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
+                </Link>
+              </article>
+            </Col>
+
+          </Row>
         </div>
       </div>
     );
