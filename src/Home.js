@@ -15,7 +15,7 @@ import { faAppleWhole } from "@fortawesome/free-solid-svg-icons";
 import { faSeedling } from "@fortawesome/free-solid-svg-icons";
 import { faUtensils } from "@fortawesome/free-solid-svg-icons";
 import { faHeartPulse } from "@fortawesome/free-solid-svg-icons";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 import { faLeaf } from "@fortawesome/free-solid-svg-icons";
 import NewsletterSignup from "./Newslettersignup";
 
@@ -92,70 +92,56 @@ class Home extends Component {
 
         </Helmet>
 
-        <Container className="py-5">
+        <Container className="py-5 home-page recipe-page">
 
           {/* ================= HERO ================= */}
 
           <Row className="justify-content-center">
-
             <Col xs={12} lg={11}>
-
-              <Card className="hero-card shadow-lg border-success mb-5">
-
+              <Card className="hero-card shadow-sm mb-5">
                 <Card.Body className="text-center p-5">
 
                   <h1 className="display-4 fw-bold mb-3">
-
                     Fearless Vegetarian
-
                   </h1>
 
-                  <h2 className="h4 text-success mb-4">
-
+                  <h2 className="h4 mb-4">
                     Easy Vegetarian Recipes • Indian Cooking • Healthy Living
-
                   </h2>
 
                   <p className="lead">
-
                     Welcome to Fearless Vegetarian!
-
                     Discover delicious vegetarian recipes,
                     authentic Indian cuisine,
                     healthy meal prep ideas,
                     and practical tips for living a healthier,
                     plant-based lifestyle.
-
                   </p>
 
                   <p>
-
                     Whether you're a lifelong vegetarian or simply trying to eat
                     more meat-free meals, you'll find easy recipes,
                     step-by-step cooking instructions,
                     nutrition advice,
                     and inspiration to help you enjoy cooking at home.
-
                   </p>
 
-                  <div className="mt-4">
+                  <div className="mt-4 home-buttons">
 
                     <Button
                       as={Link}
-                      to="/recipe"
-                      variant="success"
+                      to="/recipe/"
+                      className="orange-button me-2 mb-2"
                       size="lg"
-                      className="me-3 mb-2"
                     >
                       Browse Recipes
                     </Button>
 
                     <Button
                       as={Link}
-                      to="/articles/wheretobegin"
-                      variant="outline-success"
+                      to="/articles/wheretobegin/"
+                      className="orange-outline-button me-2 mb-2"
                       size="lg"
-                      className="me-3 mb-2"
                     >
                       Where to Begin
                     </Button>
@@ -164,9 +150,8 @@ class Home extends Component {
                       href="https://www.facebook.com/fearlessvegetarian"
                       target="_blank"
                       rel="noopener noreferrer"
-                      variant="primary"
+                      className="orange-button mb-2"
                       size="lg"
-                      className="mb-2"
                     >
                       Join us on Facebook
                     </Button>
@@ -174,11 +159,8 @@ class Home extends Component {
                   </div>
 
                 </Card.Body>
-
               </Card>
-
             </Col>
-
           </Row>
 
           {/* ================= WELCOME ================= */}
@@ -232,13 +214,12 @@ class Home extends Component {
 
                 </p>
 
-                <div className="mt-4">
-
+                <div className="mt-4 home-buttons">
                   <Button
                     as={Link}
-                    to="/articles"
-                    variant="outline-secondary"
-                    className="me-3 mb-2"
+                    to="/articles/"
+                    className="orange-outline-button me-3 mb-2"
+                    size="lg"
                   >
                     Read Articles
                   </Button>
@@ -247,8 +228,8 @@ class Home extends Component {
                     href="https://www.youtube.com/@FearlessVegetarian"
                     target="_blank"
                     rel="noopener noreferrer"
-                    variant="danger"
-                    className="mb-2"
+                    className="orange-button mb-2"
+                    size="lg"
                   >
                     Watch on YouTube
                   </Button>
@@ -284,7 +265,7 @@ class Home extends Component {
                         <h3 className="text-success">
                           <FontAwesomeIcon
                             icon={faHeartPulse}
-                            className="me-2"
+                            className="me-2 warm-orange-icon"
                           />
                           Better Health
                         </h3>
@@ -326,7 +307,7 @@ class Home extends Component {
                         <h3 className="text-success">
                           <FontAwesomeIcon
                             icon={faLeaf}
-                            className="me-2"
+                            className="me-2 warm-orange-icon"
                           />
                           Reduce Inflammation
                         </h3>
@@ -358,7 +339,7 @@ class Home extends Component {
                         <h3 className="text-success">
                           <FontAwesomeIcon
                             icon={faCarrot}
-                            className="me-2"
+                            className="me-2 warm-orange-icon"
                           />
                           Eat More Whole Foods
                         </h3>
@@ -403,7 +384,7 @@ class Home extends Component {
                     <h2 className="text-success mb-4">
                       <FontAwesomeIcon
                         icon={faEarthAmericas}
-                        className="me-2"
+                        className="me-2 warm-orange-icon"
                       />
                       Helping the Environment
                     </h2>
@@ -453,7 +434,7 @@ class Home extends Component {
                 <h2 className="text-center mb-5">
                   <FontAwesomeIcon
                     icon={faKitchenSet}
-                    className="me-2 text-success"
+                    className="me-2 warm-orange-icon"
                   />
                   Great for Meal Prep
                 </h2>
@@ -548,15 +529,13 @@ class Home extends Component {
           {/* ================= FEATURED RECIPES ================= */}
 
           <Row className="justify-content-center mb-5">
-
             <Col lg={12}>
+              <section className="home-featured-recipes">
 
-              <section>
-
-                <h2 className="text-center mb-5">
+                <h2 className="text-center mb-4">
                   <FontAwesomeIcon
                     icon={faUtensils}
-                    className="me-2 text-success"
+                    className="warm-orange-icon"
                   />
                   Featured Vegetarian Recipes
                 </h2>
@@ -567,15 +546,11 @@ class Home extends Component {
                   everyday dishes.
                 </p>
 
-
                 <Row className="g-4">
 
-
-                  {/* Recipe 1 */}
-
-                  <Col md={6} lg={3}>
-
-                    <Card className="h-100 shadow-sm">
+                  {/* Aloo Gobi */}
+                  <Col xs={12} sm={6} lg={3}>
+                    <article className="recipe-card h-100">
 
                       <Card.Img
                         variant="top"
@@ -583,38 +558,28 @@ class Home extends Component {
                         alt="Aloo Gobi Recipe"
                       />
 
-                      <Card.Body>
-
-                        <Card.Title>
+                      <div className="recipe-card-content">
+                        <h3 className="recipe-card-title">
                           Aloo Gobi
-                        </Card.Title>
+                        </h3>
 
-                        <Card.Text>
+                        <p className="recipe-card-description">
                           A classic Indian dish made with potatoes,
                           cauliflower, and aromatic spices.
-                        </Card.Text>
+                        </p>
+                      </div>
 
-                        <Button
-                          as={Link}
-                          to="/aloogobi"
-                          variant="outline-success"
-                        >
-                          View Recipe
-                        </Button>
+                      <Link to="/aloogobi/" className="view-recipe-btn">
+                        <span>View Recipe</span>
+                        <FontAwesomeIcon icon={faArrowRight} />
+                      </Link>
 
-                      </Card.Body>
-
-                    </Card>
-
+                    </article>
                   </Col>
 
-
-
-                  {/* Recipe 2 */}
-
-                  <Col md={6} lg={3}>
-
-                    <Card className="h-100 shadow-sm">
+                  {/* Rajma Curry */}
+                  <Col xs={12} sm={6} lg={3}>
+                    <article className="recipe-card h-100">
 
                       <Card.Img
                         variant="top"
@@ -622,38 +587,28 @@ class Home extends Component {
                         alt="Rajma Curry Recipe"
                       />
 
-                      <Card.Body>
-
-                        <Card.Title>
+                      <div className="recipe-card-content">
+                        <h3 className="recipe-card-title">
                           Rajma Curry
-                        </Card.Title>
+                        </h3>
 
-                        <Card.Text>
+                        <p className="recipe-card-description">
                           A flavorful kidney bean curry packed with
                           protein and traditional Indian spices.
-                        </Card.Text>
+                        </p>
+                      </div>
 
-                        <Button
-                          as={Link}
-                          to="/rajmah"
-                          variant="outline-success"
-                        >
-                          View Recipe
-                        </Button>
+                      <Link to="/rajmah/" className="view-recipe-btn">
+                        <span>View Recipe</span>
+                        <FontAwesomeIcon icon={faArrowRight} />
+                      </Link>
 
-                      </Card.Body>
-
-                    </Card>
-
+                    </article>
                   </Col>
 
-
-
-                  {/* Recipe 3 */}
-
-                  <Col md={6} lg={3}>
-
-                    <Card className="h-100 shadow-sm">
+                  {/* Vegetable Khichdi */}
+                  <Col xs={12} sm={6} lg={3}>
+                    <article className="recipe-card h-100">
 
                       <Card.Img
                         variant="top"
@@ -661,38 +616,28 @@ class Home extends Component {
                         alt="Vegetable Khichdi Recipe"
                       />
 
-                      <Card.Body>
-
-                        <Card.Title>
+                      <div className="recipe-card-content">
+                        <h3 className="recipe-card-title">
                           Vegetable Khichdi
-                        </Card.Title>
+                        </h3>
 
-                        <Card.Text>
+                        <p className="recipe-card-description">
                           A comforting one-pot meal made with rice,
                           lentils, vegetables, and spices.
-                        </Card.Text>
+                        </p>
+                      </div>
 
-                        <Button
-                          as={Link}
-                          to="/khichdi"
-                          variant="outline-success"
-                        >
-                          View Recipe
-                        </Button>
+                      <Link to="/khichdi/" className="view-recipe-btn">
+                        <span>View Recipe</span>
+                        <FontAwesomeIcon icon={faArrowRight} />
+                      </Link>
 
-                      </Card.Body>
-
-                    </Card>
-
+                    </article>
                   </Col>
 
-
-
-                  {/* Recipe 4 */}
-
-                  <Col md={6} lg={3}>
-
-                    <Card className="h-100 shadow-sm">
+                  {/* Hakka Noodles */}
+                  <Col xs={12} sm={6} lg={3}>
+                    <article className="recipe-card h-100">
 
                       <Card.Img
                         variant="top"
@@ -700,38 +645,28 @@ class Home extends Component {
                         alt="Vegetable Hakka Noodles"
                       />
 
-                      <Card.Body>
-
-                        <Card.Title>
+                      <div className="recipe-card-content">
+                        <h3 className="recipe-card-title">
                           Hakka Noodles
-                        </Card.Title>
+                        </h3>
 
-                        <Card.Text>
+                        <p className="recipe-card-description">
                           Restaurant-style Indo-Chinese noodles
                           loaded with colorful vegetables.
-                        </Card.Text>
+                        </p>
+                      </div>
 
-                        <Button
-                          as={Link}
-                          to="/hakkanoodle"
-                          variant="outline-success"
-                        >
-                          View Recipe
-                        </Button>
+                      <Link to="/hakkanoodle/" className="view-recipe-btn">
+                        <span>View Recipe</span>
+                        <FontAwesomeIcon icon={faArrowRight} />
+                      </Link>
 
-                      </Card.Body>
-
-                    </Card>
-
+                    </article>
                   </Col>
 
-
                 </Row>
-
               </section>
-
             </Col>
-
           </Row>
 
 
