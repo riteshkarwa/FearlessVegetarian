@@ -2945,3 +2945,164 @@ button.contact-submit:focus-visible {
     margin-top: 5px;
     flex-shrink: 0;
 }
+
+
+/* Recipe Search Page */
+
+.recipe-search-page {
+    padding: 30px 5% 50px;
+    background-color: #fffdfb;
+}
+
+/* Page Header */
+
+.recipe-search-header {
+    text-align: center;
+    max-width: 850px;
+    margin: 20px auto 35px;
+}
+
+.recipe-search-header h1 {
+    color: #b94716;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.recipe-search-header p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Search Box */
+
+.recipe-search-box {
+    display: flex;
+    align-items: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+    padding: 5px 18px;
+    background: #fff7f1;
+    border: 2px solid #f2c6a8;
+    border-radius: 30px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-search-box:focus-within {
+    border-color: #d65d22;
+    box-shadow: 0 0 0 3px rgba(214, 93, 34, 0.12);
+}
+
+.recipe-search-icon {
+    color: #d65d22;
+    font-size: 18px;
+    margin-right: 12px;
+}
+
+.recipe-search-input {
+    width: 100%;
+    padding: 13px 5px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #333;
+    font-size: 16px;
+}
+
+.recipe-search-input::placeholder {
+    color: #999;
+}
+
+/* Search Results */
+
+.recipe-search-results {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.recipe-search-results > h2 {
+    color: #b94716;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Recipe Images */
+
+.recipe-search-image {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+}
+
+/* Empty Search Results */
+
+.no-recipes-found {
+    text-align: center;
+    padding: 45px 20px;
+    margin: 20px auto;
+    max-width: 650px;
+    background: #fff7f1;
+    border: 1px solid #f2c6a8;
+    border-radius: 12px;
+}
+
+.no-recipes-found h3 {
+    color: #b94716;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.no-recipes-found p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.clear-search-btn {
+    background: #d65d22;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.clear-search-btn:hover {
+    background: #b94716;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+
+    .recipe-search-page {
+        padding: 20px 15px 35px;
+    }
+
+    .recipe-search-header h1 {
+        font-size: 26px;
+    }
+
+    .recipe-search-header p {
+        font-size: 15px;
+    }
+
+    .recipe-search-results > h2 {
+        font-size: 23px;
+    }
+
+    .recipe-search-image {
+        height: 210px;
+    }
+
+    .recipe-search-box {
+        margin-bottom: 30px;
+    }
+}
