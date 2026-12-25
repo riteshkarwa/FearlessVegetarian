@@ -5,25 +5,14 @@ import { faClock } from '@fortawesome/free-regular-svg-icons';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 import { Helmet } from "react-helmet";
-import YouTube from 'react-youtube';
-import MediaQuery from 'react-responsive';
 import RecipeSchema from "./RecipeSchema";
 import { Link } from "react-router-dom";
-import { faCarrot } from "@fortawesome/free-solid-svg-icons";
+import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 class Couscousblackbeanbowl extends Component {
   render() {
-    const optsDesktop = {
-      height: '600',
-      width: '700',
-    };
-
-    const optsMobile = {
-      height: '550',
-      width: '325',
-    };
     return (
-      <div>
+      <div className="recipe-page">
         <RecipeSchema
           name="Couscous Black Bean Bowl with Enchilada Sauce"
           description="A healthy vegetarian couscous bowl made with black beans, red bell peppers, enchilada sauce, and fresh cilantro. High in protein, fiber, and flavor."
@@ -76,13 +65,25 @@ class Couscousblackbeanbowl extends Component {
           sweet red bell peppers, and flavorful enchilada sauce for a quick, healthy, and
           satisfying vegetarian meal. Perfect for lunch, dinner, or meal prep.
         </p>
-        <Row className="cooktimerow">
-          <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 1 Serving</Col>
-        </Row>
-        <Row className="cooktimerow">
-          <Col><FontAwesomeIcon icon={faClock} />  Cooking Time: 25 minutes</Col>
-        </Row>
-        <div className="ingredients"><h3>Ingredients</h3>
+        {/* Recipe Information */}
+        <div className="recipe-time-info">
+
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant
+            </span>
+            <strong className="recipe-time-value">1</strong>
+            <span className="recipe-time-label">Serving</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">25 min</strong>
+            <span className="recipe-time-label">Cooking Time</span>
+          </div>
+
+        </div>
+        <div className="ingredients"><h2>Ingredients</h2>
           <ul className="ingredient-list">
             <li>
               <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
@@ -119,7 +120,7 @@ class Couscousblackbeanbowl extends Component {
               1 cup cooked black beans (or canned, rinsed & drained)</li>
           </ul>
         </div>
-        <div className="ingredients"><h3>Instructions</h3>
+        <div className="ingredients"><h2>Instructions</h2>
           <ol>
             <li>Cook couscous – In a bowl, add couscous and boiling water (or broth).
               Cover with a lid or plate and let sit for 5 minutes. Fluff with a fork.</li>
@@ -148,15 +149,23 @@ class Couscousblackbeanbowl extends Component {
           loading="lazy"
           className="recipe-image"
         />
+
+        {/* YouTube Preparation Video */}
         <div>
-          <h2>Couscous Black Bean Bowl with Enchilada Sauce & Red Pepper Preparation Video</h2>
-          <MediaQuery maxWidth={767}>
-            <YouTube videoId="lx_gZxfZSFg" opts={optsMobile} />
-          </MediaQuery>
-          <MediaQuery minWidth={767}>
-            <YouTube videoId="lx_gZxfZSFg" opts={optsDesktop} />
-          </MediaQuery>
+          <h2>Couscous Black Bean Bowl Preparation Video</h2>
+
+          <div className="ratio ratio-1x1 video-container">
+            <iframe
+              src="https://www.youtube.com/embed/lx_gZxfZSFg"
+              title="How to Make Couscous Black Bean Bowl - Healthy Vegetarian Recipe"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            ></iframe>
+          </div>
         </div>
+        {/* Related Vegetarian Recipes */}
         <section className="related-recipes">
           <h2>Related Vegetarian Recipes</h2>
 
@@ -169,187 +178,151 @@ class Couscousblackbeanbowl extends Component {
           <Row className="g-4">
 
             {/* Middle Eastern Couscous Salad */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/couscousbalsamic"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/couscousbalsamic.jpg"
-                    alt="Middle Eastern Couscous Salad"
-                    fluid
-                    rounded
-                  />
-
-                  <h3>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/couscousbalsamic.jpg"
+                  alt="Middle Eastern Couscous Salad"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Middle Eastern Couscous Salad
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A refreshing couscous salad with fresh vegetables
                     and a flavorful balsamic dressing.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/couscousbalsamic/" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Quinoa Moong Dal Khichdi */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/quinoamoongdal"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/quinoamoongdal.jpg"
-                    alt="Quinoa Moong Dal Khichdi"
-                    fluid
-                    rounded
-                  />
-
-                  <h3>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/quinoamoongdal.jpg"
+                  alt="Quinoa Moong Dal Khichdi"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Quinoa Moong Dal Khichdi
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A nutritious vegetarian meal combining quinoa,
                     moong dal, and aromatic Indian spices.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/quinoamoongdal/" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Avocado Toast */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/avocado"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/avocado.jpg"
-                    alt="Avocado Toast"
-                    fluid
-                    rounded
-                  />
-
-                  <h3>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/avocado.jpg"
+                  alt="Avocado Toast"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Avocado Toast
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     Creamy avocado served on toasted bread for a
                     simple and nutritious vegetarian meal.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/avocado/" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Chukauni */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/potatosalad"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/potatosalad.png"
-                    alt="Chukauni Nepali Yogurt Potato Salad"
-                    fluid
-                    rounded
-                  />
-
-                  <h3>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/potatosalad.png"
+                  alt="Chukauni Nepali Yogurt Potato Salad"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Chukauni – Nepali Yogurt Potato Salad
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A refreshing Nepali potato salad made with
                     creamy yogurt and aromatic spices.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/potatosalad/" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Hearty Lentil Soup */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/lentil"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/lentil.jpg"
-                    alt="Hearty Lentil Soup"
-                    fluid
-                    rounded
-                  />
-
-                  <h3>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/lentil.jpg"
+                  alt="Hearty Lentil Soup"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Hearty Lentil Soup
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A warm and satisfying lentil soup packed with
                     plant-based protein and comforting flavors.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/lentil/" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
 
             {/* Creamy Broccoli Soup */}
-
             <Col xs={12} sm={6} md={4}>
-              <article className="related-recipe-card">
-                <Link
-                  to="/broccoli"
-                  className="related-recipe-link"
-                >
-                  <Image
-                    src="/broccoli.jpg"
-                    alt="Creamy Broccoli Soup"
-                    fluid
-                    rounded
-                  />
-
-                  <h3>
+              <article className="recipe-card h-100">
+                <Image
+                  src="/broccoli.jpg"
+                  alt="Creamy Broccoli Soup"
+                  fluid
+                  rounded
+                />
+                <div className="recipe-card-content">
+                  <h3 className="recipe-card-title">
                     Creamy Broccoli Soup
                   </h3>
-
-                  <p>
+                  <p className="recipe-card-description">
                     A creamy and comforting vegetarian broccoli soup
                     made with simple wholesome ingredients.
                   </p>
-
-                  <span className="related-recipe-button">
-                    View Recipe
-                  </span>
+                </div>
+                <Link to="/broccoli/" className="view-recipe-btn">
+                  <span>View Recipe</span>
+                  <FontAwesomeIcon icon={faArrowRight} />
                 </Link>
               </article>
             </Col>
