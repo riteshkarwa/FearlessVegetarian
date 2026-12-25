@@ -4,14 +4,14 @@ const recipes = [
         name: "Easy Avocado Toast",
         image: "/avocado.jpg",
         path: "/avocado",
-        ingredients: ["avocado", "bread", "everything bagel seasoning", "balsamic reduction", "tomato", "onion"]
+        ingredients: ["avocado", "bread", "everything bagel seasoning", "balsamic reduction", "tomatoes", "onion"]
     },
     {
         id: 2,
         name: "Bombay Vegetable Sandwich (Mumbai Street Style)",
         image: "/sandwich.jpg",
         path: "/sandwich",
-        ingredients: ["bread", "butter", "mint chutney", "potatoes", "cucumber", "tomatoes", "chat masala", "salt", "onion", "beetroot", "muenster cheese"]
+        ingredients: ["bread", "butter", "mint chutney", "potato", "cucumber", "tomatoes", "chat masala", "salt", "onion", "beetroot", "muenster cheese"]
     },
     {
         id: 3,
@@ -67,7 +67,7 @@ const recipes = [
         name: "Masoor Dal (Red Lentil Soup)",
         image: "/lentil.jpg",
         path: "/lentil",
-        ingredients: ["masoor dal", "toor dal", "chana dal", "ginger powder", "onion powder", "coriander powder", "turmeric", "red chili powder", "curry powder", "cumin powder", "garam masala", "fenugreek leaves", "onion", "tomato", "salt"]
+        ingredients: ["masoor dal", "toor dal", "chana dal", "ginger powder", "onion powder", "coriander powder", "turmeric", "red chili powder", "curry powder", "cumin powder", "garam masala", "fenugreek leaves", "onion", "tomatoes", "salt"]
     },
     {
         id: 11,
@@ -158,7 +158,7 @@ const recipes = [
         name: "Moong Dal Khichdi – Light Comfort Meal",
         image: "/khichdi.jpg",
         path: "/khichdi",
-        ingredients: ["yellow moong dal", "white rice", "olive oil", "tomato", "onion", "cumin seeds", "potatoes", "green peas", "turmeric", "red chili powder", "green chili", "salt", "water"]
+        ingredients: ["yellow moong dal", "white rice", "olive oil", "tomatoes", "onion", "cumin seeds", "potatoes", "green peas", "turmeric", "red chili powder", "green chili", "salt", "water"]
     },
     {
         id: 24,
@@ -207,7 +207,7 @@ const recipes = [
         name: "Cabbage Curry – Spiced Indian Sabzi",
         image: "/cabbage.jpg",
         path: "/cabbage",
-        ingredients: ["cabbage", "green peas", "onion", "tomato", "garlic", "ginger", "olive oil", "coriander powder", "turmeric", "red chili powder", "cumin seeds", "mustard seeds", "garam masala", "kasuri methi", "salt"]
+        ingredients: ["cabbage", "green peas", "onion", "tomatoes", "garlic", "ginger", "olive oil", "coriander powder", "turmeric", "red chili powder", "cumin seeds", "mustard seeds", "garam masala", "kasuri methi", "salt"]
     },
     {
         id: 31,
@@ -284,7 +284,7 @@ const recipes = [
         name: "Palak Besan – Spinach Gram Flour Curry",
         image: "/spinachbesan.jpg",
         path: "/spinachbesan",
-        ingredients: ["spinach", "onion", "tomato", "garlic", "ginger", "green chilies", "besan", "hing", "cumin seeds", "coriander powder", "turmeric", "red chili powder", "garam masala", "sugar", "water", "salt", "cilantro"]
+        ingredients: ["spinach", "onion", "tomatoes", "garlic", "ginger", "green chilies", "besan", "hing", "cumin seeds", "coriander powder", "turmeric", "red chili powder", "garam masala", "sugar", "water", "salt", "cilantro"]
     },
     {
         id: 42,
@@ -319,7 +319,7 @@ const recipes = [
         name: "Quinoa Moong Dal Khichdi – Healthy One-Pot Meal",
         image: "/quinoamoongdal.jpg",
         path: "/quinoamoongdal",
-        ingredients: ["quinoa", "yellow moong dal", "green moong dal", "onion", "tomato", "green chili", "garlic", "cumin seeds", "turmeric", "coriander powder", "ghee", "oil", "salt", "cilantro"]
+        ingredients: ["quinoa", "yellow moong dal", "green moong dal", "onion", "tomatoes", "green chili", "garlic", "cumin seeds", "turmeric", "coriander powder", "ghee", "oil", "salt", "cilantro"]
     },
     {
         id: 47,
@@ -397,7 +397,32 @@ const recipes = [
         image: "/chickpealentilcurry.jpg",
         path: "/chickpealentilcurry",
         ingredients: ["chickpeas", "brown lentils", "water", "salt", "turmeric", "methi", "cashews", "tomatoes", "onion", "ginger", "garlic", "indian spices"]
-    }
+    },
+    {
+        id: 58,
+        name: "Tofu Matar Masala Curry",
+        image: "/tofumatarcurry.png",
+        path: "/tofumatarcurry/",
+        ingredients: [
+            "tofu",
+            "green peas",
+            "cashews",
+            "onion",
+            "tomatoes",
+            "green chilies",
+            "garlic",
+            "ginger",
+            "oil",
+            "cumin seeds",
+            "turmeric powder",
+            "coriander powder",
+            "red chili powder",
+            "garam masala",
+            "kasuri methi",
+            "salt",
+            "cilantro"
+        ]
+    },
 ];
 
 export default recipes;

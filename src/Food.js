@@ -454,5 +454,13 @@ export const Food = [
         "card_text": "A hearty Indian vegetarian curry made with chickpeas, brown lentils, fresh methi (fenugreek leaves), and a rich cashew tomato gravy. Packed with plant-based protein, fiber, and aromatic Indian spices, this comforting curry is perfect with roti, naan, paratha, or steamed rice.",
         "card_href": "/chickpealentilcurry/",
         "button_title": "View Recipe"
+    },
+    {
+        "id": 58,
+        "card_img": "/tofumatarcurry.png",
+        "card_title": "Tofu Matar Masala Curry",
+        "card_text": "A delicious Indian vegetarian curry made with golden pan-fried tofu, tender green peas, and a rich, creamy cashew tomato gravy. Flavored with aromatic Indian spices, ginger, garlic, and kasuri methi, this comforting curry pairs perfectly with roti, naan, paratha, or steamed rice.",
+        "card_href": "/tofumatarcurry/",
+        "button_title": "View Recipe"
     }
 ]
