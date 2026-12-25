@@ -61,12 +61,21 @@ class Potato extends Component {
           <meta property="og:description" content="Quick and flavorful Indian spiced potatoes made with aromatic spices and onions." />
         </Helmet>
 
-        <h1>Spiced Indian Potatoes (Easy Vegan Comfort Food)</h1>
+        {/* Recipe Introduction */}
+        <section className="recipe-intro">
+          <h1>Spiced Indian Potatoes (Easy Vegan Comfort Food)</h1>
 
-        <p>
-          These spiced Indian potatoes are a simple, flavorful, and comforting dish
-          made with aromatic spices and onions. Perfect as a quick side or light meal.
-        </p>
+          <p>
+            These easy spiced Indian potatoes are a delicious and comforting dish
+            made with tender potatoes, sautéed onions, and a blend of aromatic
+            Indian spices. Each bite is packed with savory flavors and a gentle
+            touch of heat, making this recipe perfect for busy weeknight meals.
+            Serve them as a flavorful side dish, enjoy them with roti or paratha,
+            or pair them with rice and dal for a satisfying vegetarian meal.
+            Naturally vegan and made with simple pantry ingredients, these
+            Indian-style potatoes are easy to prepare and full of homemade flavor.
+          </p>
+        </section>
 
 
         {/* Recipe Information */}
