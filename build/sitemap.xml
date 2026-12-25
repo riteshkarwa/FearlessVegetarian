@@ -7,35 +7,35 @@
     xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>https://fearlessvegetarian.netlify.app/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/recipe</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/recipe/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/aloogobi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/aloogobi/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/potato</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/potato/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/sandwich</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/sandwich/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/donate</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/donate/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/about/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/peanutsd</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
         <image:image>
             <image:loc>
             https://fearlessvegetarian.netlify.app/anytimepotato.jpg
@@ -46,11 +46,11 @@
         </image:image>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/dalmakhani</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/dalmakhani/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/potatocapsicum</loc>
+        <loc>https://fearlessvegetarian.netlify.app/potatocapsicum/</loc>
         <image:image>
             <image:loc>
                 https://fearlessvegetarian.netlify.app/potatocapsicum.jpg
@@ -59,17 +59,17 @@
                 Creamy Potato Curry in Roasted Red Pepper Cashew Gravy
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/beetroot</loc>
+        <loc>https://fearlessvegetarian.netlify.app/beetroot/</loc>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/saagpaneer</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/saagpaneer/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/paneer</loc>
+        <loc>https://fearlessvegetarian.netlify.app/paneer/</loc>
         <image:image>
             <image:loc>
                 https://fearlessvegetarian.netlify.app/paneer.jpg
@@ -78,10 +78,10 @@
                 Restaurant Style Shahi Paneer Made with Paneer in Creamy Tomato Cashew Gravy
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/ashwagandhaapplejuice</loc>
+        <loc>https://fearlessvegetarian.netlify.app/ashwagandhaapplejuice/</loc>
         <image:image>
             <image:loc>
             https://fearlessvegetarian.netlify.app/ashwagandhaapplejuice.jpg
@@ -90,10 +90,10 @@
                 Ashwagandha Apple Juice with Chaat Masala – Refreshing Wellness Drink
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/masalasandwich</loc>
+        <loc>https://fearlessvegetarian.netlify.app/masalasandwich/</loc>
         <image:image>
             <image:loc>
             https://fearlessvegetarian.netlify.app/masalasandwich.png
@@ -102,27 +102,27 @@
                 Bombay Masala Vegetable Sandwich with Green Chutney and Spiced Potato Filling
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/pavbhaji/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/poha/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/avocado</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/avocado/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/chipotle</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/chipotle/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/besan</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/besan/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/blackeyedbeans/</loc>
@@ -134,34 +134,34 @@
                 Lucky Black Eyed Peas Curry: Indian-Spiced Prosperity
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/hakkanoodle</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/hakkanoodle/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/maccheese</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/khichdi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/khichdi/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/rajgirahalwa</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/rajgirahalwa/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/lentil</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/lentil/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/couscous</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/couscous/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/couscousblackbeanbowl</loc>
+        <loc>https://fearlessvegetarian.netlify.app/couscousblackbeanbowl/</loc>
         <image:image>
             <image:loc>
             https://fearlessvegetarian.netlify.app/couscousblackbeanbowl.png
@@ -170,34 +170,34 @@
                 Couscous Black Bean Bowl with Enchilada Sauce and Red Bell Peppers
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/privacypolicy</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/privacypolicy/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/contact/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/stirfry</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/stirfry/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/upma/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/potatobhurji</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/potatobhurji/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/articles</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/articles/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/articles/erayba</loc>
+        <loc>https://fearlessvegetarian.netlify.app/articles/erayba/</loc>
         <image:image>
             <image:loc>
                 https://fearlessvegetarian.netlify.app/erayba.jpg
@@ -206,74 +206,74 @@
                 Erayba Professional Vegan Hair Care Solutions for Healthy Hair
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/riceandbeans</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/riceandbeans/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/chorizorice</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/chorizorice/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/mushroom/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/curdrice</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/curdrice/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/okra</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/okra/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/articles/wheretobegin/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/articles/essentialindianspices/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/articles/ayurvedicfasting/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/articles/healthyfats/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/faq/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/spinachbesan</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/spinachbesan/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/kesarpeda</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/kesarpeda/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/articles/cookingathome/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
         <loc>https://fearlessvegetarian.netlify.app/articles/cookingforkrishna/</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/masalachai</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/masalachai/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/moongdalkhichdi</loc>
-        <lastmod>2026-11-13</lastmod>
+        <loc>https://fearlessvegetarian.netlify.app/moongdalkhichdi/</loc>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/couscousbalsamic</loc>
+        <loc>https://fearlessvegetarian.netlify.app/couscousbalsamic/</loc>
         <image:image>
             <image:loc>
                 https://fearlessvegetarian.netlify.app/couscousbalsamic.jpg
@@ -282,10 +282,10 @@
                 Middle Eastern Couscous Salad with Balsamic Vinaigrette and Fresh Vegetables
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/yogurt</loc>
+        <loc>https://fearlessvegetarian.netlify.app/yogurt/</loc>
         <image:image>
             <image:loc>
                 https://fearlessvegetarian.netlify.app/yogurt.jpg
@@ -294,10 +294,10 @@
                 Homemade Instant Pot Yogurt – Creamy and Easy Yogurt Recipe
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
     <url>
-        <loc>https://fearlessvegetarian.netlify.app/soojihalwa</loc>
+        <loc>https://fearlessvegetarian.netlify.app/soojihalwa/</loc>
         <image:image>
             <image:loc>
             https://fearlessvegetarian.netlify.app/soojihalwa.jpg
@@ -306,6 +306,6 @@
                 Sooji Halwa (Rava Sheera) – Soft and rich Indian semolina dessert made with ghee, sugar, and cardamom.
             </image:title>
         </image:image>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-25</lastmod>
     </url>
 </urlset>
