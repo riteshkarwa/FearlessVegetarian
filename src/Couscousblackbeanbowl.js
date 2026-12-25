@@ -147,7 +147,7 @@ class Couscousblackbeanbowl extends Component {
           thumbnail
           rounded
           loading="lazy"
-          className="recipe-image"
+          className="recipe-image mx-auto d-block"
         />
 
         {/* YouTube Preparation Video */}
