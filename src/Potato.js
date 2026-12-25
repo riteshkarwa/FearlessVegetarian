@@ -42,7 +42,7 @@ class Potato extends Component {
         <Helmet>
           <meta charSet="utf-8" />
           <title>Spiced Indian Potatoes Recipe | Easy Vegan Comfort Food | Fearless Vegetarian</title>
-          <link rel="canonical" href="https://fearlessvegetarian.netlify.app/potato" />
+          <link rel="canonical" href="https://fearlessvegetarian.netlify.app/potato/" />
 
           <meta
             name="description"
@@ -56,7 +56,7 @@ class Potato extends Component {
 
           <meta property="og:title" content="Spiced Indian Potatoes – Easy Vegan Comfort Food" />
           <meta property="og:type" content="website" />
-          <meta property="og:url" content="https://fearlessvegetarian.netlify.app/potato" />
+          <meta property="og:url" content="https://fearlessvegetarian.netlify.app/potato/" />
           <meta property="og:image" content="https://fearlessvegetarian.netlify.app/anytimepotato.jpg" />
           <meta property="og:description" content="Quick and flavorful Indian spiced potatoes made with aromatic spices and onions." />
         </Helmet>
