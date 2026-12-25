@@ -2680,6 +2680,19 @@ button.contact-submit:focus-visible {
     margin: 15px 0 25px;
 }
 
+.recipe-intro h1 {
+    color: #d65d22;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.recipe-intro p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 14px;
+}
+
 .recipe-time-info {
     display: grid !important;
     grid-template-columns: repeat(4, 1fr) !important;
