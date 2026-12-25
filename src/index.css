@@ -3562,3 +3562,170 @@ button.contact-submit:focus-visible {
     width: 100%;
   }
 }
+
+
+/* =================================
+   FAQ Page - Warm Orange Theme
+================================= */
+
+.faq-page {
+    color: #493326;
+}
+
+/* FAQ Header */
+
+.faq-page .faq-header {
+    background: linear-gradient(135deg, #fff7f1, #ffeadb);
+    border: 1px solid #f2c6a8;
+    border-radius: 16px;
+    padding: 40px 30px;
+}
+
+.faq-page .faq-header h1 {
+    color: #b94716;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.faq-page .faq-header p {
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* FAQ Accordion */
+
+.faq-page .faq-accordion .accordion-item {
+    margin-bottom: 14px;
+    border: 1px solid #f2c6a8;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #fffdfb;
+    box-shadow: 0 3px 10px rgba(185, 71, 22, 0.05);
+}
+
+.faq-page .faq-accordion .accordion-button {
+    background: #fffaf6;
+    color: #493326;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 18px 22px;
+    box-shadow: none;
+}
+
+/* Expanded question */
+
+.faq-page .faq-accordion .accordion-button:not(.collapsed) {
+    background: #fff0e5;
+    color: #b94716;
+    box-shadow: none;
+}
+
+/* Accordion arrow */
+
+.faq-page .faq-accordion .accordion-button::after {
+    filter: none;
+}
+
+.faq-page .faq-accordion .accordion-button:focus {
+    border-color: #d65d22;
+    box-shadow: 0 0 0 0.2rem rgba(214, 93, 34, 0.15);
+}
+
+/* Accordion Answer */
+
+.faq-page .faq-accordion .accordion-body {
+    background: #fffdfb;
+    color: #493326;
+    padding: 20px 22px;
+    line-height: 1.8;
+}
+
+/* FAQ Links */
+
+.faq-page .faq-link {
+    color: #d65d22;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.faq-page .faq-link:hover {
+    color: #b94716;
+    text-decoration: underline;
+}
+
+/* Contact Section */
+
+.faq-page .faq-contact {
+    background: #fff7f1;
+    border: 1px solid #f2c6a8;
+    border-radius: 16px;
+    padding: 40px 25px;
+}
+
+.faq-page .faq-contact h2 {
+    color: #b94716;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.faq-page .faq-contact p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Orange Button */
+
+.faq-page .orange-button {
+    background-color: #d65d22;
+    border: 1px solid #d65d22;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 11px 24px;
+}
+
+.faq-page .orange-button:hover,
+.faq-page .orange-button:focus {
+    background-color: #b94716;
+    border-color: #b94716;
+    color: #fff;
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+    .faq-page .faq-header {
+        padding: 28px 18px;
+    }
+
+    .faq-page .faq-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .faq-page .faq-header p {
+        font-size: 1rem;
+    }
+
+    .faq-page .faq-accordion .accordion-button {
+        font-size: 0.98rem;
+        padding: 15px;
+    }
+
+    .faq-page .faq-accordion .accordion-body {
+        padding: 16px;
+    }
+
+    .faq-page .faq-contact {
+        padding: 28px 18px;
+    }
+
+    .faq-page .faq-contact h2 {
+        font-size: 1.5rem;
+    }
+
+    .faq-page .faq-contact .orange-button {
+        width: 100%;
+    }
+}

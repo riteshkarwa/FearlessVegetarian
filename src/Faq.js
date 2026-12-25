@@ -1,6 +1,7 @@
+
 import React, { Component } from "react";
 import { Helmet } from "react-helmet";
-import { Accordion } from "react-bootstrap";
+import { Accordion, Container, Button } from "react-bootstrap";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faLeaf } from "@fortawesome/free-solid-svg-icons";
 
@@ -94,7 +95,7 @@ class FAQ extends Component {
                             href="https://www.youtube.com/@fearlessvegetarian"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="med_link"
+                            className="faq-link"
                         >
                             Visit our YouTube channel
                         </a>
@@ -113,7 +114,7 @@ class FAQ extends Component {
                             href="https://www.facebook.com/fearlessvegetarian/"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="med_link"
+                            className="faq-link"
                         >
                             Visit our Facebook page
                         </a>
@@ -124,7 +125,7 @@ class FAQ extends Component {
         ];
 
         return (
-            <div className="faq-page">
+            <Container className="py-5 recipe-page faq-page">
 
                 <Helmet>
                     <meta charSet="utf-8" />
@@ -144,25 +145,30 @@ class FAQ extends Component {
                     />
                 </Helmet>
 
-                <section className="faq-header">
+                {/* FAQ Header */}
+                <section className="faq-header text-center mb-5">
+
                     <h1>
                         <FontAwesomeIcon
                             icon={faLeaf}
-                            className="faq-leaf-icon"
+                            className="me-2 warm-orange-icon"
                         />
                         Frequently Asked Questions
                     </h1>
 
-                    <p>
+                    <p className="lead">
                         Have questions about Fearless Vegetarian, our recipes,
                         vegetarian cooking, or the Scratch Pad? Find answers
                         to some of the most common questions below.
                     </p>
+
                 </section>
 
-                <section className="faq-section">
+                {/* FAQ Accordion */}
+                <section className="faq-section mb-5">
 
-                    <Accordion alwaysOpen>
+                    <Accordion alwaysOpen className="faq-accordion">
+
                         {faqs.map((faq, index) => (
                             <Accordion.Item
                                 eventKey={index.toString()}
@@ -177,11 +183,13 @@ class FAQ extends Component {
                                 </Accordion.Body>
                             </Accordion.Item>
                         ))}
+
                     </Accordion>
 
                 </section>
 
-                <section className="faq-contact">
+                {/* Contact Section */}
+                <section className="faq-contact text-center">
 
                     <h2>Still Have Questions?</h2>
 
@@ -190,16 +198,17 @@ class FAQ extends Component {
                         feel free to reach out to us through our Contact page.
                     </p>
 
-                    <a
-                        href="/contact"
-                        className="btn btn-success"
+                    <Button
+                        href="/contact/"
+                        className="orange-button"
+                        size="lg"
                     >
                         Contact Fearless Vegetarian
-                    </a>
+                    </Button>
 
                 </section>
 
-            </div>
+            </Container>
         );
     }
 }
