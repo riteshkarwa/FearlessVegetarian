@@ -39,12 +39,12 @@ class CookingForKrishna extends Component {
 
                     <meta
                         property="og:url"
-                        content="https://fearlessvegetarian.netlify.app/cookingforkrishna"
+                        content="https://fearlessvegetarian.netlify.app/articles/cookingforkrishna/"
                     />
 
                     <link
                         rel="canonical"
-                        href="https://fearlessvegetarian.netlify.app/cookingforkrishna"
+                        href="https://fearlessvegetarian.netlify.app/articles/cookingforkrishna/"
                     />
                 </Helmet>
 
