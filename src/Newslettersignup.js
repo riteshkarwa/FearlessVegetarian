@@ -1,3 +1,4 @@
+
 import React, { Component } from "react";
 
 class NewsletterSignup extends Component {
@@ -38,7 +39,7 @@ class NewsletterSignup extends Component {
             formData.append("locale", "en");
 
             const response = await fetch(
-                "https://2444e2b1.sibforms.com/serve/MUIFAMlDQNErW2BPqxowY3Aub0Y38aSzvb_CWW6GMro3ZMFrDunHW0DwI1W4WZ3jN41lpcQgwhUVPvEGBMgZc3k0y1AAMsYSwlDLT6FI0_QgEAO4-eGPFqLOyEFly48ODMBMi0LXso8MELKRTlAFVRe95Pn2MNzm1Yi4rcS8T3F95DedJbkXTZqB5bOUI5zeV_8Ufl3j_J0i58K0vA==",
+                "https://2444e2b1.sibforms.com/serve/MUIFAMlDQNErW2BPqxowY3Aub0Y38aSzvb_CWW6GMro3ZMFrDunHW0DwI1W4W3jN41lpcQgwhUVPvEGBMgZc3k0y1AAMsYSwlDLT6FI0_QgEAO4-eGPFqLOyEFly48ODMBMi0LXso8MELKRTlAFVRe95Pn2MNzm1Yi4rcS8T3F95DedJbkXTZqB5bOUI5zeV_8Ufl3j_J0i58K0vA==",
                 {
                     method: "POST",
                     body: formData
@@ -95,13 +96,17 @@ class NewsletterSignup extends Component {
                     </h2>
 
                     <p className="newsletter-description">
-                        Sign up for new vegetarian recipes, cooking tips,
-                        and Fearless Vegetarian updates delivered to your inbox.
+                        Love homemade vegetarian food? Subscribe to
+                        Fearless Vegetarian and receive delicious new
+                        recipes, cooking tips, and kitchen inspiration
+                        delivered straight to your inbox.
                     </p>
 
                     {success && (
                         <div className="newsletter-success">
-                            Your subscription has been successful! 🌿
+                            <span>✓</span>
+                            Your subscription has been successful!
+                            Thank you for joining us.
                         </div>
                     )}
 
@@ -146,11 +151,16 @@ class NewsletterSignup extends Component {
                         </div>
 
                         <p className="newsletter-note">
-                            Join us for delicious vegetarian recipes
-                            and cooking inspiration.
+                            Fresh ideas, simple ingredients, and
+                            delicious vegetarian meals!
                         </p>
 
                     </form>
+
+                    <div className="newsletter-footer">
+                        <span>🌱</span>
+                        Cook with love. Eat with compassion.
+                    </div>
 
                 </div>
 
