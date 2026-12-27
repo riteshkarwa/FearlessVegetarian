@@ -90,7 +90,7 @@ class Bombaymasalasandwich extends Component {
           name="Bombay Masala Vegetable Sandwich"
           description="Bombay Masala Vegetable Sandwich, also known as Mumbai Street Style Sandwich, made with bread, spiced potato masala, green chutney, onions, capsicum, and aromatic Indian spices. A crispy and flavorful vegetarian sandwich perfect for breakfast, snacks, or tea time."
           image="https://fearlessvegetarian.netlify.app/masalasandwich.png"
-          url="https://fearlessvegetarian.netlify.app/masalasandwich"
+          url="https://fearlessvegetarian.netlify.app/masalasandwich/"
           prepTime="PT20M"
           cookTime="PT10M"
           totalTime="PT30M"
@@ -105,7 +105,7 @@ class Bombaymasalasandwich extends Component {
           </title>
           <link
             rel="canonical"
-            href="https://fearlessvegetarian.netlify.app/masalasandwich"
+            href="https://fearlessvegetarian.netlify.app/masalasandwich/"
           />
           <meta
             name="description"
@@ -122,7 +122,7 @@ class Bombaymasalasandwich extends Component {
           <meta property="og:type" content="website" />
           <meta
             property="og:url"
-            content="https://fearlessvegetarian.netlify.app/masalasandwich"
+            content="https://fearlessvegetarian.netlify.app/masalasandwich/"
           />
           <meta
             property="og:image"
