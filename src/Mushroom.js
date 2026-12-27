@@ -303,166 +303,231 @@ const Mushroom = () => {
             </section>
 
 
-            {/* Related Recipes */}
-            <section className="related-recipes">
 
-                <h2>Related Vegetarian Recipes</h2>
+            {/* You May Also Like */}
+            <section className="you-may-also-like">
+
+                <h2>You May Also Like</h2>
 
                 <p className="related-recipes-intro">
                     If you enjoyed this Punjabi-style Mushroom Masala Curry,
-                    you may also enjoy these flavorful vegetarian recipes:
+                    explore these delicious vegetarian recipes for more
+                    flavorful and comforting meals.
                 </p>
 
                 <Row className="g-4">
 
                     {/* Shahi Paneer */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="related-recipe-card">
+                        <article className="recipe-card h-100">
+
                             <Image
                                 src="/paneer.jpg"
                                 alt="Shahi Paneer"
                                 fluid
                                 rounded
+                                thumbnail
                                 loading="lazy"
                             />
 
-                            <h3>Shahi Paneer</h3>
+                            <div className="recipe-card-content">
+                                <h3 className="recipe-card-title">
+                                    Shahi Paneer
+                                </h3>
 
-                            <p>
-                                A rich and creamy Indian curry made with soft paneer,
-                                tomatoes, aromatic spices, and a flavorful gravy.
-                            </p>
+                                <p className="recipe-card-description">
+                                    A rich and creamy Indian curry made with soft paneer,
+                                    tomatoes, aromatic spices, and a flavorful gravy.
+                                </p>
+                            </div>
 
-                            <Link to="/paneer" className="related-recipe-button">
-                                View Recipe
+                            <Link
+                                to="/paneer"
+                                className="view-recipe-btn"
+                            >
+                                <span>View Recipe</span>
+                                <FontAwesomeIcon icon={faArrowRight} />
                             </Link>
+
                         </article>
                     </Col>
 
                     {/* Saag Paneer */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="related-recipe-card">
+                        <article className="recipe-card h-100">
+
                             <Image
                                 src="/saagpaneer.jpg"
                                 alt="Saag Paneer"
                                 fluid
                                 rounded
+                                thumbnail
                                 loading="lazy"
                             />
 
-                            <h3>Saag Paneer</h3>
+                            <div className="recipe-card-content">
+                                <h3 className="recipe-card-title">
+                                    Saag Paneer
+                                </h3>
 
-                            <p>
-                                Tender paneer cooked with nutritious leafy greens
-                                and aromatic Indian spices for a comforting curry.
-                            </p>
+                                <p className="recipe-card-description">
+                                    Tender paneer cooked with nutritious leafy greens
+                                    and aromatic Indian spices for a comforting curry.
+                                </p>
+                            </div>
 
-                            <Link to="/saagpaneer" className="related-recipe-button">
-                                View Recipe
+                            <Link
+                                to="/saagpaneer"
+                                className="view-recipe-btn"
+                            >
+                                <span>View Recipe</span>
+                                <FontAwesomeIcon icon={faArrowRight} />
                             </Link>
+
                         </article>
                     </Col>
 
                     {/* Aloo Gobi */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="related-recipe-card">
+                        <article className="recipe-card h-100">
+
                             <Image
                                 src="/aloogobi.jpg"
                                 alt="Aloo Gobi"
                                 fluid
                                 rounded
+                                thumbnail
                                 loading="lazy"
                             />
 
-                            <h3>Aloo Gobi</h3>
+                            <div className="recipe-card-content">
+                                <h3 className="recipe-card-title">
+                                    Aloo Gobi
+                                </h3>
 
-                            <p>
-                                A classic Indian vegetable curry made with potatoes,
-                                cauliflower, and fragrant spices.
-                            </p>
+                                <p className="recipe-card-description">
+                                    A classic Indian vegetable curry made with potatoes,
+                                    cauliflower, and fragrant spices.
+                                </p>
+                            </div>
 
-                            <Link to="/aloogobi" className="related-recipe-button">
-                                View Recipe
+                            <Link
+                                to="/aloogobi"
+                                className="view-recipe-btn"
+                            >
+                                <span>View Recipe</span>
+                                <FontAwesomeIcon icon={faArrowRight} />
                             </Link>
+
                         </article>
                     </Col>
 
                     {/* Quinoa Moong Dal Khichdi */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="related-recipe-card">
+                        <article className="recipe-card h-100">
+
                             <Image
                                 src="/quinoamoongdal.jpg"
                                 alt="Quinoa Moong Dal Khichdi"
                                 fluid
                                 rounded
+                                thumbnail
                                 loading="lazy"
                             />
 
-                            <h3>Quinoa Moong Dal Khichdi</h3>
+                            <div className="recipe-card-content">
+                                <h3 className="recipe-card-title">
+                                    Quinoa Moong Dal Khichdi
+                                </h3>
 
-                            <p>
-                                A wholesome and comforting one-pot meal made with
-                                quinoa, moong dal, vegetables, and Indian spices.
-                            </p>
+                                <p className="recipe-card-description">
+                                    A wholesome and comforting one-pot meal made with
+                                    quinoa, moong dal, vegetables, and Indian spices.
+                                </p>
+                            </div>
 
-                            <Link to="/quinoamoongdal" className="related-recipe-button">
-                                View Recipe
+                            <Link
+                                to="/quinoamoongdal"
+                                className="view-recipe-btn"
+                            >
+                                <span>View Recipe</span>
+                                <FontAwesomeIcon icon={faArrowRight} />
                             </Link>
+
                         </article>
                     </Col>
 
                     {/* Couscous Salad */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="related-recipe-card">
+                        <article className="recipe-card h-100">
+
                             <Image
                                 src="/couscousbalsamic.jpg"
                                 alt="Middle Eastern-inspired Couscous Salad"
                                 fluid
                                 rounded
+                                thumbnail
                                 loading="lazy"
                             />
 
-                            <h3>Middle Eastern-inspired Couscous Salad</h3>
+                            <div className="recipe-card-content">
+                                <h3 className="recipe-card-title">
+                                    Middle Eastern-inspired Couscous Salad
+                                </h3>
 
-                            <p>
-                                A fresh and colorful couscous salad packed with
-                                vegetables and bright balsamic flavors.
-                            </p>
+                                <p className="recipe-card-description">
+                                    A fresh and colorful couscous salad packed with
+                                    vegetables and bright balsamic flavors.
+                                </p>
+                            </div>
 
-                            <Link to="/couscousbalsamic" className="related-recipe-button">
-                                View Recipe
+                            <Link
+                                to="/couscousbalsamic"
+                                className="view-recipe-btn"
+                            >
+                                <span>View Recipe</span>
+                                <FontAwesomeIcon icon={faArrowRight} />
                             </Link>
+
                         </article>
                     </Col>
 
                     {/* Lentil Soup */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="related-recipe-card">
+                        <article className="recipe-card h-100">
+
                             <Image
                                 src="/lentil.jpg"
                                 alt="Hearty Lentil Soup"
                                 fluid
                                 rounded
+                                thumbnail
                                 loading="lazy"
                             />
 
-                            <h3>Hearty Lentil Soup</h3>
+                            <div className="recipe-card-content">
+                                <h3 className="recipe-card-title">
+                                    Hearty Lentil Soup
+                                </h3>
 
-                            <p>
-                                A nourishing and flavorful lentil soup made with
-                                wholesome ingredients and aromatic spices.
-                            </p>
+                                <p className="recipe-card-description">
+                                    A nourishing and flavorful lentil soup made with
+                                    wholesome ingredients and aromatic spices.
+                                </p>
+                            </div>
 
-                            <Link to="/lentil" className="related-recipe-button">
-                                View Recipe
+                            <Link
+                                to="/lentil"
+                                className="view-recipe-btn"
+                            >
+                                <span>View Recipe</span>
+                                <FontAwesomeIcon icon={faArrowRight} />
                             </Link>
+
                         </article>
                     </Col>
-
                 </Row>
             </section>
-
-
         </div>
     );
 };
