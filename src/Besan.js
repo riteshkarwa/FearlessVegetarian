@@ -184,7 +184,7 @@ class Besan extends Component {
           </div>
         </div>
 
-        <div className="ingredients"><h3>Ingredients</h3>
+        <div className="ingredients"><h2>Ingredients</h2>
           <ul className="ingredient-list">
             <li>
               <FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />
@@ -227,7 +227,7 @@ class Besan extends Component {
               3 + 1 cups boiling hot water</li>
           </ul>
         </div>
-        <div className="ingredients"><h3>Instruction</h3>
+        <div className="ingredients"><h2>Instruction</h2>
           <ol>
             <li>Heat 2 tablespoons oil in a pan. When the oil is hot enough add asafetida, cumin seeds, and mustard seeds. </li>
             <li>When the cumin and mustard seeds start to crackle add sliced onions and sauté for 3-4 minutes or till

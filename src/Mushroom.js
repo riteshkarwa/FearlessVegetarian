@@ -6,7 +6,7 @@ import YouTube from "react-youtube";
 import { Helmet } from "react-helmet";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faClock } from "@fortawesome/free-regular-svg-icons";
-import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import { faArrowRight, faCookieBite } from "@fortawesome/free-solid-svg-icons";
 import { Link } from "react-router-dom";
 
 import RecipeSchema from "./RecipeSchema";
@@ -146,65 +146,79 @@ const Mushroom = () => {
 
                 <h2 className="ingredients">Ingredients</h2>
 
-                <ol className="recipe-list">
+                <ul className="ingredient-list">
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         500g white button mushrooms, cleaned and sliced
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         2 onions, finely chopped
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         2 tomatoes, finely chopped
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         2 cloves garlic, minced
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         1-inch ginger, grated
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         2 green chilies, finely chopped
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         1 teaspoon cumin seeds
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         1 teaspoon coriander powder
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         1/2 teaspoon turmeric powder
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         1/2 teaspoon red chili powder, adjusted to taste
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         1 teaspoon garam masala
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         4 tablespoons plain yogurt
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         Salt to taste
                     </li>
 
                     <li>
+                        <FontAwesomeIcon icon={faCookieBite} className="ingredient-icon" />
                         Fresh coriander leaves for garnish
                     </li>
 
-                </ol>
+                </ul>
 
             </section>
 
