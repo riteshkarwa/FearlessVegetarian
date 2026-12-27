@@ -4726,3 +4726,90 @@ button.contact-submit:focus-visible {
     height: 210px;
   }
 }
+
+
+/* Articles Page */
+.articles-page {
+  padding-top: 15px;
+  padding-bottom: 30px;
+}
+
+.articles-heading {
+  color: #b85c1e;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+.articles-intro {
+  color: #654b3b;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  max-width: 850px;
+}
+
+/* Article Cards */
+.article-card {
+  background-color: #fffaf4;
+  border: 1px solid #f2d2b8;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(150, 80, 30, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.article-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(150, 80, 30, 0.15);
+}
+
+.article-card-title {
+  color: #b85c1e;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.article-card-description {
+  color: #5f5147;
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+/* Read More Button */
+.article-read-more {
+  display: inline-block;
+  background-color: #d97732;
+  color: #ffffff !important;
+  padding: 9px 20px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+}
+
+.article-read-more:hover {
+  background-color: #ad501b;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+.article-read-more:focus {
+  outline: 2px solid #b85c1e;
+  outline-offset: 3px;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .articles-heading {
+    font-size: 1.8rem;
+  }
+
+  .articles-intro {
+    font-size: 1rem;
+  }
+
+  .article-card-title {
+    font-size: 1.15rem;
+  }
+}
