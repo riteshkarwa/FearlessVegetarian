@@ -23,7 +23,12 @@ const Articles = () => {
                         <Card className="article-card h-100">
                             <Card.Body className="d-flex flex-column">
                                 <Card.Title className="article-card-title">
-                                    {article.title}
+                                    <Link
+                                        to={article.url}
+                                        className="article-card-title-link"
+                                    >
+                                        {article.title}
+                                    </Link>
                                 </Card.Title>
 
                                 <Card.Text className="article-card-description">
