@@ -96,5 +96,12 @@ export const articles = [
         url: "/articles/shrinathji",
         description:
             "Discover Shrinathji of Nathdwara, the beloved form of Lord Krishna. Explore the history of Shrinathji Temple, the teachings of Shri Vallabhacharya, the eight daily darshans, Pushtimarg seva traditions, vegetarian food offerings, prasadam, Pichwai paintings, and major Krishna festivals."
+    },
+    {
+        id: 15,
+        title: "How to Reduce Inflammation Naturally with a Vegetarian Diet",
+        url: "/articles/reduceinflammation",
+        description:
+            "Learn how to support a healthy inflammatory response with a balanced vegetarian diet. Discover the benefits of colorful fruits and vegetables, beans, lentils, whole grains, nuts, seeds, turmeric, ginger, garlic, and other nutritious foods, along with simple Indian meal ideas and healthy lifestyle habits."
     }
 ];

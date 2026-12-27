@@ -208,7 +208,7 @@ class Main extends Component {
             <Route exact path="/articles/shrinathji" element={<Shrinathji />}></Route>
             <Route path="/whatcanicook/" element={<WhatCanICook />} />
             <Route path="/tofumatarcurry/" element={<TofuMatarCurry />} />
-            <Route path="/reduceinflammation/" element={<ReduceInflammation />} />
+            <Route path="/articles/reduceinflammation/" element={<ReduceInflammation />} />
             <Route path='*' element={<Notfound />} />
           </Routes>
         </div>
