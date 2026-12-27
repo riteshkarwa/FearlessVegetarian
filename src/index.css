@@ -750,15 +750,6 @@ section p {
   margin-bottom: 15px;
 }
 
-.related-recipe-button {
-  display: inline-block;
-  padding: 8px 16px;
-  border-radius: 6px;
-  background-color: #20c997;
-  color: white;
-  font-size: 16px;
-  font-weight: 600;
-}
 
 .recipe-image-ricebeans.img-thumbnail {
   display: block;
@@ -4812,4 +4803,106 @@ button.contact-submit:focus-visible {
   .article-card-title {
     font-size: 1.15rem;
   }
+}
+
+
+/* Related Recipes Section */
+.related-recipes {
+    margin-top: 45px;
+    padding-top: 25px;
+}
+
+.related-recipes h2 {
+    color: #b85c1e;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.related-recipes-intro {
+    color: #654b3b;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Related Recipe Cards */
+.related-recipe-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #fffaf4;
+    border: 1px solid #f2d2b8;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 3px 10px rgba(150, 80, 30, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.related-recipe-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(150, 80, 30, 0.15);
+}
+
+.related-recipe-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 15px;
+}
+
+.related-recipe-card h3 {
+    color: #b85c1e;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.related-recipe-card p {
+    color: #5f5147;
+    font-size: 0.96rem;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* Warm Orange Recipe Button */
+.related-recipe-button {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: auto;
+    background-color: #d97732;
+    color: #ffffff !important;
+    padding: 9px 20px;
+    border-radius: 7px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease;
+}
+
+.related-recipe-button:hover {
+    background-color: #ad501b;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.related-recipe-button:focus {
+    outline: 2px solid #b85c1e;
+    outline-offset: 3px;
+}
+
+/* Mobile Styling */
+@media (max-width: 576px) {
+    .related-recipes h2 {
+        font-size: 1.55rem;
+    }
+
+    .related-recipe-card img {
+        height: 220px;
+    }
+
+    .related-recipe-card h3 {
+        font-size: 1.15rem;
+    }
 }

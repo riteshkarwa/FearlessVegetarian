@@ -122,29 +122,23 @@ const Mushroom = () => {
             </header>
 
             {/* Recipe Information */}
-            <section className="recipe-info">
+            <div className="recipe-time-info">
 
-                <Row className="cooktimerow">
+                <div className="recipe-time-item">
+                    <span className="material-symbols-outlined">
+                        restaurant
+                    </span>
+                    <strong className="recipe-time-value">2</strong>
+                    <span className="recipe-time-label">Servings</span>
+                </div>
 
-                    <Col>
-                        <span className="material-symbols-outlined">
-                            restaurant_menu
-                        </span>{" "}
-                        Yields: 2 Servings
-                    </Col>
+                <div className="recipe-time-item">
+                    <FontAwesomeIcon icon={faClock} />
+                    <strong className="recipe-time-value">60 min</strong>
+                    <span className="recipe-time-label">Cook Time</span>
+                </div>
 
-                </Row>
-
-                <Row>
-
-                    <Col>
-                        <FontAwesomeIcon icon={faClock} />{" "}
-                        Cooking Time: 60 minutes
-                    </Col>
-
-                </Row>
-
-            </section>
+            </div>
 
             {/* Ingredients */}
             <section>
@@ -308,12 +302,13 @@ const Mushroom = () => {
 
             </section>
 
+
             {/* Related Recipes */}
             <section className="related-recipes">
 
                 <h2>Related Vegetarian Recipes</h2>
 
-                <p>
+                <p className="related-recipes-intro">
                     If you enjoyed this Punjabi-style Mushroom Masala Curry,
                     you may also enjoy these flavorful vegetarian recipes:
                 </p>
@@ -322,8 +317,7 @@ const Mushroom = () => {
 
                     {/* Shahi Paneer */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="recipe-card">
-
+                        <article className="related-recipe-card">
                             <Image
                                 src="/paneer.jpg"
                                 alt="Shahi Paneer"
@@ -339,20 +333,15 @@ const Mushroom = () => {
                                 tomatoes, aromatic spices, and a flavorful gravy.
                             </p>
 
-                            <Link
-                                to="/paneer"
-                                className="btn btn-success"
-                            >
+                            <Link to="/paneer" className="related-recipe-button">
                                 View Recipe
                             </Link>
-
                         </article>
                     </Col>
 
                     {/* Saag Paneer */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="recipe-card">
-
+                        <article className="related-recipe-card">
                             <Image
                                 src="/saagpaneer.jpg"
                                 alt="Saag Paneer"
@@ -368,20 +357,15 @@ const Mushroom = () => {
                                 and aromatic Indian spices for a comforting curry.
                             </p>
 
-                            <Link
-                                to="/saagpaneer"
-                                className="btn btn-success"
-                            >
+                            <Link to="/saagpaneer" className="related-recipe-button">
                                 View Recipe
                             </Link>
-
                         </article>
                     </Col>
 
                     {/* Aloo Gobi */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="recipe-card">
-
+                        <article className="related-recipe-card">
                             <Image
                                 src="/aloogobi.jpg"
                                 alt="Aloo Gobi"
@@ -397,20 +381,15 @@ const Mushroom = () => {
                                 cauliflower, and fragrant spices.
                             </p>
 
-                            <Link
-                                to="/aloogobi"
-                                className="btn btn-success"
-                            >
+                            <Link to="/aloogobi" className="related-recipe-button">
                                 View Recipe
                             </Link>
-
                         </article>
                     </Col>
 
                     {/* Quinoa Moong Dal Khichdi */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="recipe-card">
-
+                        <article className="related-recipe-card">
                             <Image
                                 src="/quinoamoongdal.jpg"
                                 alt="Quinoa Moong Dal Khichdi"
@@ -426,20 +405,15 @@ const Mushroom = () => {
                                 quinoa, moong dal, vegetables, and Indian spices.
                             </p>
 
-                            <Link
-                                to="/quinoamoongdal"
-                                className="btn btn-success"
-                            >
+                            <Link to="/quinoamoongdal" className="related-recipe-button">
                                 View Recipe
                             </Link>
-
                         </article>
                     </Col>
 
                     {/* Couscous Salad */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="recipe-card">
-
+                        <article className="related-recipe-card">
                             <Image
                                 src="/couscousbalsamic.jpg"
                                 alt="Middle Eastern-inspired Couscous Salad"
@@ -455,20 +429,15 @@ const Mushroom = () => {
                                 vegetables and bright balsamic flavors.
                             </p>
 
-                            <Link
-                                to="/couscousbalsamic"
-                                className="btn btn-success"
-                            >
+                            <Link to="/couscousbalsamic" className="related-recipe-button">
                                 View Recipe
                             </Link>
-
                         </article>
                     </Col>
 
                     {/* Lentil Soup */}
                     <Col xs={12} sm={6} md={4}>
-                        <article className="recipe-card">
-
+                        <article className="related-recipe-card">
                             <Image
                                 src="/lentil.jpg"
                                 alt="Hearty Lentil Soup"
@@ -484,19 +453,15 @@ const Mushroom = () => {
                                 wholesome ingredients and aromatic spices.
                             </p>
 
-                            <Link
-                                to="/lentil"
-                                className="btn btn-success"
-                            >
+                            <Link to="/lentil" className="related-recipe-button">
                                 View Recipe
                             </Link>
-
                         </article>
                     </Col>
 
                 </Row>
-
             </section>
+
 
         </div>
     );
