@@ -205,23 +205,23 @@ class Dhokla extends Component {
                 </section>
 
                 {/* Recipe Information */}
-                <section className="recipe-info">
-                    <Row className="cooktimerow">
-                        <Col>
-                            <span className="material-symbols-outlined">
-                                restaurant_menu
-                            </span>{" "}
-                            Yields: 2 Servings
-                        </Col>
-                    </Row>
+                <div className="recipe-time-info">
 
-                    <Row className="cooktimerow">
-                        <Col>
-                            <FontAwesomeIcon icon={faClock} />{" "}
-                            Total Time: 45 minutes
-                        </Col>
-                    </Row>
-                </section>
+                    <div className="recipe-time-item">
+                        <span className="material-symbols-outlined">
+                            restaurant
+                        </span>
+                        <strong className="recipe-time-value">2</strong>
+                        <span className="recipe-time-label">Servings</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">60 min</strong>
+                        <span className="recipe-time-label">Cook Time</span>
+                    </div>
+
+                </div>
 
                 {/* Ingredients */}
                 <section className="ingredients">

@@ -4923,9 +4923,33 @@ button.contact-submit:focus-visible {
 
 /* Warm orange hover when hovering anywhere on the card */
 .article-card:hover .article-card-title-link {
-    color: #d97732;
+  color: #d97732;
 }
 
 .article-card-title-link:hover {
-    color: #d97732;
+  color: #d97732;
+}
+
+/* Ingredients List */
+.ingredients-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.ingredients-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #5f5147;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.ingredient-icon {
+  color: #d97732;
+  margin-top: 5px;
+  font-size: 1rem;
+  flex-shrink: 0;
 }

@@ -5,7 +5,7 @@ import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import { Helmet } from "react-helmet";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import { faArrowRight, faCookieBite } from "@fortawesome/free-solid-svg-icons";
 import { Link } from "react-router-dom";
 import RecipeSchema from "./RecipeSchema";
 
@@ -162,9 +162,15 @@ class Bombaymasalasandwich extends Component {
             delicious Bombay Masala Vegetable Sandwich.
           </p>
 
-          <ul>
+          <ul className="ingredients-list">
             {ingredients.map((ingredient, index) => (
-              <li key={index}>{ingredient}</li>
+              <li key={index}>
+                <FontAwesomeIcon
+                  icon={faCookieBite}
+                  className="ingredient-icon"
+                />
+                {ingredient}
+              </li>
             ))}
           </ul>
         </section>
