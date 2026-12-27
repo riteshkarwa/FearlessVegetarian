@@ -4292,3 +4292,437 @@ button.contact-submit:focus-visible {
     font-size: 40px;
   }
 }
+
+
+/* Reduce Inflammation Article */
+
+.inflammation-page {
+  background: #fffaf6;
+  padding: 35px 0 60px;
+  color: #40352f;
+}
+
+.inflammation-container {
+  max-width: 1050px;
+}
+
+.inflammation-header {
+  background: #fff7f1;
+  border: 1px solid #f2c6a8;
+  border-radius: 14px;
+  padding: 40px 30px;
+  margin-bottom: 30px;
+}
+
+.inflammation-category {
+  display: inline-block;
+  color: #d65d22;
+  font-weight: 700;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.inflammation-header h1 {
+  color: #b94716;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 18px;
+}
+
+.inflammation-subtitle {
+  font-size: 18px;
+  color: #66564d;
+  max-width: 760px;
+  margin: 0 auto 20px;
+  line-height: 1.7;
+}
+
+.inflammation-meta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  color: #8a5a40;
+  font-size: 14px;
+}
+
+.inflammation-meta svg {
+  color: #d65d22;
+  margin-right: 5px;
+}
+
+.inflammation-intro {
+  background: #ffffff;
+  border-left: 5px solid #d65d22;
+  border-radius: 8px;
+  padding: 25px 28px;
+  margin-bottom: 30px;
+  box-shadow: 0 3px 12px rgba(100, 55, 25, 0.06);
+}
+
+.inflammation-intro p,
+.inflammation-section p,
+.inflammation-conclusion p {
+  font-size: 16px;
+  line-height: 1.85;
+  margin-bottom: 17px;
+}
+
+.inflammation-toc {
+  background: #fff7f1;
+  border: 1px solid #f2c6a8;
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin-bottom: 35px;
+}
+
+.inflammation-toc h2 {
+  color: #b94716;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.inflammation-toc h2 svg {
+  color: #d65d22;
+  margin-right: 8px;
+}
+
+.inflammation-toc ol {
+  padding-left: 25px;
+  margin-bottom: 0;
+}
+
+.inflammation-toc li {
+  padding: 5px 0;
+  line-height: 1.6;
+}
+
+.inflammation-page a {
+  color: #c4511c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.inflammation-page a:hover {
+  color: #96370f;
+  text-decoration: underline;
+}
+
+.inflammation-section {
+  background: #ffffff;
+  border: 1px solid #f2e0d4;
+  border-radius: 12px;
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  scroll-margin-top: 25px;
+  box-shadow: 0 3px 12px rgba(100, 55, 25, 0.04);
+}
+
+.inflammation-section h2 {
+  color: #b94716;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.inflammation-section h2 svg {
+  color: #d65d22;
+  margin-right: 8px;
+}
+
+.inflammation-section h3 {
+  color: #b94716;
+  font-size: 19px;
+  font-weight: 700;
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+
+.inflammation-section ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+.inflammation-section li {
+  padding: 5px 0;
+  line-height: 1.7;
+}
+
+.inflammation-tip {
+  background: #fff7f1;
+  border-left: 4px solid #d65d22;
+  padding: 15px 18px;
+  margin-top: 20px;
+  border-radius: 6px;
+  line-height: 1.7;
+}
+
+.inflammation-tip strong {
+  color: #b94716;
+}
+
+.inflammation-table-wrapper {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.inflammation-meal-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.inflammation-meal-table th {
+  background: #d65d22;
+  color: #ffffff;
+  padding: 13px 15px;
+  text-align: left;
+}
+
+.inflammation-meal-table td {
+  border: 1px solid #f2c6a8;
+  padding: 13px 15px;
+  line-height: 1.6;
+}
+
+.inflammation-meal-table tbody tr:nth-child(even) {
+  background: #fff7f1;
+}
+
+.inflammation-recipe-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.inflammation-recipe-item {
+  background: #fff7f1;
+  border: 1px solid #f2c6a8;
+  border-radius: 9px;
+  padding: 18px;
+}
+
+.inflammation-recipe-item h3 {
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.inflammation-recipe-item p {
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+.inflammation-conclusion {
+  background: #fff7f1;
+  border: 1px solid #f2c6a8;
+  border-radius: 12px;
+  padding: 28px 30px;
+  margin: 30px 0 25px;
+}
+
+.inflammation-conclusion h2 {
+  color: #b94716;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.inflammation-conclusion h2 svg {
+  color: #d65d22;
+  margin-right: 8px;
+}
+
+.inflammation-disclaimer {
+  background: #ffffff;
+  border: 1px solid #e8d8cc;
+  border-radius: 9px;
+  padding: 20px 25px;
+  margin-bottom: 30px;
+}
+
+.inflammation-disclaimer h3 {
+  color: #b94716;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.inflammation-disclaimer p {
+  color: #66564d;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+.inflammation-back-link {
+  margin-top: 35px;
+}
+
+.inflammation-button {
+  display: inline-block;
+  background: #d65d22;
+  color: #ffffff !important;
+  padding: 13px 25px;
+  border-radius: 7px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background 0.2s ease;
+}
+
+.inflammation-button:hover {
+  background: #b94716;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+  .inflammation-page {
+    padding: 20px 0 40px;
+  }
+
+  .inflammation-header {
+    padding: 28px 18px;
+  }
+
+  .inflammation-header h1 {
+    font-size: 28px;
+  }
+
+  .inflammation-subtitle {
+    font-size: 16px;
+  }
+
+  .inflammation-intro,
+  .inflammation-section,
+  .inflammation-conclusion {
+    padding: 22px 18px;
+  }
+
+  .inflammation-section h2,
+  .inflammation-conclusion h2 {
+    font-size: 22px;
+  }
+
+  .inflammation-toc {
+    padding: 22px 20px;
+  }
+
+  .inflammation-recipe-list {
+    grid-template-columns: 1fr;
+  }
+
+  .inflammation-meal-table {
+    min-width: 500px;
+  }
+}
+
+
+/* Inflammation Article Recipe Cards */
+
+.inflammation-recipe-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 25px 0;
+}
+
+.inflammation-recipe-item {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #ffffff;
+  border: 1px solid #f2c6a8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(100, 55, 25, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.inflammation-recipe-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(100, 55, 25, 0.13);
+}
+
+.inflammation-recipe-image-link {
+  display: block;
+  overflow: hidden;
+}
+
+.inflammation-recipe-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.inflammation-recipe-item:hover .inflammation-recipe-image {
+  transform: scale(1.04);
+}
+
+.inflammation-recipe-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.inflammation-recipe-item h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.inflammation-recipe-item h3 a {
+  color: #b94716;
+  text-decoration: none;
+}
+
+.inflammation-recipe-item h3 a:hover {
+  color: #d65d22;
+  text-decoration: none;
+}
+
+.inflammation-recipe-item p {
+  color: #66564d;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.inflammation-recipe-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: auto;
+  padding: 11px 18px;
+  background: #d65d22;
+  color: #ffffff !important;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background 0.2s ease;
+}
+
+.inflammation-recipe-button:hover {
+  background: #b94716;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+@media (max-width: 767px) {
+  .inflammation-recipe-list {
+    grid-template-columns: 1fr;
+  }
+
+  .inflammation-recipe-image {
+    height: 210px;
+  }
+}

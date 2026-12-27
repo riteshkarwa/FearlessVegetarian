@@ -52,7 +52,7 @@ export default function TofuMatarCurry() {
                 />
                 <meta
                     property="og:image"
-                    content="https://fearlessvegetarian.netlify.app/tofumatarcurry.jpg"
+                    content="https://fearlessvegetarian.netlify.app/tofumatarcurry.png"
                 />
             </Helmet>
 

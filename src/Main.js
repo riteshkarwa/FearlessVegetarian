@@ -87,6 +87,7 @@ import ChickpeaLentilCurry from "./Chickpealentilcurry";
 import Shrinathji from "./articles/Shrinathji";
 import WhatCanICook from "./WhatcanIcooktoday";
 import TofuMatarCurry from "./Tofumatarcurry";
+import ReduceInflammation from "./articles/Reduceinflammation";
 
 class Main extends Component {
   onClick = (e) => {
@@ -205,8 +206,9 @@ class Main extends Component {
             <Route exact path="/tawapulao" element={<TawaPulao />}></Route>
             <Route exact path="/chickpealentilcurry" element={<ChickpeaLentilCurry />}></Route>
             <Route exact path="/articles/shrinathji" element={<Shrinathji />}></Route>
-            <Route path="/whatcanicook/" element={<WhatCanICook />}/>
+            <Route path="/whatcanicook/" element={<WhatCanICook />} />
             <Route path="/tofumatarcurry/" element={<TofuMatarCurry />} />
+            <Route path="/reduceinflammation/" element={<ReduceInflammation />} />
             <Route path='*' element={<Notfound />} />
           </Routes>
         </div>
