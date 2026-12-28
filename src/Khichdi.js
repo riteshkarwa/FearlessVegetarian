@@ -12,12 +12,12 @@ import { faCarrot, faBowlFood, faArrowRight } from "@fortawesome/free-solid-svg-
 class Khichdi extends Component {
   render() {
     return (
-      <div>
+      <div className="recipe-page">
         <RecipeSchema
           name="Moong Dal Khichdi"
           description="Comforting Indian one-pot meal made with rice, yellow moong dal, vegetables, and spices."
           image="https://fearlessvegetarian.netlify.app/khichdi.jpg"
-          url="https://fearlessvegetarian.netlify.app/khichdi"
+          url="https://fearlessvegetarian.netlify.app/khichdi/"
           prepTime="PT20M"
           cookTime="PT30M"
           totalTime="PT50M"
@@ -37,7 +37,7 @@ class Khichdi extends Component {
         <Helmet>
           <meta charSet="utf-8" />
           <title>Moong Dal Khichdi Recipe | Easy One-Pot Indian Comfort Food | Fearless Vegetarian</title>
-          <link rel="canonical" href="https://fearlessvegetarian.netlify.app/khichdi" />
+          <link rel="canonical" href="https://fearlessvegetarian.netlify.app/khichdi/" />
           <meta
             name="description"
             content="Learn how to make comforting Moong Dal Khichdi, a healthy one-pot Indian dish made with rice, yellow lentils, vegetables, and aromatic spices. Perfect for a light lunch or dinner."
@@ -50,7 +50,7 @@ class Khichdi extends Component {
           />
           <meta property="og:title" content="Khichdi is a comforting and mild South Asian stew" />
           <meta property="og:type" content="website" />
-          <meta property="og:url" content="https://fearlessvegetarian.netlify.app/khichdi" />
+          <meta property="og:url" content="https://fearlessvegetarian.netlify.app/khichdi/" />
           <meta property="og:image" content="https://fearlessvegetarian.netlify.app/khichdi.jpg" />
           <meta property="og:description" content="Khichdi is a comforting and mild South Asian stew typically made with moong dal lentils and rice" />
         </Helmet>
@@ -78,23 +78,37 @@ class Khichdi extends Component {
           <li><FontAwesomeIcon icon={faBowlFood} className="highlight-icon icon-aqua" />Comforting and easy to digest</li>
           <li><FontAwesomeIcon icon={faBowlFood} className="highlight-icon icon-aqua" />Naturally vegetarian and gluten-free</li>
         </ul>
-        <Row className="cooktimerow">
-          <Col><span className="material-symbols-outlined">restaurant_menu</span> Yields: 2 Serving</Col>
-        </Row>
-        <Row className="cooktimerow">
-          <Col>
-            <FontAwesomeIcon icon={faClock} /> Prep Time: 20 Minutes
-          </Col>
+        {/* Recipe Information */}
+        <div className="recipe-time-info">
 
-          <Col>
-            <FontAwesomeIcon icon={faClock} /> Cooking Time: 60 Minutes
-          </Col>
+          <div className="recipe-time-item">
+            <span className="material-symbols-outlined">
+              restaurant_menu
+            </span>
+            <strong className="recipe-time-value">2</strong>
+            <span className="recipe-time-label">Servings</span>
+          </div>
 
-          <Col>
-            <FontAwesomeIcon icon={faClock} /> Total Time: 80 Minutes
-          </Col>
-        </Row>
-        <div className="ingredients"><h3>Ingredients</h3>
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">20 min</strong>
+            <span className="recipe-time-label">Prep Time</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">60 min</strong>
+            <span className="recipe-time-label">Cook Time</span>
+          </div>
+
+          <div className="recipe-time-item">
+            <FontAwesomeIcon icon={faClock} />
+            <strong className="recipe-time-value">80 min</strong>
+            <span className="recipe-time-label">Total Time</span>
+          </div>
+
+        </div>
+        <div className="ingredients"><h2>Ingredients</h2>
           <ul className="ingredient-list">
             <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1/2 cup yellow moong dal (split yellow lentils)</li>
             <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1/2 cup rice</li>
@@ -111,7 +125,7 @@ class Khichdi extends Component {
             <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />4 cups water</li>
           </ul>
         </div>
-        <div className="ingredients"><h3>Instruction</h3>
+        <div className="ingredients"><h2>Instruction</h2>
           <ol>
             <li>
               Rinse the rice and moong dal thoroughly. Soak them together in water
@@ -171,7 +185,7 @@ class Khichdi extends Component {
           rounded
           thumbnail
           loading="lazy"
-          className="recipe-image"
+          className="recipe-image mx-auto d-block"
         />
 
         {/* Preparation Video */}
