@@ -257,13 +257,26 @@ class Pavbhaji extends Component {
 
                         <div className="recipe-time-item">
                             <FontAwesomeIcon icon={faClock} />
-                            <strong className="recipe-time-value">60 min</strong>
-                            <span className="recipe-time-label">Total Cooking Time</span>
+                            <strong className="recipe-time-value">15 min</strong>
+                            <span className="recipe-time-label">Prep Time</span>
                         </div>
+
+                        <div className="recipe-time-item">
+                            <FontAwesomeIcon icon={faClock} />
+                            <strong className="recipe-time-value">25 min</strong>
+                            <span className="recipe-time-label">Cook Time</span>
+                        </div>
+
+                        <div className="recipe-time-item">
+                            <FontAwesomeIcon icon={faClock} />
+                            <strong className="recipe-time-value">40 min</strong>
+                            <span className="recipe-time-label">Total Time</span>
+                        </div>
+
                     </div>
 
                     <div className="ingredients">
-                        <h3>Ingredients</h3>
+                        <h2>Ingredients</h2>
                         <ul className="ingredient-list">
                             <li><FontAwesomeIcon icon={faBowlFood} className="warm-orange-icon" />
                                 2 cups potatoes, peeled and cubed</li>
@@ -309,7 +322,7 @@ class Pavbhaji extends Component {
                     </div>
 
                     <div className="ingredients">
-                        <h3>Instructions</h3>
+                        <h2>Instructions</h2>
 
                         <ol>
                             <li>
