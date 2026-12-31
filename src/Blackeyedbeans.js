@@ -1,83 +1,141 @@
 import React, { Component } from "react";
-import Image from 'react-bootstrap/Image';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faClock } from '@fortawesome/free-regular-svg-icons';
-import Row from 'react-bootstrap/Row';
-import Col from 'react-bootstrap/Col';
+import Image from "react-bootstrap/Image";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faClock } from "@fortawesome/free-regular-svg-icons";
+import Row from "react-bootstrap/Row";
+import Col from "react-bootstrap/Col";
 import { Helmet } from "react-helmet";
 import { Link } from "react-router-dom";
-import { faCarrot, faArrowRight } from "@fortawesome/free-solid-svg-icons";
+import { faArrowRight, faCarrot } from "@fortawesome/free-solid-svg-icons";
 import RecipeSchema from "./RecipeSchema";
 
 class Blackeyedbeans extends Component {
     render() {
         return (
             <div className="recipe-page">
+
                 <RecipeSchema
                     name="Black Eyed Peas Curry (Lobia Masala)"
-                    description="Black Eyed Peas Curry seasoned with Indian spices. A hearty and protein-rich vegetarian curry made with black eyed beans, tomatoes, onions, and aromatic spices."
+                    description="Make delicious Black Eyed Peas Curry (Lobia Masala), an Indian vegetarian curry prepared with black eyed beans, tomatoes, onions, potatoes, and aromatic spices."
                     image="https://fearlessvegetarian.netlify.app/blackeyedbeans.jpg"
                     url="https://fearlessvegetarian.netlify.app/blackeyedbeans/"
                     prepTime="PT8H"
                     cookTime="PT1H"
                     totalTime="PT9H"
-                    recipeYield="1 Serving"
+                    recipeYield="1 serving"
+                    recipeCategory="Main Course"
+                    recipeCuisine="Indian"
+                    keywords="black eyed peas curry, lobia masala recipe, Indian black eyed beans curry, black eyed peas Indian recipe, vegetarian bean curry, North Indian curry, lobia recipe, black eyed beans recipe"
                     ingredients={[
                         "2 cups black eyed beans",
-                        "1 teaspoon coriander powder",
-                        "1/4 teaspoon turmeric powder",
-                        "1/4 teaspoon red chili powder",
-                        "1 teaspoon garam masala",
-                        "2 potatoes",
-                        "1 onion",
+                        "Olive oil",
+                        "Cumin seeds",
+                        "Mustard seeds",
+                        "Ginger",
+                        "Garlic",
+                        "Red bell pepper",
                         "2 tomatoes",
-                        "2 pieces ginger",
-                        "3 to 4 dried curry leaves",
+                        "1 onion",
+                        "5 cloves",
+                        "Ginger powder",
+                        "Onion powder",
+                        "1 teaspoon coriander powder",
+                        "Red chili powder",
+                        "Turmeric powder",
+                        "Curry powder",
+                        "2 potatoes",
+                        "Salt to taste",
                         "1/4 teaspoon Kitchen King spice",
-                        "Salt to taste"
+                        "1 teaspoon garam masala",
+                        "Amchoor powder"
                     ]}
+                    instructions={[
+                        "Soak 2 cups of black eyed beans in a pot with water. Cover the beans with a few inches of water.",
+                        "Let the black eyed beans soak overnight.",
+                        "Heat olive oil in a non-stick pan.",
+                        "Add cumin seeds and mustard seeds to the oil and let them crackle.",
+                        "Add ginger, garlic, red bell pepper, tomatoes, onion, and 5 cloves to a blender or food processor. Blend into a fine puree.",
+                        "Add the puree to the pan with the heated oil.",
+                        "Add ginger powder, onion powder, coriander powder, chili powder, turmeric powder, and curry powder.",
+                        "Cover the pan and let the mixture cook for about 10 minutes.",
+                        "Wash the soaked black eyed beans thoroughly with water and add them to the pan.",
+                        "Cook the black eyed beans for about 30 minutes until they become soft. Stir regularly to mix them with the onion and tomato gravy.",
+                        "Add salt to taste.",
+                        "Add Kitchen King spice, garam masala powder, and amchoor powder.",
+                        "Serve the black eyed peas curry with white rice."
+                    ]}
+                    video="https://www.youtube.com/embed/yiKLvJ7gBMw"
                 />
+
                 <Helmet>
                     <meta charSet="utf-8" />
-                    <title>Black Eyed Peas Curry (Lobia Masala) Recipe | Protein-Rich Indian Curry</title>
-                    <link rel="canonical" href="https://fearlessvegetarian.netlify.app/blackeyedbeans/" />
+
+                    <title>
+                        Black Eyed Peas Curry (Lobia Masala) | Indian Vegetarian Recipe
+                    </title>
+
+                    <link
+                        rel="canonical"
+                        href="https://fearlessvegetarian.netlify.app/blackeyedbeans/"
+                    />
+
                     <meta
                         name="description"
-                        content="Kickstart luck with our Black Eyed Peas Curry. A year-round delight, seasoned with Indian spices for prosperity."
+                        content="Make delicious Black Eyed Peas Curry (Lobia Masala) with potatoes, tomatoes, onions, and Indian spices. A hearty vegetarian curry served with rice or roti."
                     />
+
                     <meta
                         name="keywords"
-                        content="black eyed peas curry, Indian black eyed peas recipe, lobia curry, vegetarian curry recipe, new year black eyed peas recipe, healthy curry with legumes, 
-                        Indian spice curry, easy lobia masala, black eyed beans curry, protein rich curry, gluten free curry recipe, vegan black eyed peas curry, Indian comfort food, 
-                        Recipes, cooking, cooking tutorial, Fearless Vegetarian, Vegan"
+                        content="black eyed peas curry, lobia masala recipe, Indian black eyed beans curry, black eyed peas Indian recipe, vegetarian bean curry, North Indian curry, lobia recipe, black eyed beans recipe, Indian vegetarian recipes, Fearless Vegetarian"
                     />
-                    <meta property="og:title" content="Lucky Black Eyed Peas Curry: Indian-Spiced Prosperity" />
-                    <meta property="og:type" content="website" />
+
                     <meta name="robots" content="index, follow" />
-                    <meta property="og:url" content="https://fearlessvegetarian.netlify.app/blackeyedbeans/" />
-                    <meta property="og:image" content="https://fearlessvegetarian.netlify.app/blackeyedbeans.jpg" />
-                    <meta property="og:description" content="Kickstart luck with our Black Eyed Peas Curry. A year-round delight, seasoned with Indian spices for prosperity." />
+
+                    <meta
+                        property="og:title"
+                        content="Black Eyed Peas Curry (Lobia Masala) | Fearless Vegetarian"
+                    />
+
+                    <meta property="og:type" content="website" />
+
+                    <meta
+                        property="og:url"
+                        content="https://fearlessvegetarian.netlify.app/blackeyedbeans/"
+                    />
+
+                    <meta
+                        property="og:image"
+                        content="https://fearlessvegetarian.netlify.app/blackeyedbeans.jpg"
+                    />
+
+                    <meta
+                        property="og:description"
+                        content="Make delicious Black Eyed Peas Curry (Lobia Masala) with black eyed beans, potatoes, tomatoes, onions, and aromatic Indian spices."
+                    />
                 </Helmet>
-                <h1>Black Eyed Peas Curry (Lobia Masala) – Protein-Rich Indian Vegetarian Curry
+
+                <h1>
+                    Black Eyed Peas Curry (Lobia Masala) – Indian Vegetarian Curry
                 </h1>
+
                 <p>
-                    This Black Eyed Peas Curry (Lobia Masala) is a hearty North Indian dish made
-                    with black eyed beans, potatoes, onions, tomatoes, and warming spices. Rich
-                    in plant protein and fiber, it pairs perfectly with rice or roti.
+                    This Black Eyed Peas Curry (Lobia Masala) is a hearty North Indian
+                    dish made with black eyed beans, potatoes, onions, tomatoes, and
+                    warming spices. It pairs perfectly with rice or roti.
                 </p>
+
                 <h2>Serving Suggestions</h2>
 
-                <p>
-                    Serve Black Eyed Peas Curry with:
-                </p>
+                <p>Serve Black Eyed Peas Curry with:</p>
 
                 <ul className="serving-suggestions">
-                    <li> <FontAwesomeIcon icon={faArrowRight} />Steamed Basmati Rice</li>
-                    <li> <FontAwesomeIcon icon={faArrowRight} />Jeera Rice</li>
-                    <li> <FontAwesomeIcon icon={faArrowRight} />Whole Wheat Roti</li>
-                    <li> <FontAwesomeIcon icon={faArrowRight} />Garlic Naan</li>
-                    <li> <FontAwesomeIcon icon={faArrowRight} />Fresh Cucumber Salad</li>
+                    <li><FontAwesomeIcon icon={faArrowRight} /> Steamed Basmati Rice</li>
+                    <li><FontAwesomeIcon icon={faArrowRight} /> Jeera Rice</li>
+                    <li><FontAwesomeIcon icon={faArrowRight} /> Whole Wheat Roti</li>
+                    <li><FontAwesomeIcon icon={faArrowRight} /> Garlic Naan</li>
+                    <li><FontAwesomeIcon icon={faArrowRight} /> Fresh Cucumber Salad</li>
                 </ul>
+
                 {/* Recipe Information */}
                 <div className="recipe-time-info">
 
@@ -85,64 +143,115 @@ class Blackeyedbeans extends Component {
                         <span className="material-symbols-outlined">
                             restaurant_menu
                         </span>
-                        <strong className="recipe-time-value">1</strong>
-                        <span className="recipe-time-label">Serving</span>
+                        <strong className="recipe-time-value">2</strong>
+                        <span className="recipe-time-label">Servings</span>
+                    </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">8 hours</strong>
+                        <span className="recipe-time-label">Soaking Time</span>
                     </div>
 
                     <div className="recipe-time-item">
                         <FontAwesomeIcon icon={faClock} />
                         <strong className="recipe-time-value">60 min</strong>
-                        <span className="recipe-time-label">Total Cooking Time</span>
+                        <span className="recipe-time-label">Cooking Time</span>
                     </div>
+
+                    <div className="recipe-time-item">
+                        <FontAwesomeIcon icon={faClock} />
+                        <strong className="recipe-time-value">9 hours</strong>
+                        <span className="recipe-time-label">Total Time</span>
+                    </div>
+
                 </div>
-                <div className="ingredients"><h3>Ingredients</h3>
+
+                {/* Ingredients */}
+                <div className="ingredients">
+                    <h2>Ingredients</h2>
+
                     <ul className="ingredient-list">
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1 teaspoon coriander powder</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1/4 teaspoon tumeric powder</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1/4 teaspoon red chili powder</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1 teaspoon Garam Masala spice found in Indian Grocery store</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />2 whole potatoes</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />Salt as per taste</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1 whole onion</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />1/4 teaspoon Kitchen King Spice found in Indian Store</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />2 small piece of ginger peeled</li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />3 to 4 dried curry leaves </li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />2 Whole Tomatoes </li>
-                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" />2 cups of black eyed beans</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> 2 cups black eyed beans</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Olive oil</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Cumin seeds</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Mustard seeds</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Ginger</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Garlic</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Red bell pepper</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> 2 tomatoes</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> 1 onion</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> 5 cloves</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Ginger powder</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Onion powder</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> 1 teaspoon coriander powder</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Red chili powder</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Turmeric powder</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Curry powder</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> 2 potatoes</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Salt to taste</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> 1/4 teaspoon Kitchen King spice</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> 1 teaspoon garam masala</li>
+                        <li><FontAwesomeIcon icon={faCarrot} className="ingredient-icon" /> Amchoor powder</li>
                     </ul>
                 </div>
-                <div className="ingredients"><h3>Instruction</h3>
+
+                {/* Instructions */}
+                <div className="ingredients">
+                    <h2>Instructions</h2>
+
                     <ol>
-                        <li>Soak 2 cups of black eyed beans in a pot with water. Cover the beans with a few inches of water and leaving them on the counter. </li>
-                        <li>Let the beans soak overnight.</li>
-                        <li>Take some olive oil in a non stick pan and heat it up.</li>
-                        <li>Add few cumin seeds and mustard seeds to the oil and let it crackle</li>
-                        <li>Add pieces of ginger, whole garlic, red bell pepper, 2 tomatoes ,1 onion,  5 pieces of clove in a blender or food processor and turn it
-                            into a fine puree.
+                        <li>
+                            Soak 2 cups of black eyed beans in a pot with water.
+                            Cover the beans with a few inches of water.
                         </li>
-                        <li>Add the puree to the non stick pan with oil heated up</li>
-                        <li>Add all the  spices to the onion tomato red pepper puree ginger powder, onion powder, coriander powder, chili powder(you can start with adding very
-                            little in the beginning and add more towards the end of the dish), tumeric powder, curry powder.</li>
-                        <li>Cover the pan and let it cook.</li>
-                        <li>Let the spices cook for 10 min.</li>
-                        <li>Wash the black eyed beans thoroughly with water and add the beans to the pan.</li>
-                        <li>Cook the black eyed beans for about 30 minutes till they become soft. Constantly stir the beans to mix it well with onion tomato puree which
-                            will act as a gravy for the curry.</li>
-                        <li>Add salt as per taste.</li>
-                        <li>Add little bit of Kitchen King Spice, Garam Masala powder and Amchoor powder found in Indian Grocery Store.</li>
-                        <li>That is it your curry is ready. You can enjoy it with White Rice.</li>
+                        <li>Let the beans soak overnight.</li>
+                        <li>Heat olive oil in a non-stick pan.</li>
+                        <li>
+                            Add cumin seeds and mustard seeds to the oil and let them crackle.
+                        </li>
+                        <li>
+                            Add ginger, garlic, red bell pepper, tomatoes, onion, and
+                            5 cloves to a blender or food processor. Blend into a fine puree.
+                        </li>
+                        <li>Add the puree to the pan with the heated oil.</li>
+                        <li>
+                            Add ginger powder, onion powder, coriander powder, chili
+                            powder, turmeric powder, and curry powder.
+                        </li>
+                        <li>Cover the pan and let the mixture cook.</li>
+                        <li>Let the spices cook for about 10 minutes.</li>
+                        <li>
+                            Wash the soaked black eyed beans thoroughly with water and
+                            add them to the pan.
+                        </li>
+                        <li>
+                            Cook the black eyed beans for about 30 minutes until they
+                            become soft. Stir regularly to mix them with the onion and
+                            tomato gravy.
+                        </li>
+                        <li>Add salt to taste.</li>
+                        <li>
+                            Add Kitchen King spice, garam masala powder, and amchoor powder.
+                        </li>
+                        <li>
+                            Your curry is ready. Enjoy it with white rice.
+                        </li>
                     </ol>
                 </div>
+
                 <h2>Final Product</h2>
+
                 <Image
                     src="/blackeyedbeans.jpg"
-                    alt="Lucky Black Eyed Peas Curry: Indian-Spiced Prosperity"
+                    alt="Black Eyed Peas Curry (Lobia Masala) served in a bowl"
                     fluid
                     rounded
                     thumbnail
                     loading="lazy"
                     className="recipe-image"
                 />
+
                 {/* Preparation Video */}
                 <section className="preparation-video">
                     <h2>Black Eyed Peas Curry Preparation Video</h2>
@@ -158,13 +267,14 @@ class Blackeyedbeans extends Component {
                         ></iframe>
                     </div>
                 </section>
+
                 {/* Related Recipes */}
                 <section className="related-recipes">
                     <h2>Related Vegetarian Recipes</h2>
 
                     <p className="related-recipes-intro">
-                        If you enjoyed this Black Eyed Peas Curry (Lobia Masala), you may
-                        also like these delicious vegetarian recipes:
+                        If you enjoyed this Black Eyed Peas Curry (Lobia Masala),
+                        you may also like these delicious vegetarian recipes:
                     </p>
 
                     <Row className="g-4">
@@ -211,8 +321,8 @@ class Blackeyedbeans extends Component {
                                         Dal Makhani – Slow-Cooked Punjabi Lentils
                                     </h3>
                                     <p className="recipe-card-description">
-                                        A rich and creamy Punjabi lentil dish made with black
-                                        lentils and slow-cooked with aromatic spices.
+                                        A rich and creamy Punjabi lentil dish made with
+                                        black lentils and aromatic spices.
                                     </p>
                                 </div>
 
@@ -238,8 +348,8 @@ class Blackeyedbeans extends Component {
                                         Quinoa Moong Dal Khichdi
                                     </h3>
                                     <p className="recipe-card-description">
-                                        A wholesome one-pot meal combining protein-rich
-                                        moong dal with nutritious quinoa and aromatic spices.
+                                        A wholesome one-pot meal combining moong dal,
+                                        quinoa, and aromatic spices.
                                     </p>
                                 </div>
 
@@ -265,8 +375,8 @@ class Blackeyedbeans extends Component {
                                         Mexican Rice with Black Beans
                                     </h3>
                                     <p className="recipe-card-description">
-                                        A flavorful and satisfying combination of
-                                        Mexican-style rice and hearty black beans.
+                                        A flavorful combination of Mexican-style rice
+                                        and hearty black beans.
                                     </p>
                                 </div>
 
@@ -292,8 +402,8 @@ class Blackeyedbeans extends Component {
                                         Besan Curry (Chickpea Flour Curry)
                                     </h3>
                                     <p className="recipe-card-description">
-                                        A simple and flavorful Indian curry made with besan,
-                                        aromatic spices, and a delicious savory gravy.
+                                        A simple and flavorful Indian curry made with
+                                        besan and aromatic spices.
                                     </p>
                                 </div>
 
@@ -306,10 +416,10 @@ class Blackeyedbeans extends Component {
 
                     </Row>
                 </section>
+
             </div>
         );
     }
 }
-
 
 export default Blackeyedbeans;

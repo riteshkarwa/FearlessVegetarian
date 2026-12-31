@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Helmet } from "react-helmet";
 
@@ -52,7 +51,7 @@ const RecipeSchema = ({
     recipeCategory,
     recipeCuisine,
 
-    keywords,
+    ...(keywords && { keywords }),
 
     recipeIngredient: ingredients,
 
@@ -60,32 +59,30 @@ const RecipeSchema = ({
       "@type": "HowToStep",
       text: step,
     })),
+
+    ...(video && {
+      video: {
+        "@type": "VideoObject",
+        name,
+        description,
+        thumbnailUrl: image,
+        contentUrl: video,
+        embedUrl: video,
+        ...(videoUploadDate && {
+          uploadDate: videoUploadDate,
+        }),
+      },
+    }),
+
+    ...(nutrition && {
+      nutrition: {
+        "@type": "NutritionInformation",
+        ...nutrition,
+      },
+    }),
+
+    ...(datePublished && { datePublished }),
   };
-
-  if (video) {
-    schema.video = {
-      "@type": "VideoObject",
-      name,
-      description,
-      thumbnailUrl: image,
-      contentUrl: video,
-      embedUrl: video,
-      ...(videoUploadDate && {
-        uploadDate: videoUploadDate,
-      }),
-    };
-  }
-
-  if (nutrition) {
-    schema.nutrition = {
-      "@type": "NutritionInformation",
-      ...nutrition,
-    };
-  }
-
-  if (datePublished) {
-    schema.datePublished = datePublished;
-  }
 
   return (
     <Helmet>
